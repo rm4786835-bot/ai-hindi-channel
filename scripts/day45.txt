@@ -1,0 +1,122 @@
+# मम्मी किसी group में थीं
+@ worried indian mother looking phone close up
+एक सुबह मम्मी के phone पर, एक अनजान number ने उन्हें एक WhatsApp group में जोड़ दिया। नाम था, Share Market VIP Club।
+@ phone screen group chat messages scrolling
+Group में रोज़ screenshots आते। किसी ने कमाए दस हज़ार, किसी ने पचास हज़ार। और हर कोई कहता, sir का बहुत धन्यवाद।
+@ middle aged woman thinking money phone
+एक हफ़्ते बाद, मम्मी ने बेटे से पूछा, "बेटा, ये लोग कहते हैं, एक app में पैसे डालो, तो रोज़ का दो percent मिलेगा। डाल दूँ?"
+@ young man shocked reading phone
+बेटे ने group खोला, और उसके होश उड़ गए। उस group में ज़्यादातर लोग, शायद असली थे ही नहीं।
+@ young man explaining phone mother kitchen
+उस दिन बेटे ने, मम्मी के WhatsApp में आठ settings बदलीं। आज इस video में, मैं आपको वही आठ settings बताऊँगा। हर setting क्या करती है, और क्यों ज़रूरी है। और आख़िर में एक छोटा सा quiz भी है।
+
+# ये क्यों ज़रूरी है
+@ smartphone whatsapp chat icons close up
+WhatsApp आज हर घर में है। मम्मी पापा, दादा दादी, सब इस पर हैं। और इसी वजह से, ठग भी यहीं हैं।
+@ fake investment group screenshots
+ठग अनजान groups बनाते हैं, नकली कमाई के screenshots दिखाते हैं, और फिर किसी app या link में पैसा डलवाते हैं। असली ज़िंदगी में, रोज़ पक्की कमाई का वादा, ठगी का सबसे बड़ा निशान है।
+@ scared woman bank account empty
+पहले कुछ दिन, app में मुनाफ़ा दिखता भी है। लोग और पैसा डालते हैं। फिर जिस दिन पैसा निकालना चाहते हैं, कभी tax के नाम पर, कभी fee के नाम पर, और पैसे माँगे जाते हैं। और आख़िर में, group ही ग़ायब हो जाता है।
+@ phone settings menu scrolling
+अच्छी बात ये है, कि WhatsApp में ही, कई ऐसी settings हैं, जो इस ख़तरे को बहुत कम कर देती हैं। बस किसी ने आपको बताया नहीं। एक बात पहले से। phone और WhatsApp के version के हिसाब से, नाम थोड़े अलग दिख सकते हैं।
+
+# Setting एक: कौन आपको group में जोड़े
+@ finger tapping whatsapp settings privacy
+सबसे पहली और सबसे ज़रूरी setting। WhatsApp खोलिए, Settings में जाइए, फिर Privacy, और फिर Groups।
+@ phone screen options list close up
+यहाँ तीन option मिलते हैं। Everyone, My contacts, और My contacts except।
+@ woman selecting option phone relieved
+My contacts चुन लीजिए। अब सिर्फ़ वही लोग आपको group में जोड़ पाएँगे, जिनका number आपके phone में save है।
+@ phone invite message close up
+और अगर कोई अनजान आपको जोड़ना चाहे, तो WhatsApp उसे सीधा जोड़ने नहीं देता। उसे आपको अलग से एक invite भेजना पड़ता है, और join करना या ना करना, आपके हाथ में रहता है। उस invite के लिए तीन दिन का समय होता है।
+@ son helping mother phone smiling
+मम्मी के phone में बस यही एक setting होती, तो वो VIP group कभी उन तक पहुँचता ही नहीं।
+
+# Setting दो: Two step verification
+@ hacker hands keyboard dark room
+अब दूसरा ख़तरा। कोई आपका WhatsApp ही अपने phone में चालू कर ले। इसके लिए ठग अक्सर, OTP माँगते हैं। कभी गलती से भेज दिया, कभी किसी बहाने से।
+@ phone pin code screen close up
+इससे बचने के लिए, Settings में Account खोलिए, और Two step verification चालू कीजिए। यहाँ आप छह अंकों का एक PIN बनाते हैं।
+@ man typing pin phone careful
+अब अगर किसी के हाथ आपका OTP लग भी गया, तो बिना इस PIN के, वो आपका WhatsApp नहीं खोल पाएगा।
+@ email notebook pin writing
+साथ में अपना email भी जोड़ दीजिए, ताकि PIN भूल जाएँ, तो reset कर सकें। और ये PIN, कभी किसी को मत बताइए। WhatsApp वाले भी कभी ये नहीं माँगते।
+
+# Setting तीन: अनजान calls चुप
+@ old man annoyed phone ringing unknown
+तीसरी setting, उन लोगों के लिए, जिन्हें रोज़ अनजान numbers से calls आती हैं।
+@ phone settings calls option close up
+Settings, Privacy, और फिर Calls। यहाँ Silence unknown callers चालू कर दीजिए।
+@ phone silent mode calm evening
+अब जिन numbers को आपने save नहीं किया, उनकी call पर phone नहीं बजेगा। पर call की जानकारी calls की list में दिखती रहेगी, ताकि कोई ज़रूरी call छूटे नहीं।
+@ grandmother relaxing tea phone
+बुज़ुर्गों के phone में ये setting, बहुत सारी परेशानी बचा देती है।
+@ man blocking number phone
+और अगर कोई अनजान number, message में धमकी दे, या पैसे माँगे, तो chat खोलकर उसे Block और Report कर दीजिए। Report करने से, WhatsApp को ऐसे accounts के बारे में पता चलता है।
+
+# Setting चार: Call में IP address छुपाइए
+@ world map network lines digital
+चौथी setting थोड़ी technical है, पर बहुत काम की। जब आप WhatsApp पर call करते हैं, तो आमतौर पर दोनों phones सीधे जुड़ते हैं। इससे, तकनीकी रूप से, सामने वाले को आपकी IP address से आपकी अंदाज़न location का अंदाज़ा लग सकता है।
+@ phone privacy advanced settings screen
+इससे बचने के लिए, Settings, Privacy, और फिर Advanced खोलिए। यहाँ Protect IP address in calls चालू कीजिए।
+@ secure shield phone concept
+अब आपकी calls WhatsApp के servers से होकर जाती हैं, ताकि सामने वाले को आपकी IP address न दिखे। बस call की आवाज़ थोड़ी कम साफ़ हो सकती है, ये ध्यान रखिए।
+
+# Setting पाँच: Privacy checkup
+@ woman checking phone checklist
+पाँचवीं setting, एक तरह की चाबी है, जो बाक़ी कई settings एक जगह खोल देती है। Settings, Privacy, और ऊपर Privacy checkup।
+@ phone screen privacy options cards
+यहाँ WhatsApp ख़ुद पूछता है। कौन आपसे संपर्क कर सकता है, कौन आपकी profile photo, last seen और about देख सकता है, और आपका account कितना सुरक्षित है।
+@ man choosing my contacts option
+Profile photo, last seen और about को, कम से कम My contacts पर रखिए। अनजान लोग आपकी photo लेकर, आपके नाम से नकली account न बना पाएँ।
+
+# Setting छह: Linked devices
+@ laptop phone whatsapp web
+छठी setting। Settings में Linked devices खोलिए। यहाँ दिखता है, कि आपका WhatsApp, किस किस computer या दूसरे device पर खुला है।
+@ woman surprised unknown device list
+अगर यहाँ कोई ऐसा device दिखे, जिसे आप नहीं पहचानते, तो उस पर दबाइए, और Log out कर दीजिए। महीने में एक बार ये list देखने की आदत डालिए।
+
+# Setting सात: Advanced chat privacy
+@ family group chat phone close up
+सातवीं setting, किसी ख़ास chat या group के लिए। जैसे परिवार का group, जिसमें घर की photos और बातें होती हैं।
+@ finger tapping chat name info
+उस chat को खोलिए, ऊपर उसके नाम पर दबाइए, और Advanced chat privacy चालू कीजिए।
+@ phone media download blocked concept
+WhatsApp के मुताबिक़, इसके चालू होने पर, उस chat के लोग पूरी chat export नहीं कर पाते, media अपने आप उनके phone में download नहीं होता, और उन messages को AI features में इस्तेमाल नहीं किया जा सकता।
+@ woman thinking careful photo sharing
+ध्यान रहे, कोई screenshot या photo तब भी ले सकता है। इसलिए बहुत निजी चीज़ें, किसी group में भेजने से पहले, हमेशा दो बार सोचिए।
+
+# Setting आठ: Disappearing messages
+@ timer clock phone messages
+आठवीं और आख़िरी setting। Settings, Privacy, और फिर Default message timer। यहाँ आप चुन सकते हैं, कि नई chats के messages, चौबीस घंटे, सात दिन, या नब्बे दिन बाद, अपने आप मिट जाएँ।
+@ young professional phone office
+ये उन बातों के लिए अच्छा है, जो हमेशा के लिए phone में रहने की ज़रूरत नहीं। पर ज़रूरी चीज़ें, जैसे bill या document, अलग से save कर लीजिए।
+
+# तीन उदाहरण, और आम गलतियाँ
+@ retired man phone smiling
+पहला उदाहरण। रिटायर्ड शर्मा अंकल को रोज़ अनजान groups में जोड़ा जाता था। Groups वाली setting My contacts करते ही, वो सिलसिला रुक गया।
+@ college girl phone careful
+दूसरा उदाहरण। कॉलेज की नेहा की profile photo, एक नकली account पर लगी मिली। उसने Privacy checkup से photo सिर्फ़ contacts के लिए कर दी।
+@ shop owner phone counter
+तीसरा उदाहरण। दुकानदार रमेश भैया ने, गलती से एक OTP भेज दिया। पर Two step verification का PIN चालू था, इसलिए उनका account बच गया। ये उदाहरण समझाने के लिए हैं, काल्पनिक हैं।
+@ mother daughter phone together sofa
+और मम्मी? अब कोई अनजान invite आता है, तो वो ख़ुद बेटे को screenshot भेजकर पूछती हैं, ये असली है या नहीं। सबसे बड़ी setting, phone में नहीं, आदत में होती है।
+
+@ man confused phone mistake
+अब तीन आम गलतियाँ। पहली, OTP या छह अंकों का PIN किसी को भी भेज देना, चाहे वो ख़ुद को WhatsApp support कहे।
+@ woman clicking link phone worried
+दूसरी, किसी group में आई किसी link पर दबाकर, कोई app install कर लेना।
+@ elderly couple phone family help
+और तीसरी, सिर्फ़ अपना phone ठीक करना, और मम्मी पापा का phone भूल जाना। ठग सबसे ज़्यादा उन्हीं को निशाना बनाते हैं। और अगर ठगी हो जाए, तो तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए।
+
+# आज का action plan, और quiz
+@ notebook checklist pen close up
+आज का action plan। आज रात दस मिनट निकालिए। पहले अपना WhatsApp, फिर घर के बड़ों का। Groups, Two step verification, Silence unknown callers, और Privacy checkup। बस ये चार भी कर लिए, तो आप बहुत सुरक्षित हो जाएँगे।
+@ son teaching father phone patiently
+और घर के बड़ों का phone बदलते समय, उन्हें सिर्फ़ setting मत बदलिए, वजह भी बताइए। जब उन्हें समझ आएगा, कि ये group क्यों ख़तरनाक है, तो अगली बार वो ख़ुद पहचान लेंगे। एक नियम उन्हें याद करा दीजिए। जो भी message पैसे, OTP, या जल्दी का दबाव बनाए, उस पर रुकना है, और पहले घर में पूछना है।
+@ quiz question mark screen
+अब quiz। अनजान लोग आपको सीधे group में न जोड़ पाएँ, इसके लिए कौन सी setting बदलेंगे? एक, Linked devices। दो, Privacy में Groups। तीन, Default message timer। जवाब comment में लिखिए।
+@ recap list phone settings
+एक बार recap। Groups, Two step verification, Silence unknown callers, Protect IP address, Privacy checkup, Linked devices, Advanced chat privacy, और Default message timer।
+@ young man smiling phone subscribe
+अगर इस video ने आपके परिवार को थोड़ा भी सुरक्षित किया, तो इसे family group में ज़रूर भेजिए, और channel subscribe कीजिए। अगले video में, मैं बताऊँगा, कि phone पर आया कोई link, खोलने से पहले कैसे जाँचें। मिलते हैं।
