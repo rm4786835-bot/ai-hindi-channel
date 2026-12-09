@@ -29,8 +29,10 @@ YPP review judges the whole channel. So: fewer videos, each one specific, useful
 Per channel per day: 1 long video + 2 regular Shorts (9 uploads a day in total, was about 22).
 NO talking faces (9 Dec 2026): Rahul rejected the 3D cartoon mascot and realistic AI faces — no more scripts/mascot files.
 Every video uses real HD stock footage only.
-- Money long = a REAL STORY every day (successNN, 20:00; success38 stays at 14:00). Fictional family-drama films are STOPPED
-  (moneyNN.txt is no longer written; moneyNN holds only the 2 Shorts). See "Real stories" below.
+- Money long = a REAL STORY every day (successNN, 20:00; success38 stays at 14:00). See "Real stories" below.
+  PLUS a fictional family-drama story film on Mon/Wed/Fri only (moneyNN.txt, 14:00; Rahul asked to keep fiction too, 9 Dec 2026),
+  same rules as "Big emotional story films" with QUALITY MODE limits: every premise new, no distress bait, "यह कहानी काल्पनिक है".
+  On Tue/Thu/Sat/Sun moneyNN holds only the 2 Shorts.
 - Tech long every day, SEARCH-FIRST: one concrete problem or how-to that Indians actually search for (e.g. phone storage full,
   UPI payment failed but money deducted, WhatsApp account hacked, phone heating, battery drain, Aadhaar/PAN link status, spam calls).
   Check the phrase with web search first and use only current, verified steps. Title starts with the searched phrase
@@ -74,7 +76,7 @@ In scripts put a line `@ english search words` before sentences to choose the fo
 `@ office team meeting`, `@ rupee notes counting`). Use concrete, visual English words (2–5 words), change it every 1–3 sentences
 so scenes follow the narration. Optional json keys: "stock_default" (fallback search), "thumb_query" (photo behind the thumbnail text).
 
-## Story films (Money channel) — STOPPED 9 Dec 2026, replaced by "Real stories"
+## Story films (Money channel) — now Mon/Wed/Fri only at 14:00 (see QUALITY MODE)
 Every day the money long video is a "कहानी फिल्म": a 12–16 minute original fictional Indian story (about 2000–2600 spoken words)
 that teaches that day's plan_money.json topic through the characters' lives. json gets "voice": "hi-IN-MadhurNeural" (male storyteller)
 and "story": true; the Short is a teaser of the story's most gripping moment. Footage lines follow each scene's mood and setting
@@ -94,7 +96,7 @@ Besides <id>_short.txt you can add <id>_short2.txt and <id>_short3.txt. Their ti
 Viral Short rules: 25–40 seconds (60–90 words), the first sentence is the hook and must create curiosity or emotion within 2 seconds,
 one idea only, no intro/greeting, end with a line that loops back to the start or a cliffhanger ("भाग 2 में…").
 
-## Big emotional story films — STOPPED 9 Dec 2026 (Paisa Psychology is phone-verified; long videos allowed)
+## Big emotional story films — Mon/Wed/Fri only at 14:00 (Paisa Psychology is phone-verified; long videos allowed)
 Since 2 Nov 2026 the money channel's long video is a BIG emotional family story: 20–25 minutes (about 3000–3700 spoken words),
 json "max_seconds": 3000 so the length cap does not shorten it. Money lesson stays light, only in a short closing section.
 
