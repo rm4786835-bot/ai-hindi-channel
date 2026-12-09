@@ -121,7 +121,15 @@ class ClipPool:
         if self.test:
             files = [("test", i) for i in range(6)]
         else:
-            for q in (query, " ".join(query.split()[:2]), query.split()[0] if query.split() else "city"):
+            # A vague first word alone ("indian", "old", "dark") returns random clips (e.g. lions for "indian ..."),
+            # so it is never searched by itself; the last two words are tried instead.
+            words = query.split()
+            vague = {"indian", "india", "old", "young", "dark", "small", "big", "large", "sad", "happy", "empty",
+                     "simple", "modern", "fresh", "close", "beautiful", "deep", "slow", "strong", "worried"}
+            tries = [query, " ".join(words[:2]), " ".join(words[-2:])]
+            if words and words[0].lower() not in vague:
+                tries.append(words[0])
+            for q in dict.fromkeys(t for t in tries if t):
                 files += [f for f in _video_candidates(q, self.portrait, self.used) if f not in files]
                 if len(files) >= 4:
                     break

@@ -4,13 +4,13 @@
  "brand": "Paisa Psychology",
  "voice": "hi-IN-MadhurNeural",
  "max_seconds": 3000,
- "stock_default": "potato chips snack factory",
- "thumb_query": "old cinema hall entrance night",
+ "stock_default": "potato chips frying",
+ "thumb_query": "cinema theater night",
  "publish_long": "2026-12-10T14:00:00+05:30",
  "title": "₹90 की Cinema Canteen वाली नौकरी… फिर ₹6000 करोड़ की कंपनी | Balaji Wafers की असली कहानी",
  "thumb": [
   "₹90 की नौकरी",
-  "फिर BALAJI 🥔"
+  "फिर BALAJI WAFERS"
  ],
  "description": "Jamnagar के एक किसान परिवार का दसवीं पास लड़का, बीस हज़ार रुपये का डूबा कारोबार, सूखा, Rajkot के Astron Cinema में नब्बे रुपये महीने की नौकरी, पचास रुपये का किराया न दे पाने पर रात में छोड़ा घर, canteen का contract, घर के आँगन में दस हज़ार का shed और रात भर की कड़ाही, पचास लाख के loan वाली factory जिसकी machines चली ही नहीं, बड़ी snack कंपनी का offer ठुकराना, और 2026 में General Atlantic का निवेश। चंदूभाई विरानी और Balaji Wafers की पूरी कहानी, आलोचना और 5 सीख के साथ।\n\nChapters:\n{chapters}\nस्रोत: The Weekend Leader, \"A humble billionaire\" (2017, चंदूभाई विरानी से बातचीत); ThePrint, \"More chips, less air: How Gujarat's Balaji Wafers, which turned down Pepsi offer, became a snack giant\" (2023); Forbes India, \"Balaji Wafers: Building a Rs 2,000 crore-plus brand with stubbornness\" (17 Mar 2021); Business Standard, \"Kedaara Capital, General Atlantic eye 6-7% slice of Balaji Wafers\" (23 Oct 2025); General Atlantic press release, \"Balaji Wafers Announces Strategic Investment from General Atlantic\" (22 Jan 2026)। सात percent हिस्सा और पैंतीस हज़ार करोड़ की valuation media reports (The Economic Times, Nov 2025) पर आधारित हैं; सौदे की रक़म आधिकारिक तौर पर नहीं बताई गई। किस्से जैसी बातों पर video में 'बताया जाता है' कहा गया है। Video में दिखाए दृश्य stock footage हैं, असली व्यक्ति, परिवार, cinema या factory नहीं। ये video सामान्य जानकारी के लिए है, financial advice नहीं।\n\nComment में लिखिए \"मैं भी करूँगा\" 💪 और बताइए अगली business कहानी किसकी चाहिए।\n\n#BalajiWafers #ChandubhaiVirani #BusinessStory #SuccessStory #PaisaPsychology",
  "tags": [
@@ -26,5 +26,6 @@
   "startup story hindi",
   "general atlantic balaji wafers",
   "paisa psychology"
- ]
+ ],
+ "rebuild": "footage-fix-1209"
 }

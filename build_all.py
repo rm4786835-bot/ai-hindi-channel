@@ -26,6 +26,11 @@ def release_assets(tag):
     return [a["name"] for a in json.loads(r.stdout).get("assets", [])] if r.returncode == 0 else []
 
 
+def release_notes(tag):
+    r = subprocess.run(["gh", "release", "view", tag, "--json", "body"], capture_output=True, text=True)
+    return json.loads(r.stdout).get("body", "") if r.returncode == 0 else ""
+
+
 def try_upload(day):
     """Upload to YouTube once; mark the release with uploaded.txt so it never uploads twice."""
     r = subprocess.run([sys.executable, "upload_youtube.py", day])
@@ -80,6 +85,11 @@ def main():
     for meta_path in sorted(glob.glob("scripts/*.json")):
         meta = json.load(open(meta_path, encoding="utf-8"))
         day = meta["day"]
+        tok = meta.get("rebuild")  # json "rebuild": "<any new word>" re-renders a release that was never uploaded
+        if (tok and not NO_RELEASE and release_exists(day) and "uploaded.txt" not in release_assets(day)
+                and f"rebuild {tok}" not in release_notes(day)):
+            print(f"{day}: rebuild '{tok}' requested, deleting the old never-uploaded release")
+            sh(["gh", "release", "delete", day, "--yes", "--cleanup-tag"], check=False)
         if release_exists(day):
             if meta.get("channel") and "uploaded.txt" not in release_assets(day):
                 print(f"{day}: built earlier but not uploaded yet, trying upload")
@@ -124,7 +134,7 @@ def main():
         files.append(f"output/{day}_description.txt")
         if not NO_RELEASE:
             sh(["gh", "release", "create", day, *files, "--title", meta.get("title") or meta.get("short_title", day),
-                "--notes", f"Auto-built video for {day}"])
+                "--notes", f"Auto-built video for {day}" + (f"\nrebuild {tok}" if tok else "")])
             try_upload(day)
         built.append(day)
     print("Built:", built or "nothing new")

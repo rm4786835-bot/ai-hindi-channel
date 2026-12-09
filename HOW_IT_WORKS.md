@@ -17,6 +17,10 @@ if the time is in the future the video is uploaded private and YouTube makes it 
 Script format: "# Section" lines; every sentence = one caption screen; numbers as words; no emoji in .txt.
 English channel: a line starting with "EN:" is spoken by the Indian-English voice and shown in yellow; explain in Hindi, model sentences in EN lines.
 json keys: day, channel, brand, publish_long, publish_short, title, short_title, thumb [big, sub], description (with "Chapters:\n{chapters}" if long), short_description, tags.
+NO emoji in "thumb" text: the thumbnail font cannot draw them (they show as empty boxes). Footage "@" lines: put the two most
+concrete nouns first (e.g. "cinema seats theater", not "old cinema hall interior") — the search falls back to the first two words.
+To re-render a video that was built but never uploaded (e.g. after fixing its script), add json "rebuild": "<new word>";
+the next build deletes that never-uploaded release and renders it again once.
 
 ## QUALITY MODE (from 10 Dec 2026) — overrides "Growth mode" and "High-volume Shorts" below
 Why: after about 45 days the volume approach failed. Tech channel (UCHPMy7nkBRjsxoboR8I2L9Q): 154 videos, 1,252 views, 2 subscribers;
