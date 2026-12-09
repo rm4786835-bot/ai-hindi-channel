@@ -49,6 +49,15 @@ Rahul wants long videos of many different REAL stories — the kinds of true sto
 Rotate: business "रंक से राजा" builders (about half the week, Indian first — see BUSINESS FIRST below), survival against odds,
 real rescues and incidents (e.g. tunnel/cave/flood rescues), bravery (soldiers, police, firefighters, ordinary citizens),
 sports comebacks, scientists and inventors, social change-makers and unsung heroes, true stories from Indian history.
+Rahul also asked (9 Dec 2026, 22:14) for these kinds — tell them as TRUE stories too, mixed into the rotation:
+- सच्ची प्रेम कहानियाँ of public figures (e.g. P. K. Mahanandia cycling from India to Sweden for his wife), clean and respectful.
+- नौकरी / career struggle: real people who fought for a job or rose from a small job (exam toppers from poor homes, a peon or
+  clerk who became an officer, people who lost a job and rebuilt) — only public, well-reported people.
+- अच्छा आदमी बनाम बुरा आदमी: an honest officer, whistle-blower or hero set against a famous fraud or scam — only cases closed in
+  court, facts only, no living private person named.
+- दोस्ती और धोखा / देश के लिए: real betrayal-and-loyalty stories and bravery against terror (decorated soldiers, police, spies whose
+  stories are officially public). No attack details or violence detail; never blame a religion, community or region; at most
+  once a month (YouTube limits ads on terrorism topics).
 14–18 minutes: 2100–2600 spoken words (COUNT), but only as long as the verified material allows — never pad.
 BOOKS: never retell, summarize chapter by chapter, or copy text from any book — the book's words and structure belong to its author.
 Take the FACTS from 2–3 reliable sources (Britannica, official sites, government records, major newspapers, published interviews)
