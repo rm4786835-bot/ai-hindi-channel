@@ -83,6 +83,10 @@ then the key phrases and grammar are explained in Hindi, then a speaking drill. 
 ## Real-life success stories (money channel, daily at 14:00 IST, id successNN)
 12–13 minute documentary-style biographies of real people who built something big through struggle (founders, sportspeople,
 scientists, social entrepreneurs; Indian and global). About 1700–1900 spoken words, MadhurNeural voice, max_seconds 3000.
+BUSINESS FIRST (Rahul, 9 Dec 2026): he wants business "रंक से राजा" stories like Dhirubhai Ambani (petrol pump / Aden clerk) and
+Ratan Tata, not action films. So pick business builders — founders and self-made businesspeople who rose from small jobs or small
+towns (Indian first, global sometimes) — and use sportspeople/scientists only rarely. Example: success38 = Chandubhai Virani (Balaji Wafers).
+Action story films stay OFF (Rahul dropped them).
 STRICT ACCURACY: research with web search first and only state facts found in reliable sources (Britannica, official sites, major
 newspapers); mark anecdotes with "कहा जाता है / बताया जाता है"; never invent quotes, numbers or dialogue; mention criticism or
 controversies briefly and fairly. Footage is generic stock — never claim it shows the real person. Description cites the sources
