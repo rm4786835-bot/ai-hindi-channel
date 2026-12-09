@@ -9,7 +9,11 @@ jobs:
   test:
     strategy:
       matrix:
-        pid: [8946463, 8635685]
+        include:
+          - face: man
+            voice: hi-IN-MadhurNeural
+          - face: woman
+            voice: hi-IN-SwaraNeural
     runs-on: ubuntu-24.04
     timeout-minutes: 150
     steps:
@@ -47,14 +51,7 @@ jobs:
         run: |
           set -e
           export SADTALKER_DIR=$PWD/SadTalker
-          python - <<'PY'
-          import os, requests
-          h = requests.get("https://pixabay.com/api/", params={"key": os.environ["PIXABAY_API_KEY"], "id": "${{ matrix.pid }}"}, timeout=30).json()["hits"][0]
-          open("mascot.png", "wb").write(requests.get(h["largeImageURL"], timeout=60).content)
-          from PIL import Image
-          im = Image.open("mascot.png").convert("RGB"); im.save("mascot.jpg", quality=92); print(im.size)
-          PY
-          time python avatar_video.py --photo mascot.jpg --script avatar/sample_script.txt --out output/m${{ matrix.pid }}.mp4 --brand "Paisa Psychology"
-          ffmpeg -loglevel error -y -i output/m${{ matrix.pid }}.mp4 -vf "fps=1,scale=270:-1,tile=6x2" -frames:v 1 strip${{ matrix.pid }}.png
-          cp output/m${{ matrix.pid }}.mp4 mascot_${{ matrix.pid }}.mp4
-          gh release upload fonttest strip${{ matrix.pid }}.png mascot_${{ matrix.pid }}.mp4 --clobber
+          time python avatar_video.py --photo avatar/ai_${{ matrix.face }}.jpg --script avatar/sample_tech.txt --out output/face_${{ matrix.face }}.mp4 --voice ${{ matrix.voice }} --brand "AI Hindi"
+          ffmpeg -loglevel error -y -i output/face_${{ matrix.face }}.mp4 -vf "fps=1,scale=270:-1,tile=6x2" -frames:v 1 strip_${{ matrix.face }}.png
+          cp output/face_${{ matrix.face }}.mp4 face_${{ matrix.face }}.mp4
+          gh release upload fonttest strip_${{ matrix.face }}.png face_${{ matrix.face }}.mp4 --clobber

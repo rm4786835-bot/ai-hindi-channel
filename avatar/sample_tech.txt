@@ -1,0 +1,6 @@
+Phone की storage बार बार full हो जाती है? तो ये तीन काम अभी करो।
+पहला, WhatsApp में Settings, फिर Storage and data, फिर Manage storage खोलो।
+यहाँ बड़ी videos और forward की हुई files एक साथ delete हो जाती हैं।
+दूसरा, Google Photos में Free up space दबाओ, जिन photos का backup हो चुका है वो phone से हट जाएँगी।
+तीसरा, जो apps महीनों से नहीं खोले, उन्हें uninstall कर दो।
+Comment में बताओ, कितनी जगह खाली हुई।
