@@ -26,9 +26,11 @@ upload limit. YouTube does not monetize "inauthentic content" (July 2026 clarifi
 emotionally manipulative or distressing videos, and AI personas talking about sensitive topics such as finance or health — and the
 YPP review judges the whole channel. So: fewer videos, each one specific, useful and different.
 
-Per channel per day: 1 long video + 2 regular Shorts + 1 3D mascot Short (about 12 uploads a day in total, was about 22).
-- Money long: story film on Mon/Wed/Fri/Sun (moneyNN.txt, 20:00); success documentary on Tue/Thu/Sat (successNN, 14:00).
-  On Tue/Thu/Sat moneyNN has only Shorts (no moneyNN.txt). On Mon/Wed/Fri/Sun no successNN is written; skipped numbers are fine, never backfill.
+Per channel per day: 1 long video + 2 regular Shorts (9 uploads a day in total, was about 22).
+NO talking faces (9 Dec 2026): Rahul rejected the 3D cartoon mascot and realistic AI faces — no more scripts/mascot files.
+Every video uses real HD stock footage only.
+- Money long = a REAL STORY every day (successNN, 20:00; success38 stays at 14:00). Fictional family-drama films are STOPPED
+  (moneyNN.txt is no longer written; moneyNN holds only the 2 Shorts). See "Real stories" below.
 - Tech long every day, SEARCH-FIRST: one concrete problem or how-to that Indians actually search for (e.g. phone storage full,
   UPI payment failed but money deducted, WhatsApp account hacked, phone heating, battery drain, Aadhaar/PAN link status, spam calls).
   Check the phrase with web search first and use only current, verified steps. Title starts with the searched phrase
@@ -36,12 +38,26 @@ Per channel per day: 1 long video + 2 regular Shorts + 1 3D mascot Short (about 
   First two description lines answer the question; tags = the exact search phrases.
 - Every video must add something specific: exact menu paths, real numbers checked the same day, a real recent case with its source.
   No filler, no generic motivation.
-- Money stories: every plot and premise distinct. The "mocked → X साल बाद → twist" pattern at most once a day across all money Shorts.
-  No distress bait: no titles promising tears, no child suffering or deaths used for shock, no abuse scenes; uplifting endings.
-- Mascot Shorts: tech = one true phone/AI trick; english = one sentence or one common mistake; money = a funny, relatable everyday
-  money moment (month-end salary, shopping, family) — NO financial advice from the cartoon character.
+- Money Shorts: both are REAL too — one teaser of today's real story, one turning-point moment of a different real person
+  (or a true "क्या आप जानते हैं?" fact). No distress bait: no titles promising tears, no deaths or suffering used for shock.
+
 - Weekly review (Sundays): read learnings.md, pull the tech channel's analytics with the free monthly vidIQ credits
   (never buy credits), write what worked / what to stop into learnings.md, and follow learnings.md every day.
+
+## Real stories (Paisa Psychology long video, every day from 10 Dec 2026)
+Rahul wants long videos of many different REAL stories — the kinds of true stories that books get written about.
+Rotate: business "रंक से राजा" builders (about half the week, Indian first — see BUSINESS FIRST below), survival against odds,
+real rescues and incidents (e.g. tunnel/cave/flood rescues), bravery (soldiers, police, firefighters, ordinary citizens),
+sports comebacks, scientists and inventors, social change-makers and unsung heroes, true stories from Indian history.
+14–18 minutes: 2100–2600 spoken words (COUNT), but only as long as the verified material allows — never pad.
+BOOKS: never retell, summarize chapter by chapter, or copy text from any book — the book's words and structure belong to its author.
+Take the FACTS from 2–3 reliable sources (Britannica, official sites, government records, major newspapers, published interviews)
+and tell the story in our own words and our own order. A well-known book may be named once as a recommendation
+("इनकी ज़िंदगी पर किताब भी लिखी गई है: <title>, <author>"), without describing its contents.
+Not allowed: true crime with violence detail, private living people who are not public figures, ongoing court cases, politics.
+Footage is generic real stock — never claim it shows the real person or place; no photos of the real person.
+Same ids, file format and success_done.txt as "Real-life success stories" below; json "voice": "hi-IN-MadhurNeural",
+"max_seconds": 3000, publish_long 20:00. Description: hook, sources, "दृश्य प्रतीकात्मक stock footage हैं", chapters, comment prompt.
 
 ## Real footage (free, Pixabay or Pexels)
 If the PIXABAY_API_KEY (preferred) or PEXELS_API_KEY secret exists, every video uses real HD stock footage instead of the plain background, plus soft generated music.
@@ -49,7 +65,7 @@ In scripts put a line `@ english search words` before sentences to choose the fo
 `@ office team meeting`, `@ rupee notes counting`). Use concrete, visual English words (2–5 words), change it every 1–3 sentences
 so scenes follow the narration. Optional json keys: "stock_default" (fallback search), "thumb_query" (photo behind the thumbnail text).
 
-## Story films (Money channel, EVERY DAY)
+## Story films (Money channel) — STOPPED 9 Dec 2026, replaced by "Real stories"
 Every day the money long video is a "कहानी फिल्म": a 12–16 minute original fictional Indian story (about 2000–2600 spoken words)
 that teaches that day's plan_money.json topic through the characters' lives. json gets "voice": "hi-IN-MadhurNeural" (male storyteller)
 and "story": true; the Short is a teaser of the story's most gripping moment. Footage lines follow each scene's mood and setting
@@ -69,7 +85,7 @@ Besides <id>_short.txt you can add <id>_short2.txt and <id>_short3.txt. Their ti
 Viral Short rules: 25–40 seconds (60–90 words), the first sentence is the hook and must create curiosity or emotion within 2 seconds,
 one idea only, no intro/greeting, end with a line that loops back to the start or a cliffhanger ("भाग 2 में…").
 
-## Big emotional story films (Paisa Psychology is phone-verified)
+## Big emotional story films — STOPPED 9 Dec 2026 (Paisa Psychology is phone-verified; long videos allowed)
 Since 2 Nov 2026 the money channel's long video is a BIG emotional family story: 20–25 minutes (about 3000–3700 spoken words),
 json "max_seconds": 3000 so the length cap does not shorten it. Money lesson stays light, only in a short closing section.
 
