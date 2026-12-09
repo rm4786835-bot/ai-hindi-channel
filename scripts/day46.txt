@@ -1,0 +1,101 @@
+# सिकुड़ा हुआ sweater
+@ upset indian mother holding shrunk sweater close up
+सर्दी का पहला हफ़्ता। मम्मी ने बेटे का नया, ढाई हज़ार वाला woolen sweater, गर्म पानी में धो दिया। सुबह तक वो sweater, बच्चे के नाप का हो चुका था।
+@ clothing label symbols close up
+Sweater के अंदर एक छोटा सा label था। उस पर कुछ निशान बने थे। एक बाल्टी, एक हाथ, एक कटा हुआ गोला। किसी को समझ नहीं आया, उनका मतलब क्या है।
+@ young woman pointing phone camera label
+तब छोटी बहन ने phone निकाला, camera उस label पर रखा, और दो second में जवाब आ गया। हाथ से धोएँ, ठंडे पानी में, machine में नहीं।
+@ phone camera scanning objects
+वो app था, Google Lens। और ये उसका सिर्फ़ एक काम है। आज के video में, मैं आपको Google Lens के आठ ऐसे काम बताऊँगा, जो आपके रोज़ के पैसे, समय, और परेशानी बचाएँगे। आख़िर में एक छोटा quiz भी है।
+
+# ये क्यों ज़रूरी है
+@ indian family confused reading papers
+हमारे घरों में रोज़ ऐसी चीज़ें आती हैं, जो हमें समझ नहीं आतीं। English में लिखा कोई notice, गाड़ी में जलती कोई लाइट, machine पर कोई error code, या किसी packet पर छोटे अक्षरों में लिखी जानकारी।
+@ man typing long text phone frustrated
+और ज़्यादातर लोग, या तो अंदाज़ा लगाते हैं, या किसी से पूछने का इंतज़ार करते हैं, या पूरा text हाथ से type करते हैं।
+@ smartphone camera lens close up
+Google Lens का idea सीधा है। Type मत करो, बस दिखाओ। Camera जो देखता है, उसके बारे में Google आपको बता देता है।
+
+# Google Lens खोलें कैसे
+@ hand opening google app phone
+सबसे आसान तरीक़ा। अपने phone में Google app खोलिए। ऊपर search bar में एक camera का निशान दिखेगा। वही है Google Lens।
+@ phone photo gallery scrolling
+दूसरा तरीक़ा। Google Photos में कोई भी photo या screenshot खोलिए। नीचे Lens का button दिखेगा। यानी पुरानी photos पर भी ये काम करता है।
+@ phone camera app settings
+कई Android phones में, camera app के अंदर भी Lens का option होता है। Phone के हिसाब से नाम और जगह थोड़ी अलग हो सकती है। और हाँ, ये free है।
+
+# पहला और दूसरा काम: काग़ज़ से text, सीधे phone में
+@ visiting card table close up
+पहला काम। Text copy करना। मान लीजिए आपके पास किसी का visiting card है, या किसी किताब का पैराग्राफ़।
+@ phone selecting text on paper
+Lens से उस पर camera रखिए, और select text वाला button दबाइए। फिर जितना text चाहिए, उतना चुनिए, और Copy दबाइए। अब उसे WhatsApp, notes, या कहीं भी paste कर दीजिए।
+@ phone call button screen
+Android Authority के मुताबिक़, अगर text में phone नंबर है, तो वहीं Call का option आता है, और email पता है, तो Email का। Visiting card से नंबर save करना, दस second का काम।
+@ elderly man listening phone smiling
+दूसरा काम। सुनना। चुने हुए text को Lens पढ़कर सुना भी सकता है। उस text के options में Listen देखिए। जिन बुज़ुर्गों को छोटे अक्षर पढ़ने में दिक़्क़त है, उनके लिए ये बहुत काम का है।
+
+# तीसरा काम: कोई भी भाषा, अपनी भाषा में
+@ menu card foreign language restaurant
+तीसरा काम। Translate। Lens खोलकर Translate चुनिए, और camera किसी भी लिखे हुए text पर रखिए।
+@ phone translating sign screen
+Screen पर उसी जगह, आपकी चुनी हुई भाषा में, जैसे Hindi में, उसका मतलब दिखने लगता है। English का कोई notice हो, या दक्षिण भारत में किसी दुकान का board।
+@ student reading english letter confused
+School से आया English का circular, bank का कोई letter, या दवा के डिब्बे पर लिखे निर्देश, पहले समझिए, फिर फ़ैसला कीजिए। पर ध्यान रहे, दवा से जुड़ी किसी भी बात पर, आख़िरी बात डॉक्टर या chemist की ही मानिए।
+
+# चौथा काम: कपड़ों के label
+@ washing symbols label tag
+चौथा काम। वही, जिससे कहानी शुरू हुई थी। कपड़ों के label के निशान।
+@ woman scanning label phone laundry
+Android Authority के मुताबिक़, Lens से आप इन laundry symbols का मतलब खोज सकते हैं। बाल्टी में हाथ यानी हाथ से धोना। बाल्टी में नंबर यानी पानी का तापमान। कटा हुआ निशान यानी ये काम मत कीजिए।
+@ woolen clothes folded winter
+सर्दियों में sweater, शॉल, और jacket धोने से पहले, बस एक बार label scan कर लीजिए। हज़ारों रुपये के कपड़े बच जाएँगे।
+
+# पाँचवाँ और छठा काम: गाड़ी की लाइट, machine का error
+@ car dashboard warning lights close up
+पाँचवाँ काम। गाड़ी के dashboard पर अचानक कोई पीली या लाल लाइट जलने लगे, तो डरिए मत।
+@ man scanning car dashboard phone
+Android Authority के मुताबिक़, आप उस निशान को Lens से search कर सकते हैं, और साथ में अपनी गाड़ी की company और model भी लिख सकते हैं, ताकि जवाब ज़्यादा सही आए।
+@ mechanic checking car engine
+पर याद रखिए, लाल लाइट को हल्के में मत लीजिए। Lens आपको बताएगा कि लाइट किस बारे में है, पर गाड़ी की जाँच mechanic ही करेगा।
+@ washing machine display error code
+छठा काम। Washing machine, AC, या inverter पर कोई error code आए, जैसे E four।
+@ phone screen ai answer question
+उसकी photo लीजिए, और Lens से search कीजिए। Android Authority के मुताबिक़, उसके बाद आप Google के AI, Gemini से आगे सवाल भी पूछ सकते हैं, जैसे, क्या ये मैं ख़ुद ठीक कर सकता हूँ? कई बार जवाब होता है, बस filter साफ़ करो, और service वाले का बिल बच जाता है।
+
+# सातवाँ और आठवाँ काम: खाना और ख़रीदारी
+@ nutrition label packet close up
+सातवाँ काम। किसी biscuit या namkeen के packet के पीछे, nutrition label पर Lens रखिए। Android Authority के मुताबिक़, आप उसके बारे में आगे सवाल भी पूछ सकते हैं, जैसे, इसमें चीनी कितनी है?
+@ delicious indian dish plate restaurant
+और किसी शादी या restaurant में कोई dish पसंद आ गई, तो उसकी photo को Lens से search कीजिए। वो dish पहचानने, और उसकी recipe ढूँढने में मदद करता है।
+@ shoes shopping phone compare price
+आठवाँ काम। ख़रीदारी। किसी दोस्त के जूते, lamp, या bag पसंद आए, तो उस पर Lens रखिए। मिलते जुलते products, और उन्हें कहाँ से ख़रीद सकते हैं, उसके links आ जाते हैं।
+@ man checking website carefully
+बस एक सावधानी। जो link खुले, वो भरोसेमंद website है या नहीं, ये ज़रूर देखिए। बहुत सस्ते दाम वाली अनजान websites से बचिए।
+
+# तीन असली उदाहरण
+@ elderly father reading bank letter glasses
+पहला उदाहरण। पापा के पास bank से English में एक letter आया। बेटी ने Lens से Translate किया, और पता चला, बस KYC update की याद दिलाई गई थी। घबराने की कोई बात नहीं थी, और ये भी समझ आया, कि ये काम bank branch या bank के official app से ही करना है।
+@ young woman copying notes phone library
+दूसरा उदाहरण। College की नेहा ने library की किताब से दो पन्ने type करने की जगह, Lens से copy किए, और अपने notes में paste कर दिए। बीस मिनट का काम, दो मिनट में।
+@ man fixing washing machine filter
+तीसरा उदाहरण। सुरेश जी की washing machine पर error आया। Lens से search किया, पता चला पानी निकलने का filter भरा है। ख़ुद साफ़ किया, machine चल पड़ी।
+
+# आम गलतियाँ
+@ blurry photo phone close up
+पहली गलती। धुँधली photo। Text साफ़ और सीधा दिखे, रोशनी अच्छी हो, तभी जवाब सही आता है।
+@ man trusting phone blindly worried
+दूसरी गलती। हर जवाब पर आँख बंद करके भरोसा। Lens और AI गलत भी हो सकते हैं। दवा, पैसा, और गाड़ी की सुरक्षा जैसी बातों पर, जानकार से ज़रूर पूछिए।
+@ private documents table
+तीसरी गलती। Aadhaar, bank card, या किसी निजी document की photo को बेवजह scan करना, या कहीं share कर देना। निजी काग़ज़ों से दूर रखिए।
+
+# आज का action plan और quiz
+@ young man holding phone smiling action
+आज बस तीन काम कीजिए। एक, Google app में camera वाला निशान ढूँढिए। दो, अपने किसी sweater का label scan कीजिए। तीन, घर के बड़ों को Listen और Translate वाला काम सिखाइए।
+@ quiz question mark card
+अब quiz। गाड़ी में लाल warning लाइट जली, और Lens ने बता दिया कि वो किस बारे में है। अब आप क्या करेंगे? एक, उसे अनदेखा करेंगे। दो, Lens के भरोसे गाड़ी चलाते रहेंगे। तीन, गाड़ी सुरक्षित जगह रोककर mechanic से जाँच कराएँगे। Comment में जवाब लिखिए, एक, दो या तीन।
+
+# Recap
+@ phone camera different objects collage
+तो याद रखिए, Google Lens के आठ काम। Text copy, Listen, Translate, कपड़ों के label, गाड़ी की लाइट, machine का error, खाने का label और dish, और ख़रीदारी।
+@ young woman smiling subscribe phone
+ये video घर के उस इंसान को ज़रूर भेजिए, जो हर चीज़ हाथ से type करता है। Channel subscribe कीजिए। और कल शाम छह बजे, phone की एक ऐसी setting, जो आपके परिवार को ठगों से बचा सकती है।

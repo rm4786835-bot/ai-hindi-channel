@@ -1,0 +1,7 @@
+English video चल रहा है, पर आवाज़ समझ नहीं आती? Phone ख़ुद लिखकर दिखाएगा।
+इस feature का नाम है Live Caption।
+Settings खोलो, और search में लिखो, Live Caption।
+उसे on कर दो।
+अब phone में चल रही किसी भी video या call की आवाज़, नीचे लिखी हुई दिखेगी।
+ये ज़्यादातर नए Android phones में है, और भाषा phone के हिसाब से अलग हो सकती है।
+आपके phone में मिला? Comment करो।
