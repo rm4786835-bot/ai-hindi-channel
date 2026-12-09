@@ -36,6 +36,9 @@ Every video uses real HD stock footage only.
 - Money long = a REAL STORY every day (successNN, 20:00; success38 stays at 14:00). See "Real stories" below.
   PLUS a fictional family-drama story film on Mon/Wed/Fri only (moneyNN.txt, 14:00; Rahul asked to keep fiction too, 9 Dec 2026),
   same rules as "Big emotional story films" with QUALITY MODE limits: every premise new, no distress bait, "यह कहानी काल्पनिक है".
+  Fiction themes to rotate (Rahul, 9 Dec 2026): प्रेम कहानी (clean love story), नौकरी की कहानी (job/workplace), अच्छा आदमी बनाम
+  बुरा आदमी (two people's choices and their results), दोस्ती और धोखा (friend's betrayal; a fictional nameless desh-virodhi gang at most
+  once a month — never a real group, religion, community or region; no attack or violence detail; justice wins), plus family dramas.
   On Tue/Thu/Sat/Sun moneyNN holds only the 2 Shorts.
 - Tech long every day, SEARCH-FIRST: one concrete problem or how-to that Indians actually search for (e.g. phone storage full,
   UPI payment failed but money deducted, WhatsApp account hacked, phone heating, battery drain, Aadhaar/PAN link status, spam calls).
