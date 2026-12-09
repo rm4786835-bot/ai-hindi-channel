@@ -18,6 +18,31 @@ Script format: "# Section" lines; every sentence = one caption screen; numbers a
 English channel: a line starting with "EN:" is spoken by the Indian-English voice and shown in yellow; explain in Hindi, model sentences in EN lines.
 json keys: day, channel, brand, publish_long, publish_short, title, short_title, thumb [big, sub], description (with "Chapters:\n{chapters}" if long), short_description, tags.
 
+## QUALITY MODE (from 10 Dec 2026) — overrides "Growth mode" and "High-volume Shorts" below
+Why: after about 45 days the volume approach failed. Tech channel (UCHPMy7nkBRjsxoboR8I2L9Q): 154 videos, 1,252 views, 2 subscribers;
+Shorts held viewers about 16 seconds and only about 22% of Shorts views were "engaged"; all long videos together got 83 views.
+Paisa Psychology (@rahulmourya-n8d): about 250 videos, about 1,100 views, 5 subscribers. The money channel also hit YouTube's daily
+upload limit. YouTube does not monetize "inauthentic content" (July 2026 clarification): generic/repetitive or templated videos,
+emotionally manipulative or distressing videos, and AI personas talking about sensitive topics such as finance or health — and the
+YPP review judges the whole channel. So: fewer videos, each one specific, useful and different.
+
+Per channel per day: 1 long video + 2 regular Shorts + 1 3D mascot Short (about 12 uploads a day in total, was about 22).
+- Money long: story film on Mon/Wed/Fri/Sun (moneyNN.txt, 20:00); success documentary on Tue/Thu/Sat (successNN, 14:00).
+  On Tue/Thu/Sat moneyNN has only Shorts (no moneyNN.txt). On Mon/Wed/Fri/Sun no successNN is written; skipped numbers are fine, never backfill.
+- Tech long every day, SEARCH-FIRST: one concrete problem or how-to that Indians actually search for (e.g. phone storage full,
+  UPI payment failed but money deducted, WhatsApp account hacked, phone heating, battery drain, Aadhaar/PAN link status, spam calls).
+  Check the phrase with web search first and use only current, verified steps. Title starts with the searched phrase
+  (e.g. "Phone Storage Full? 7 तरीके…"), not with an invented family-drama story; at most a 2–3 sentence example inside the video.
+  First two description lines answer the question; tags = the exact search phrases.
+- Every video must add something specific: exact menu paths, real numbers checked the same day, a real recent case with its source.
+  No filler, no generic motivation.
+- Money stories: every plot and premise distinct. The "mocked → X साल बाद → twist" pattern at most once a day across all money Shorts.
+  No distress bait: no titles promising tears, no child suffering or deaths used for shock, no abuse scenes; uplifting endings.
+- Mascot Shorts: tech = one true phone/AI trick; english = one sentence or one common mistake; money = a funny, relatable everyday
+  money moment (month-end salary, shopping, family) — NO financial advice from the cartoon character.
+- Weekly review (Sundays): read learnings.md, pull the tech channel's analytics with the free monthly vidIQ credits
+  (never buy credits), write what worked / what to stop into learnings.md, and follow learnings.md every day.
+
 ## Real footage (free, Pixabay or Pexels)
 If the PIXABAY_API_KEY (preferred) or PEXELS_API_KEY secret exists, every video uses real HD stock footage instead of the plain background, plus soft generated music.
 In scripts put a line `@ english search words` before sentences to choose the footage (e.g. `@ indian student studying laptop`,
@@ -38,7 +63,7 @@ world and characters. No gore or glorified real-world violence; keep it cinemati
 Footage "@" lines: forest night, soldiers silhouette, helicopter, explosion distant, rain storm, abandoned building, running feet, sunrise.
 Description: "यह कहानी काल्पनिक है". Episodes may continue a story arc ("भाग 1, भाग 2") to bring viewers back.
 
-## Growth mode: 3 Shorts per id
+## Growth mode: 3 Shorts per id (replaced by QUALITY MODE above; file mechanics still apply)
 Besides <id>_short.txt you can add <id>_short2.txt and <id>_short3.txt. Their titles/descriptions/publish times go in json
 "extra_shorts": [{"title": ..., "description": ..., "publish": ISO}, {...}] (index 0 → _short2, 1 → _short3). Shorts are rendered at +12% speed.
 Viral Short rules: 25–40 seconds (60–90 words), the first sentence is the hook and must create curiosity or emotion within 2 seconds,
@@ -70,7 +95,7 @@ Real rendered lengths: day10 = about 1550 spoken words → about 13 min; eng09 =
 tech long ≤ about 1400 words, English conversation episode ≤ about 1250 words (count EN lines too), money story about 3200 words.
 en-IN-PrakashNeural (EN2) returns "No audio" from edge-tts; make_video.py now falls back to hi-IN-MadhurNeural for EN2 lines.
 
-## High-volume Shorts (from 5 Nov 2026)
+## High-volume Shorts (from 5 Nov 2026) — REPLACED by QUALITY MODE above (counts no longer apply)
 Shorts per day: money 8 (<id>_short.txt … <id>_short8.txt), english 5, tech 5. extra_shorts in json lists Shorts 2..N in order.
 Proven viral Shorts formats to rotate: complete 30-second emotional mini-stories with a twist (money); "क्या आप जानते हैं?" money/life facts;
 "इसे English में कैसे बोलेंगे?", "Spot the mistake", "1 word 3 meanings" (english); phone/AI tricks to try now, scam alerts (tech).
