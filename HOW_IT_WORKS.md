@@ -138,3 +138,20 @@ Shorts per day: money 8 (<id>_short.txt … <id>_short8.txt), english 5, tech 5.
 Proven viral Shorts formats to rotate: complete 30-second emotional mini-stories with a twist (money); "क्या आप जानते हैं?" money/life facts;
 "इसे English में कैसे बोलेंगे?", "Spot the mistake", "1 word 3 meanings" (english); phone/AI tricks to try now, scam alerts (tech).
 15–35 seconds, first 2 seconds = strongest line + strongest visual, end loops back or twists. Never duplicate an earlier Short.
+
+
+## Realistic AI scenes (built 10 Dec 2026; waiting for Rahul's free Cloudflare keys)
+Rahul (10 Dec): stock footage does not match the narration and does not look real. Fix: json "visuals": "real" makes the long
+video from photorealistic AI film stills, one picture per "@" line, with slow zoom/pan and cross-fades (make_video.py --real,
+anim2d.py REAL_STYLE). Pictures come from Cloudflare Workers AI FLUX-1-schnell: free 10,000 neurons a day, about 170 pictures,
+enough for one long video a day. It needs repo secrets CF_ACCOUNT_ID and CF_API_TOKEN (Rahul adds them once). The free
+Pollinations service now answers 402 after one picture from GitHub runners, so it cannot carry a video.
+- Without the keys the build falls back to stock footage automatically (warning in the log), so "visuals": "real" is safe.
+- In "real" videos write every "@" line as a full English scene description (who, where, era, action, light), e.g.
+  "@ a smiling young Indian man in a simple white shirt serving tea at a small 1970s cinema canteen counter". Never name or
+  copy a real person's face: describe an anonymous person. Add json "characters" (fixed look of the main person) for consistency.
+- The upload marks these videos as "altered or synthetic content"; the description must say "दृश्य AI से बनाए गए हैं (नाट्य
+  रूपांतरण), असली तस्वीरें नहीं".
+- Which channels use it: a file visuals_real.txt lists them (one per line: money / tech / english). If it lists a channel, its
+  long videos get "visuals": "real". Claude creates this file once Rahul has added the keys and liked the sample.
+- Test: push a change to .github/real-test.txt → workflow "Realistic AI scenes test" → release "fonttest" gets real_sample.mp4.

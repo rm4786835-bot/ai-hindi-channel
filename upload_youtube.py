@@ -102,7 +102,7 @@ def main():
     if os.path.exists(f"output/{day}.mp4") and f"{day}.mp4" not in skip:
         desc = open(f"output/{day}_description.txt", encoding="utf-8").read()
         vid = upload(tok, f"output/{day}.mp4", meta["title"], desc, meta.get("tags", []), cat, meta.get("publish_long"),
-                     synthetic=meta.get("visuals") == "real")
+                     synthetic=meta.get("visuals") == "real" and bool(os.environ.get("CF_ACCOUNT_ID")))
         if os.path.exists(f"output/{day}_thumb.jpg"):
             set_thumb(tok, vid, f"output/{day}_thumb.jpg")
     shorts = [("", meta.get("short_title") or meta["title"], meta.get("short_description", ""), meta.get("publish_short"))]

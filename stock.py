@@ -123,10 +123,14 @@ class ClipPool:
         else:
             # A vague first word alone ("indian", "old", "dark") returns random clips (e.g. lions for "indian ..."),
             # so it is never searched by itself; the last two words are tried instead.
-            words = query.split()
+            # long scene descriptions (written for AI pictures) -> keep the meaningful words for stock search
+            stop = {"a", "an", "the", "of", "in", "on", "at", "with", "and", "to", "from", "by", "his", "her", "their",
+                    "its", "is", "are", "for", "into", "out", "under", "beside", "behind", "after", "before", "some"}
+            words = [x.strip(",.") for x in query.split() if x.strip(",.").lower() not in stop][:5]
+            query_s = " ".join(words) or query
             vague = {"indian", "india", "old", "young", "dark", "small", "big", "large", "sad", "happy", "empty",
                      "simple", "modern", "fresh", "close", "beautiful", "deep", "slow", "strong", "worried"}
-            tries = [query, " ".join(words[:2]), " ".join(words[-2:])]
+            tries = [query_s, " ".join(words[:2]), " ".join(words[-2:])]
             if words and words[0].lower() not in vague:
                 tries.append(words[0])
             for q in dict.fromkeys(t for t in tries if t):
