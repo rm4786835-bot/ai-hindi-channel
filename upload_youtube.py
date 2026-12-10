@@ -31,8 +31,9 @@ def access_token(channel):
     return r.json()["access_token"]
 
 
-def upload(tok, path, title, desc, tags, category, publish_at):
-    status = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}
+def upload(tok, path, title, desc, tags, category, publish_at, synthetic=False):
+    # synthetic=True: realistic AI-made scenes -> YouTube's "altered or synthetic content" label
+    status = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": bool(synthetic)}
     if publish_at and dt.datetime.fromisoformat(publish_at) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=10):
         status["privacyStatus"] = "private"
         status["publishAt"] = dt.datetime.fromisoformat(publish_at).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -100,7 +101,8 @@ def main():
     skip = set(meta.get("already_uploaded", []))  # files uploaded by an earlier, partly failed run
     if os.path.exists(f"output/{day}.mp4") and f"{day}.mp4" not in skip:
         desc = open(f"output/{day}_description.txt", encoding="utf-8").read()
-        vid = upload(tok, f"output/{day}.mp4", meta["title"], desc, meta.get("tags", []), cat, meta.get("publish_long"))
+        vid = upload(tok, f"output/{day}.mp4", meta["title"], desc, meta.get("tags", []), cat, meta.get("publish_long"),
+                     synthetic=meta.get("visuals") == "real")
         if os.path.exists(f"output/{day}_thumb.jpg"):
             set_thumb(tok, vid, f"output/{day}_thumb.jpg")
     shorts = [("", meta.get("short_title") or meta["title"], meta.get("short_description", ""), meta.get("publish_short"))]

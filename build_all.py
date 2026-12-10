@@ -103,7 +103,8 @@ def main():
         extra = ["--font", FONT, "--default-query", dq] + (["--test"] if TEST else []) + (["--brand", meta["brand"]] if meta.get("brand") else [])
         files = []
         if os.path.exists(f"scripts/{day}.txt"):
-            sh([sys.executable, "make_video.py", f"scripts/{day}.txt"] + extra + (["--voice", meta["voice"]] if meta.get("voice") else []))
+            real = ["--real"] + (["--characters", meta["characters"]] if meta.get("characters") else []) if meta.get("visuals") == "real" else []
+            sh([sys.executable, "make_video.py", f"scripts/{day}.txt"] + extra + real + (["--voice", meta["voice"]] if meta.get("voice") else []))
             import fit_length
             fit_length.fit(f"output/{day}.mp4", meta.get("max_seconds"))
             files.append(f"output/{day}.mp4")

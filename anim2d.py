@@ -7,7 +7,12 @@ import requests
 FPS = 30
 STYLE = ("3D animated cartoon movie still, Pixar and Disney style 3D render, cute expressive Indian characters with big eyes, "
          "soft global illumination, vibrant colors, detailed Indian setting, cinematic depth of field, high quality, no text, no watermark")
+REAL_STYLE = ("cinematic film still, photorealistic, real Indian people and real Indian places, natural light, 35mm lens, "
+              "shallow depth of field, subtle film grain, documentary drama look, true-to-life faces and hands, highly detailed, "
+              "no text, no letters, no watermark, no logo")
+STYLES = {"cartoon": STYLE, "real": REAL_STYLE}
 API = "https://image.pollinations.ai/prompt/"
+_LAST = [0.0]   # time of the last Pollinations call: the free tier allows about one request per 15 seconds
 
 
 def _run(cmd, cwd=None):
@@ -51,27 +56,32 @@ def _pollinations(prompt, out, w, h, seed):
         return None
     url = API + urllib.parse.quote(prompt) + "?" + urllib.parse.urlencode(
         {"width": w, "height": h, "seed": seed, "model": "flux", "nologo": "true", "private": "true"})
-    for attempt in range(2):
+    for attempt in range(3):
+        wait = 16 - (time.time() - _LAST[0])
+        if wait > 0:
+            time.sleep(wait)
+        _LAST[0] = time.time()
         try:
-            r = requests.get(url, timeout=120)
+            r = requests.get(url, timeout=150)
             if r.status_code == 200 and r.headers.get("content-type", "").startswith("image") and len(r.content) > 20000:
                 open(out, "wb").write(r.content)
                 return out
             if r.status_code == 402:      # anonymous free tier exhausted -> stop asking
                 _DEAD.add("pol"); return None
+            print(f"  image service {r.status_code}, retrying")
         except Exception as e:
             print(f"  image service error {e}")
-        time.sleep(5)
+        time.sleep(10 * (attempt + 1))
     return None
 
 
-def draw(query, out, w, h, seed, characters=""):
-    """One 2D cartoon scene from a free image service. Returns path or None."""
-    prompt = f"{STYLE}. Scene: {query}." + (f" Characters: {characters}." if characters else "")
+def draw(query, out, w, h, seed, characters="", style="cartoon"):
+    """One scene picture (2D/3D cartoon or realistic film still) from a free image service. Returns path or None."""
+    prompt = f"{STYLES.get(style, STYLE)}. Scene: {query}." + (f" Characters: {characters}." if characters else "")
     return _cloudflare(prompt, out, seed) or _pollinations(prompt, out, w, h, seed)
 
 
-def build_scenes(chunks, w, h, work, characters="", seed0=1):
+def build_scenes(chunks, w, h, work, characters="", seed0=1, style="cartoon"):
     """chunks: [(query, seconds)] -> scenes.mp4 of animated 2D illustrations."""
     import stock
     d = os.path.join(work, "a2d"); os.makedirs(d, exist_ok=True)
@@ -81,13 +91,21 @@ def build_scenes(chunks, w, h, work, characters="", seed0=1):
     t0 = time.time()
     for i, (query, dur) in enumerate(chunks):
         img = os.path.join(d, f"{i:03d}.jpg")
-        got = draw(query, img, gw, gh, seed0 * 1000 + i, characters)
+        got = cache.get(query) if style == "real" and query in cache else None   # same scene line -> same picture
+        got = got or draw(query, img, gw, gh, seed0 * 1000 + i, characters, style)
+        if not got and style == "real":
+            print(f"::warning::AI image failed for scene {i + 1}, using a stock photo")
+            try:
+                got = stock.photo(" ".join(query.split()[:6]), img, landscape=w > h)
+            except Exception as e:
+                print("  stock photo failed:", e); got = None
         if not got:
             print(f"::warning::2D image failed for scene {i + 1}, using an illustration")
             got = stock.illustration(query, img, landscape=w > h, used=used)
         if not got:
             _run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
                   f"gradients=s={gw}x{gh}:c0=0x2b5876:c1=0x4e4376", "-frames:v", "1", img])
+        img = got or img
         cache[query] = img
         out = os.path.join(work, f"a2d{i:03d}.mp4")
         frames = max(2, int((dur + 0.5) * FPS))   # +0.5 s overlap for the cross-fade

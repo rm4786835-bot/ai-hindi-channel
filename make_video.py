@@ -137,9 +137,12 @@ def main():
     ap.add_argument("--cartoon", default=None, help="cartoon style with a talking character: narrator | dadi | teacher")
     ap.add_argument("--anim2d", action="store_true", help="2D animated cartoon scenes (free image service)")
     ap.add_argument("--characters", default="", help="fixed look of the main characters, for 2D mode")
+    ap.add_argument("--real", action="store_true", help="realistic AI film-still scenes drawn for every @ line (free image service)")
     ap.add_argument("--rate", default=None, help="speech speed, e.g. +12%%")
     ap.add_argument("--voice", default=None, help="Hindi narrator voice, e.g. hi-IN-MadhurNeural for stories")
     a = ap.parse_args()
+    if a.real:
+        a.anim2d = True
     global CHANNEL, VOICE, RATE
     if a.rate:
         RATE = a.rate
@@ -209,7 +212,8 @@ def main():
             cur_q = q; cur_d += d
         chunks.append((cur_q, cur_d))
         print(f"Drawing {len(chunks)} 2D animated scenes...")
-        anim2d.build_scenes(chunks, w, h, work, characters=a.characters, seed0=len(name) + sum(map(ord, name)))
+        anim2d.build_scenes(chunks, w, h, work, characters=a.characters, seed0=len(name) + sum(map(ord, name)),
+                            style="real" if a.real else "cartoon")
         stock.make_music(os.path.join(work, "music.wav"), seed=len(name))
         print("Rendering video...")
         run(["ffmpeg", "-y", "-i", "scenes.mp4", "-i", "voice.m4a", "-stream_loop", "-1", "-i", "music.wav",

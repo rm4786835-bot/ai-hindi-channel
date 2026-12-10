@@ -18,7 +18,8 @@ for day in args:
     if pub and dt.datetime.fromisoformat(pub) < dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=10):
         pub = None
     desc = open(f"output/{day}_description.txt", encoding="utf-8").read()
-    vid = U.upload(tok, f"output/{day}.mp4", meta["title"], desc, meta.get("tags", []), U.CATEGORY[meta["channel"]], pub)
+    vid = U.upload(tok, f"output/{day}.mp4", meta["title"], desc, meta.get("tags", []), U.CATEGORY[meta["channel"]], pub,
+                   synthetic=meta.get("visuals") == "real")
     if os.path.exists(f"output/{day}_thumb.jpg"):
         U.set_thumb(tok, vid, f"output/{day}_thumb.jpg")
     old = open("output/uploaded.txt", encoding="utf-8").read() if os.path.exists("output/uploaded.txt") else ""
