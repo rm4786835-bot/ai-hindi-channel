@@ -1,0 +1,39 @@
+{
+ "day": "day47",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "indian man using smartphone payment",
+ "thumb_query": "shocked indian man looking at phone close up",
+ "publish_long": "2026-12-10T18:00:00+05:30",
+ "publish_short": "2026-12-10T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "UPI पैसा अटका? Bank देगा हर दिन ₹100 #shorts",
+   "description": "RBI के 20 सितंबर 2019 के circular (failed transactions का TAT और compensation) के मुताबिक़: किसी व्यक्ति को भेजा UPI पैसा credit न हो तो auto-reversal की सीमा T+1 दिन, merchant payment में T+5 दिन; उसके बाद देरी के हर दिन ₹100 का compensation।\nRefund के लिए कोई UPI PIN माँगे तो वो ठगी है। शिकायत: app → bank → NPCI → RBI Ombudsman (cms.rbi.org.in)।\n\nSource: RBI circular DPSS.CO.PD No.629/02.01.014/2019-20 (rbi.org.in)\n\n#shorts #UPI #UPIRefund #RBI #AIHindi",
+   "publish": "2026-12-10T22:30:00+05:30"
+  }
+ ],
+ "title": "UPI Payment Failed पर पैसे कट गए? ऐसे वापस मिलेंगे (2026)",
+ "short_title": "Payment fail, पैसे कटे? दोबारा Pay मत करना #shorts",
+ "thumb": [
+  "पैसे कटे?",
+  "ऐसे वापस मिलेंगे"
+ ],
+ "description": "UPI payment failed पर पैसे कट गए? घबराइए मत: RBI के नियम के मुताबिक़ किसी व्यक्ति को भेजा पैसा credit न हो तो अगले दिन (T+1) तक, और दुकान/merchant payment में 5 दिन (T+5) तक अपने आप वापस आना चाहिए।\nदेर होने पर bank को देरी के हर दिन ₹100 compensation देना होता है; शिकायत का क्रम: payment app → bank → NPCI → RBI Ombudsman (cms.rbi.org.in)।\n\nइस video में: payment fail होने की वजहें, Pending/Failed/Success का मतलब, दोबारा pay क्यों नहीं करना, transaction ID और सबूत, app में शिकायत (Google Pay का उदाहरण), bank और NPCI, RBI Ombudsman, refund scam से बचाव, और recap।\n(App और option के नाम app version और phone के हिसाब से अलग हो सकते हैं। Fraud हुआ हो तो तुरंत 1930 या cybercrime.gov.in।)\n\nChapters:\n{chapters}\n\nSources: RBI circular on TAT and customer compensation for failed transactions (20 Sep 2019, rbi.org.in); NPCI UPI Dispute Redressal Mechanism (npci.org.in); Google Pay Help (support.google.com/pay/india).\n\nComment में बताइए: आपका पैसा कभी अटका था? कितने दिन में लौटा?\n\n#UPI #UPIPaymentFailed #UPIRefund #DigitalPayment #AIHindi",
+ "short_description": "Payment fail हुआ और पैसे कट गए? तुरंत दोबारा pay मत कीजिए, पैसा दो बार कट सकता है। Screenshot लीजिए, transaction ID नोट कीजिए। व्यक्ति को भेजा पैसा नियम के मुताबिक़ अगले दिन तक लौटना चाहिए (RBI circular, 2019)। पूरा तरीका आज शाम 6 बजे की video में।\n\n#shorts #UPI #UPIPaymentFailed #AIHindi",
+ "tags": [
+  "upi payment failed but money deducted",
+  "upi transaction failed paise kat gaye",
+  "upi failed money debited kya kare",
+  "upi refund kitne din me aata hai",
+  "upi payment failed refund",
+  "upi complaint kaise kare",
+  "npci complaint upi",
+  "rbi ombudsman complaint upi",
+  "google pay payment failed money deducted",
+  "phonepe payment failed money deducted",
+  "upi pending transaction",
+  "upi refund rules 2026",
+  "AI Hindi"
+ ]
+}

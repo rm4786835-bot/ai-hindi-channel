@@ -1,0 +1,107 @@
+# पैसे कट गए, payment fail
+@ shocked man looking phone screen
+UPI payment fail हो गया, और account से पैसे भी कट गए? घबराइए मत। ज़्यादातर मामलों में ये पैसा अपने आप वापस आता है, और देर हो जाए, तो bank को हर दिन के सौ रुपये का हर्जाना भी देना पड़ता है।
+@ phone banking app screen close up
+इस video में मैं बताऊँगा, पैसा कब तक लौटना चाहिए, आज ही क्या करें, शिकायत कहाँ और कैसे करें, और कौन सी एक गलती आपका पैसा हमेशा के लिए डुबो सकती है।
+@ young man shop counter payment
+एक छोटा सा उदाहरण। रवि ने किराने की दुकान पर पाँच सौ रुपये का payment किया। Screen पर लिखा, failed, पर bank का message आया, पाँच सौ debited। आज हम यही गुत्थी सुलझाएँगे।
+
+# ऐसा होता क्यों है
+@ server room lights network
+UPI payment में तीन चार हिस्से होते हैं। आपका app, आपका bank, सामने वाले का bank, और बीच में NPCI का system।
+@ phone weak signal network
+अगर इनमें से कोई एक हिस्सा बीच में रुक जाए, तो गड़बड़ होती है। जैसे सामने वाले bank का server धीमा हो, बीच में आपका network चला जाए, या request का समय ख़त्म हो जाए।
+@ bank building exterior city
+तब आपके bank से पैसा निकल चुका होता है, पर सामने तक पहुँचने की पक्की ख़बर नहीं आती। पैसा गायब नहीं हुआ है। वो बस रास्ते में अटका है।
+
+# पहला कदम: दोबारा pay मत कीजिए
+@ hand stop gesture phone
+सबसे पहला नियम। घबराकर तुरंत दोबारा payment मत कीजिए।
+@ shopkeeper waiting counter customer
+कई बार पहला payment बाद में सफल हो जाता है। अगर आपने दोबारा भेज दिया, तो पैसा दो बार कट सकता है, और दूसरी वापसी के लिए आपको अलग से भागदौड़ करनी पड़ेगी।
+@ man calling phone shop
+दुकान पर हैं, तो दुकानदार से कहिए कि वो अपने app या bank में देख ले कि पैसा आया या नहीं। अगर नहीं आया, और बहुत ज़रूरी हो, तो cash दीजिए, या थोड़ा रुकिए।
+
+# Pending, Failed और सामने वाले का statement
+@ phone screen loading status
+अब status ध्यान से पढ़िए। अगर app में Pending या Processing लिखा है, तो मतलब फ़ैसला अभी हुआ ही नहीं। ऐसे में ये payment या तो पूरा होगा, या अपने आप वापस आएगा।
+@ man waiting checking watch phone
+Google Pay की help page के मुताबिक़, ऐसे मामलों में bank आमतौर पर तीन कामकाजी दिन तक लेते हैं। तब तक बार बार शिकायत करने से कुछ तेज़ नहीं होता।
+@ phone failed red cross screen
+अगर Failed लिखा है, और पैसा कट गया है, तो वो पैसा वापसी के रास्ते पर है। अगर Success लिखा है, पर सामने वाला कहता है पैसा नहीं मिला, तो पहले उनसे कहिए कि वो अपना bank statement देखें, सिर्फ़ app की history नहीं।
+@ two men comparing phones
+कई बार पैसा पहुँच चुका होता है, बस app में देर से दिखता है। Statement में आपके नाम से entry मिल जाए, तो मामला वहीं ख़त्म।
+@ person checking bank passbook
+और एक काम की आदत। अपने bank का SMS alert और app का notification चालू रखिए, ताकि हर debit और हर वापसी की ख़बर उसी वक़्त मिल जाए। आजकल ज़्यादातर लोग statement तभी देखते हैं, जब कोई परेशानी आती है।
+
+# दूसरा कदम: सबूत संभालिए
+@ phone screenshot transaction screen
+अब उस payment का screenshot लीजिए। उसमें बारह अंकों का UPI transaction ID होता है, कुछ apps में इसे UPI reference number या UTR भी कहते हैं।
+@ notebook writing date time
+साथ में तारीख़, समय, रक़म, और सामने वाले का UPI ID नोट कर लीजिए। Bank का debit वाला SMS भी delete मत कीजिए। शिकायत में यही सब काम आएगा।
+
+# पैसा कब तक लौटना चाहिए
+@ calendar date marking pen
+Reserve Bank ने सितंबर दो हज़ार उन्नीस के एक circular में failed transactions के लिए समय सीमा तय की है।
+@ two friends phone money transfer
+अगर आपने किसी व्यक्ति को पैसे भेजे, आपका account debit हुआ, पर उसके account में credit नहीं हुआ, तो पैसा ज़्यादा से ज़्यादा अगले दिन तक अपने आप वापस आ जाना चाहिए। यानी transaction का दिन, और एक दिन।
+@ shop counter qr code payment
+अगर दुकान या किसी online merchant को payment किया, और merchant को पुष्टि नहीं मिली, तो वापसी की सीमा है, पाँच दिन।
+@ rupee notes counting hands
+और अगर bank इस समय सीमा के बाद भी पैसा नहीं लौटाता, तो RBI के नियम के मुताबिक़, उसे देरी के हर दिन के सौ रुपये हर्जाने के तौर पर देने होते हैं।
+@ bank statement paper close up
+वापसी आपके bank statement में अक्सर REV या RET जैसे शब्दों के साथ दिखती है, उसी transaction number के साथ। इसलिए सिर्फ़ app नहीं, bank का statement भी देखिए।
+
+# तीसरा कदम: app में शिकायत
+@ phone app help menu
+अगर समय सीमा निकल गई, तो सबसे पहले उसी app में शिकायत कीजिए, जिससे payment किया था।
+@ payment app history screen
+उदाहरण के लिए, Google Pay की help page के मुताबिक़, transaction history खोलिए, वो payment चुनिए, Having issues दबाइए, फिर Payment issue, और Create a ticket।
+@ phone uploading document screen
+फिर screen पर जो कहा जाए, वो कीजिए। App bank statement माँगे, तो वो भी लगा दीजिए। PhonePe, Paytm, BHIM, और bank के अपने app में भी Help या Support के अंदर ऐसा ही option होता है।
+@ phone settings menu different brands
+ध्यान रहे, option के नाम हर app, app के version, और phone के हिसाब से थोड़े अलग हो सकते हैं। मतलब वही ढूँढिए, transaction का help या report issue।
+@ person reading ticket number phone
+शिकायत के बाद जो ticket या complaint number मिले, उसे संभालकर रखिए।
+
+# चौथा कदम: bank, फिर NPCI
+@ bank customer service desk
+अगर app से हल नहीं निकला, तो अपने bank की customer care, या branch में शिकायत दीजिए। वही transaction ID, screenshot, और complaint number साथ रखिए।
+@ office documents laptop desk
+NPCI की website पर UPI dispute redressal का पूरा क्रम लिखा है। पहले app, फिर उस app का bank, फिर आपका अपना bank, फिर NPCI, और आख़िर में Banking Ombudsman।
+@ man typing complaint laptop
+NPCI की website npci dot org dot in पर UPI की शिकायत दर्ज करने का रास्ता भी है। पर पहले ऊपर वाले कदम पूरे कीजिए।
+
+# पाँचवाँ कदम: RBI Ombudsman
+@ government building india
+अगर bank ने तीस दिन में जवाब नहीं दिया, या जवाब से आप संतुष्ट नहीं हैं, तो आप RBI की Integrated Ombudsman Scheme में शिकायत कर सकते हैं।
+@ laptop online form filling
+इसकी website है, cms dot rbi dot org dot in। ये free है। वहाँ transaction की जानकारी, bank को दी गई शिकायत की copy, और screenshots लगाइए।
+
+# क्या बिल्कुल नहीं करना
+@ man searching phone google worried
+अब सबसे ज़रूरी हिस्सा। Refund के लिए Google पर customer care number search मत कीजिए। ठग नकली helpline numbers डालकर रखते हैं।
+@ phone incoming call warning
+कोई भी call करके कहे कि refund के लिए UPI PIN डालिए, कोई link खोलिए, या screen share वाला app install कीजिए, तो समझ जाइए, ये ठगी है।
+@ hand covering phone pin entry
+याद रखिए, पैसा पाने के लिए कभी UPI PIN नहीं डालना पड़ता। PIN सिर्फ़ पैसा भेजने के लिए है। और OTP या PIN किसी को मत बताइए, bank वाले को भी नहीं।
+@ social media post phone typing
+एक और गलती। गुस्से में social media पर शिकायत डालते समय, अपना account number, phone number, या पूरा transaction screenshot public में मत डालिए। ठग ऐसी posts ढूँढते रहते हैं, और फिर bank के नाम से आपको call करते हैं। ज़रूरत हो, तो सिर्फ़ company के official account पर private message कीजिए।
+@ police cyber cell helpline
+अगर payment fail नहीं हुआ, बल्कि किसी ने धोखे से पैसे निकलवाए, तो वो failed transaction नहीं, cyber fraud है। तब तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए।
+
+# Recap
+@ checklist notebook pen
+चलिए जल्दी से दोहरा लेते हैं। एक, तुरंत दोबारा pay मत कीजिए। दो, screenshot और transaction ID संभालिए।
+@ calendar phone bank statement
+तीन, व्यक्ति को भेजे पैसे के लिए अगले दिन तक, और दुकान वाले payment के लिए पाँच दिन तक इंतज़ार कीजिए, और bank statement देखिए।
+@ phone help screen complaint
+चार, फिर app में शिकायत, फिर bank, फिर NPCI, और तीस दिन बाद RBI Ombudsman। पाँच, देरी पर हर दिन सौ रुपये का हर्जाना आपका हक़ है। और छह, PIN, OTP, या नकली helpline से दूर रहिए।
+@ happy man phone money received
+रवि का पाँच सौ रुपया, अगले दिन सुबह, REV लिखकर वापस आ गया था।
+
+# अगली video
+@ people watching phone comment
+Comment में बताइए, क्या आपका कभी पैसा अटका था? कितने दिन में वापस आया? आपका अनुभव दूसरों के काम आएगा।
+@ young man smiling phone subscribe
+ऐसी काम की phone और पैसे की जानकारी के लिए channel subscribe कीजिए। अगली video में बताऊँगा, गलत UPI ID पर पैसे चले जाएँ तो क्या करें। मिलते हैं।
