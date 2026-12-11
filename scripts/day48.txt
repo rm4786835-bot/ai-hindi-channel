@@ -1,0 +1,115 @@
+# Storage full, पर photos नहीं हटानी
+@ phone storage full warning screen
+Phone पर बार बार लिखा आता है, storage full? नई photo नहीं खिंचती, WhatsApp की video download नहीं होती, और phone धीमा हो गया है?
+@ man scrolling phone gallery photos
+अच्छी ख़बर ये है, कि ज़्यादातर phones में कई GB जगह, एक भी याद वाली photo delete किए बिना, वापस मिल सकती है।
+@ young woman holding phone thinking
+इस video में मैं आपको आठ तरीके बताऊँगा, सबसे आसान से शुरू करके। साथ में ये भी, कि कौन सी गलती आपकी photos हमेशा के लिए मिटा सकती है।
+@ settings menu phone screen
+एक बात पहले ही। Phone की company और Android version के हिसाब से, menu के नाम थोड़े अलग हो सकते हैं। मैं ज़्यादातर Google की help pages वाले नाम बताऊँगा। आपके phone में नाम थोड़ा अलग हो, तो Settings के search box में वही शब्द लिखकर ढूँढ लीजिए।
+
+# Storage भरता क्यों है
+@ phone apps icons home screen
+पहले समझ लीजिए, जगह जाती कहाँ है। ज़्यादातर phones में चार चीज़ें सबसे ज़्यादा जगह खाती हैं।
+@ whatsapp group chat videos
+पहली, WhatsApp की photos और videos, ख़ासकर groups वाली, जो अपने आप download होती रहती हैं।
+@ camera taking video close up
+दूसरी, अपनी खींची photos और videos। चार K में बनाई एक मिनट की video भी, कई सौ MB ले सकती है।
+@ phone loading apps update
+तीसरी, apps और उनका cache, यानी वो अस्थायी files जो apps तेज़ चलने के लिए जमा करती हैं। और चौथी, Downloads folder, जहाँ पुरानी PDF, APK और forward हुई files पड़ी रहती हैं।
+@ finger tapping settings storage
+तो सबसे पहले, Settings खोलिए, फिर Storage। यहाँ आपको दिख जाएगा, कि कौन सी चीज़ कितनी जगह ले रही है। जो सबसे बड़ी हो, पहले उसी पर काम कीजिए।
+
+# तरीका एक: WhatsApp की सफ़ाई
+@ person using whatsapp phone
+ज़्यादातर Indian phones में सबसे बड़ा चोर WhatsApp है। WhatsApp खोलिए, Settings में जाइए, फिर Storage and data, और फिर Manage storage।
+@ phone screen list large files
+यहाँ WhatsApp ख़ुद दो ढेर बनाकर दिखाता है। Larger than five MB, यानी बड़ी files, और Forwarded many times, यानी वो good morning videos और messages जो कई बार forward होकर आए हैं।
+@ selecting files delete phone
+इन्हें खोलिए, size के हिसाब से देखिए, और जो काम की नहीं, उन्हें चुनकर एक साथ delete कीजिए। नीचे chats की list भी होती है, जहाँ दिखता है कि किस group ने सबसे ज़्यादा जगह घेरी है।
+@ phone gallery folder whatsapp images
+अब आगे के लिए एक setting। WhatsApp के Settings में Chats के अंदर Media visibility बंद कर दीजिए। इससे नई photos और videos आपकी gallery में अपने आप नहीं दिखेंगी। साथ ही Storage and data में, Media auto download के तीनों options में, सिर्फ़ ज़रूरी चीज़ें रखिए। Mobile data पर videos बंद कर दीजिए।
+
+# तरीका दो: Google Photos से Free up space
+@ phone photo backup cloud
+अब आपकी अपनी photos। अगर आप Google Photos में backup लेते हैं, तो वो photos, जिनकी copy पहले से cloud में सुरक्षित है, phone से हटाई जा सकती हैं। Photos मिटती नहीं, बस phone की जगह ख़ाली होती है।
+@ google photos app profile menu
+Google Photos खोलिए, ऊपर अपनी profile photo पर tap कीजिए, और Free up space on this device चुनिए। App बताएगा कि कितनी जगह ख़ाली होगी।
+@ warning sign phone backup
+पर ध्यान दीजिए। Google की help page साफ़ कहती है, पहले पक्का कर लीजिए कि backup ठीक से हुआ है। Backup का निशान देख लीजिए।
+@ woman checking photos online laptop
+इसके बाद ये photos, phone की गैलरी में, बिना internet के, या Google account से sign out होने पर नहीं दिखेंगी। Photos app या photos dot google dot com पर दिखेंगी। और पिछले तीस दिनों की कुछ photos phone पर ही रह सकती हैं।
+@ cloud storage icon phone
+एक और सच्चाई। Google account में मुफ़्त जगह पंद्रह GB है, और वो Gmail, Drive और Photos में बँटती है। वो भर जाए, तो या पुरानी चीज़ें हटानी होंगी, या storage ख़रीदनी होगी। इसलिए backup लेने से पहले भी, धुंधली और दोहराई photos हटा दीजिए।
+
+# तरीका तीन: Files app का Clean
+@ phone files app folders
+तीसरा तरीका। बहुत से Android phones में Files by Google, या company की अपनी file manager app होती है। उसमें Clean या Clean up जैसा option होता है।
+@ phone cleaning junk suggestions
+ये app ख़ुद सुझाव देती है। Junk files, यानी बेकार अस्थायी files, एक जैसी दिखने वाली duplicate photos, बड़ी files, और पुराने screenshots।
+@ thumb scrolling selecting items
+हर सुझाव खोलकर देखिए, फिर चुनिए। आँख बंद करके सब मत हटाइए, ख़ासकर duplicate वाली list में, एक बार देख लीजिए कि ज़रूरी copy बची रहे।
+@ settings storage free up space
+कई नए Android phones में, Google के मुताबिक़ Settings, फिर Storage, फिर Free up space में भी ऐसी ही सूची मिलती है। और वहीं Smart storage नाम की setting होती है, जो storage लगभग भरने पर, backup हो चुकी photos अपने आप हटा देती है।
+
+# तरीका चार: Downloads folder
+@ download folder phone files
+चौथा तरीका सबसे भूला हुआ है। Files app में Downloads folder खोलिए, और size के हिसाब से sort कीजिए।
+@ pdf documents list phone
+यहाँ सालों पुरानी PDF, किसी form की copies, movies, और APK files पड़ी मिलेंगी। APK यानी apps की install files, एक बार app लग गई, तो उनका कोई काम नहीं।
+@ laptop usb cable phone
+जो files ज़रूरी हैं, पर रोज़ नहीं चाहिए, जैसे पुरानी शादी की videos, उन्हें USB cable से computer या pen drive में ले जाइए, और फिर phone से हटाइए।
+
+# तरीका पाँच: App का cache साफ़ कीजिए
+@ app settings storage cache screen
+पाँचवाँ तरीका। Settings में Apps खोलिए, कोई भारी app चुनिए, जैसे browser, Instagram या कोई video app, फिर Storage and cache, और Clear cache।
+@ hand pointing two buttons screen
+यहाँ दो buttons होते हैं, और फ़र्क़ समझना बहुत ज़रूरी है। Clear cache से सिर्फ़ अस्थायी files हटती हैं। आपका login और data बचा रहता है।
+@ stop hand warning red
+पर Clear storage, या Clear data, दबाया, तो Google के मुताबिक़ उस app का सारा data हमेशा के लिए मिट जाता है। WhatsApp जैसी app पर ये गलती से भी मत दबाइए।
+
+# तरीका छह: App हटाइए नहीं, Archive कीजिए
+@ phone many apps unused
+छठा तरीका नए Android phones के लिए है। कई apps हम महीनों नहीं खोलते, पर uninstall करने से डरते हैं, कि data चला जाएगा।
+@ app icon faded home screen
+इसके लिए Android में Archive का option आया है। Settings में Apps, फिर वो app चुनिए, और Archive दबाइए। App का भारी हिस्सा हट जाता है, पर उसका icon और आपका data बचा रहता है।
+@ tapping app icon download
+जब ज़रूरत हो, फीके icon पर tap कीजिए, और app वापस आ जाएगी। अगर आपके phone में Archive नहीं दिखता, तो वो apps uninstall कीजिए, जो सच में बेकार हैं। Play Store से बाद में फिर से मुफ़्त में लगा सकते हैं।
+@ iphone settings storage screen
+और iPhone वालों के लिए। Settings, फिर General, फिर iPhone Storage। यहाँ Offload Unused Apps का सुझाव मिलता है। Apple के मुताबिक़ offload करने पर app हटती है, पर उसके documents और data रहते हैं।
+
+# तरीका सात: Videos और streaming apps
+@ watching downloaded videos phone
+सातवाँ तरीका। YouTube, Netflix, music apps और Telegram, सब अपनी downloads अलग रखते हैं, जो gallery में नहीं दिखतीं।
+@ telegram app storage settings
+Telegram में Settings, फिर Data and Storage, फिर Storage Usage में जाकर cache साफ़ कर सकते हैं। YouTube Music में profile photo, फिर Settings, फिर Downloads and storage में Clear downloads मिलता है।
+@ camera settings resolution
+और कैमरा में, हर video चार K में मत बनाइए। रोज़ की videos के लिए, ten eighty p काफ़ी है, और जगह बहुत कम लेती है।
+
+# तरीका आठ: Recycle bin और Trash
+@ trash bin icon phone
+आठवाँ, और सबसे मज़ेदार। आपने photos delete कीं, पर जगह ख़ाली नहीं हुई? क्योंकि वो पहले Trash या Recycle bin में जाती हैं, और वहाँ लगभग तीस दिन पड़ी रहती हैं।
+@ gallery app recycle bin
+Gallery या Photos app में Trash या Recycle bin खोलिए, एक बार देख लीजिए कि कुछ ज़रूरी तो नहीं, फिर उसे ख़ाली कीजिए। याद रखिए, यहाँ से हटाने के बाद photo वापस नहीं आती।
+
+# ये गलतियाँ मत कीजिए
+@ fake cleaner app warning
+अब तीन गलतियाँ, जो लोग storage के चक्कर में करते हैं।
+@ suspicious app download screen
+पहली। Play Store के बाहर से, या अनजान links से, कोई cleaner या booster app मत डालिए। ऐसी apps अक्सर ज़रूरत से ज़्यादा permissions माँगती हैं, और phone की जगह भी खुद ही खाती हैं।
+@ phone reset screen warning
+दूसरी। Backup देखे बिना factory reset मत कीजिए। उससे सब कुछ मिट जाता है।
+@ folder system files warning
+तीसरी। Android या System नाम के folders में घुसकर, अनजान files मत मिटाइए। Phone ठीक से चलना बंद हो सकता है।
+@ phone repair service center
+और अगर इन सबके बाद भी storage बिना वजह भरा दिखे, या phone बार बार अटके, तो company के authorised service centre पर दिखाइए। Personal photos वाला phone, सड़क किनारे की दुकान पर बिना backup के मत छोड़िए।
+
+# Recap
+@ notebook checklist writing
+तो एक बार फिर, आठ तरीके। एक, WhatsApp का Manage storage और Media visibility। दो, Google Photos का Free up space, backup देखकर। तीन, Files app का Clean। चार, Downloads folder।
+@ happy man phone storage free
+पाँच, apps का Clear cache, Clear storage नहीं। छह, Archive या Offload। सात, streaming apps की downloads और कैमरा की setting। और आठ, Trash ख़ाली करना।
+@ people watching phone comment
+Comment में बताइए, इनमें से किस तरीके से आपको सबसे ज़्यादा जगह मिली, कितने GB।
+@ phone heating hand close up
+Channel subscribe कीजिए। अगली video में, phone गरम क्यों होता है, और उसे ठंडा रखने के सही तरीके।

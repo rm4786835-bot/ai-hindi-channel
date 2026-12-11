@@ -1,0 +1,40 @@
+{
+ "day": "day48",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "phone storage full screen",
+ "thumb_query": "worried indian man looking at phone close up",
+ "publish_long": "2026-12-11T18:00:00+05:30",
+ "publish_short": "2026-12-11T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "App uninstall मत करो, Archive करो #shorts",
+   "description": "कम इस्तेमाल होने वाली app uninstall करने के बजाय Archive कीजिए: Settings → Apps → app चुनिए → Archive। Google Help के मुताबिक़ app का software हटता है, पर icon और data बचा रहता है; फीके icon पर tap करके app वापस लाइए। (Menu के नाम phone company के हिसाब से अलग हो सकते हैं; हर phone में ये option नहीं होता।)\n\nSource: Google Play Help, \"Archive apps\" (support.google.com/googleplay/answer/15523443)\n\n#shorts #PhoneStorage #AndroidTips #AIHindi",
+   "publish": "2026-12-11T22:30:00+05:30"
+  }
+ ],
+ "title": "Phone Storage Full? बिना Photos Delete किए 8 तरीके (2026)",
+ "short_title": "Gallery में फ़ालतू photos? ये 1 WhatsApp setting #shorts",
+ "thumb": [
+  "STORAGE FULL?",
+  "Photos बचाकर 8 तरीके"
+ ],
+ "description": "Phone storage full है? बिना अपनी photos delete किए जगह बनाइए: सबसे पहले WhatsApp में Settings → Storage and data → Manage storage खोलकर बड़ी (5 MB से बड़ी) और कई बार forward हुई files हटाइए, और Google Photos में backup देखकर profile photo → Free up space on this device दबाइए।\nफिर Files app का Clean, Downloads folder, apps का Clear cache (Clear storage नहीं!), Archive/Offload और Trash ख़ाली करना।\n\nइस video में: storage भरने की 4 वजहें, 8 तरीके आसान से मुश्किल, 3 गलतियाँ जो photos मिटा सकती हैं, और recap।\n(Menu के नाम phone company, Android version और app version के हिसाब से अलग हो सकते हैं। Settings के search box में वही शब्द लिखकर ढूँढिए।)\n\nChapters:\n{chapters}\n\nSources: Google Android Help, \"Free up storage on your Android device\"; Google Photos Help, \"Free up space on your device\"; Google Play Help, \"Archive apps\"; Apple Support, \"How to check the storage on your iPhone and iPad\"; WhatsApp storage management tool (Settings → Storage and data → Manage storage).\n\nComment में बताइए: किस तरीके से आपको सबसे ज़्यादा जगह मिली, और कितने GB?\n\n#PhoneStorageFull #StorageFull #AndroidTips #WhatsAppStorage #AIHindi",
+ "short_description": "WhatsApp की groups वाली photos gallery में भर रही हैं? WhatsApp → Settings → Chats → Media visibility बंद कीजिए। पुरानी भारी files: Settings → Storage and data → Manage storage। (App version के हिसाब से नाम थोड़े अलग हो सकते हैं।)\nपूरा तरीका, बिना photos delete किए, आज शाम 6 बजे की video में।\n\n#shorts #WhatsAppTips #PhoneStorage #AIHindi",
+ "tags": [
+  "phone storage full",
+  "phone storage full kaise khali kare",
+  "storage full problem solution",
+  "mobile storage full without deleting photos",
+  "whatsapp storage full",
+  "google photos free up space",
+  "phone ki storage kaise khali kare",
+  "clear cache android",
+  "android storage full fix",
+  "internal storage full",
+  "archive apps android",
+  "iphone storage full",
+  "phone hang storage full",
+  "AI Hindi"
+ ]
+}

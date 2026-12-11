@@ -1,0 +1,11 @@
+# Uninstall मत कीजिए
+@ phone many apps home screen
+जिस app को आप महीनों से नहीं खोलते, उसे uninstall करने से डरते हैं, कि data चला जाएगा? तो uninstall मत कीजिए।
+# Archive कीजिए
+@ app settings menu phone
+नए Android phones में, Settings, फिर Apps, वो app चुनिए, और Archive दबाइए।
+@ app icon faded home screen
+App का भारी हिस्सा हट जाता है, जगह ख़ाली होती है, पर Google के मुताबिक़ icon और आपका data बचा रहता है।
+# वापस कैसे
+@ tapping app icon download
+जब ज़रूरत हो, फीके icon पर tap कीजिए, app लौट आएगी। आपके phone में Archive नहीं दिखा? Comment में phone का नाम लिखिए।
