@@ -1,0 +1,103 @@
+# Spam calls से छुटकारा
+@ man annoyed phone ringing
+Meeting के बीच phone बजता है। उठाते ही आवाज़ आती है, sir, आपका loan approve हो गया है। दिन में ऐसी पाँच, दस calls?
+@ woman silencing phone sofa
+अच्छी ख़बर ये है, कि इन्हें काफ़ी हद तक रोका जा सकता है, और वो भी बिल्कुल मुफ़्त, सरकार और telecom company के अपने तरीकों से।
+@ hand holding smartphone close up
+इस video में मैं आपको सात तरीके बताऊँगा। सबसे आसान, एक SMS से शुरू करके, फ़र्ज़ी calls की शिकायत तक। साथ में वो गलतियाँ भी, जो लोग spam से बचने के चक्कर में कर बैठते हैं।
+@ settings menu phone screen
+एक बात पहले ही। Phone की company, Android या iPhone का version, और आपकी telecom company के हिसाब से, menu के नाम थोड़े अलग हो सकते हैं। नाम न मिले, तो Settings के search box में spam लिखकर ढूँढ लीजिए।
+
+# पहले समझिए, call किस तरह की है
+@ phone incoming call screen
+हर spam call एक जैसी नहीं होती, और हर एक का इलाज अलग है। मोटे तौर पर तीन तरह की calls आती हैं।
+@ office telemarketing headset
+पहली, registered companies की promotional calls, जैसे credit card, loan या property के offer। TRAI के नियमों के मुताबिक़, ऐसी promotional calls एक सौ चालीस से शुरू होने वाले numbers से आनी चाहिए।
+@ bank notification phone
+बैंक या किसी service की ज़रूरी calls, जैसे transaction की जानकारी, सोलह सौ से शुरू होने वाले numbers से आनी चाहिए। यानी number देखकर ही अंदाज़ा लग जाता है, कि call किस काम की है।
+@ man suspicious phone call
+दूसरी तरह की calls, आम दस अंकों वाले mobile numbers से आती हैं, पर बात वही, offer और बिक्री की। ये नियमों के ख़िलाफ़ है, और इनकी शिकायत होनी चाहिए।
+@ hacker dark room laptop
+और तीसरी, fraud calls। कोई ख़ुद को bank, police या company का अधिकारी बताकर OTP या पैसे माँगता है। इनसे बचने का रास्ता अलग है, वो मैं आगे बताऊँगा।
+
+# तरीका एक: DND, एक SMS से
+@ typing sms phone close up
+पहला और सबसे आसान तरीका है DND, यानी Do Not Disturb। ये registered companies की promotional calls और messages पर रोक लगाता है।
+@ message app sending text
+Jio की help page के मुताबिक़, अपने phone से एक नौ शून्य नौ पर SMS भेजिए, START space शून्य। इससे सारी promotional categories बंद हो जाती हैं। आप चाहें तो एक नौ शून्य नौ पर call करके भी, आवाज़ वाले menu से ये चुन सकते हैं।
+@ phone app menu scrolling
+दूसरा रास्ता है आपकी telecom company की app। जैसे MyJio में, अपने number के नीचे More पर tap करके, Do not disturb चुनिए। Airtel और Vi की apps में भी DND का option होता है।
+@ confirmation message phone
+Register होने पर एक confirmation SMS आता है, और Jio के मुताबिक़ ये चौबीस घंटे में लागू हो जाता है।
+@ woman choosing options phone
+अगर आपको bank के offers चाहिए, पर property वाले नहीं, तो सब बंद करने की ज़रूरत नहीं। DND में banking, real estate, education, health जैसी अलग अलग categories भी चुनी जा सकती हैं।
+
+# तरीका दो: TRAI की DND app
+@ phone app store download
+दूसरा तरीका है TRAI की अपनी app, जिसका नाम है TRAI DND। ये Play Store और App Store, दोनों पर मुफ़्त है। Download करते वक़्त देख लीजिए, कि app TRAI की ही हो।
+@ otp verification phone screen
+App खोलिए, अपना mobile number डालिए, और OTP से verify कीजिए। फिर यहाँ से आप अपनी DND preference देख और बदल सकते हैं।
+@ person scrolling call log
+पर इस app की असली ताक़त अगला तरीका है, यानी शिकायत।
+
+# तरीका तीन: सिर्फ़ Block नहीं, Report कीजिए
+@ finger tapping block number
+ज़्यादातर लोग spam number आते ही उसे block कर देते हैं। पर चौबीस नवंबर दो हज़ार पच्चीस को, सरकार की एक press release में TRAI ने साफ़ कहा, कि block करने से number सिर्फ़ आपके phone पर छिपता है।
+@ phone report spam screen
+जबकि DND app से report करने पर, TRAI और telecom companies उस number को trace कर सकती हैं, जाँच सकती हैं, और हमेशा के लिए बंद भी कर सकती हैं। उसी release के मुताबिक़, एक साल में इक्कीस लाख से ज़्यादा mobile numbers, ऐसी शिकायतों के आधार पर बंद या blacklist किए गए।
+@ calendar dates phone
+तरीका आसान है। DND app में report का option चुनिए, अपने call log से वो call चुनिए, और app ज़्यादातर जानकारी ख़ुद भर देती है।
+@ clock time passing
+बस समय का ध्यान रखिए। TRAI के दो हज़ार पच्चीस के नए नियमों के मुताबिक़, spam मिलने के सात दिन के अंदर शिकायत की जा सकती है। और आम दस अंकों वाले number से आई बिक्री वाली call की शिकायत, DND चालू किए बिना भी की जा सकती है।
+
+# तरीका चार: Android में Spam filter
+@ android phone dialer app
+चौथा तरीका, आपके phone के अंदर ही है। जिन Android phones में Google की Phone app है, उसमें Phone app खोलिए, ऊपर तीन बिंदु दबाइए, फिर Settings।
+@ settings caller id spam
+यहाँ Caller ID and spam में, Filter spam calls चालू कर दीजिए। इससे जिन calls को spam माना गया है, वो आपको परेशान किए बिना बंद हो जाती हैं।
+@ samsung style settings phone
+Samsung, Xiaomi, Vivo जैसे phones की अपनी dialer app में, इस option का नाम अलग हो सकता है। Phone app की settings में spam या caller ID ढूँढिए।
+
+# तरीका पाँच: iPhone में Silence Unknown Callers
+@ iphone settings app
+iPhone में Settings खोलिए, फिर Apps, फिर Phone, और Silence Unknown Callers चालू कीजिए। पुराने iOS में Phone का option सीधे Settings में मिलता है।
+@ missed calls list phone
+इसके बाद, जो numbers आपके contacts में नहीं हैं, उनकी call पर phone नहीं बजेगा। Call आपकी Recents list में दिखेगी।
+@ delivery man calling door
+पर ध्यान दीजिए। Delivery वाले, अस्पताल, या किसी नए office की ज़रूरी call भी silent हो जाएगी। इसलिए जिन दिनों आप किसी ज़रूरी call का इंतज़ार कर रहे हों, Recents ज़रूर देखते रहिए।
+
+# तरीका छह: Network वाला Spam label
+@ mobile network tower city
+छठा तरीका कई लोगों के phone में पहले से चालू है। Airtel ने सितंबर दो हज़ार चौबीस में, network पर AI से spam पहचानने वाली सुविधा शुरू की थी। उसमें शक वाली call पर screen पर Suspected Spam लिखा आता है, और इसके लिए कोई app नहीं लगानी पड़ती।
+@ man reading phone screen
+तो अगर call पर ऐसा label दिखे, तो उठाने से पहले दो बार सोचिए। बाक़ी telecom companies की सुविधाओं के लिए, उनकी app या website देख लीजिए।
+
+# तरीका सात: Fraud call की शिकायत, Chakshu
+@ government website laptop
+अब सबसे ख़तरनाक calls, fraud वाली। इनके लिए दूरसंचार विभाग के Sanchar Saathi portal और app में, Chakshu नाम की सुविधा है।
+@ woman filling form laptop
+यहाँ आप ऐसी call, SMS या WhatsApp message की शिकायत कर सकते हैं, जिसमें कोई bank, KYC, बिजली, gas या सरकारी अधिकारी के नाम पर धोखा देने की कोशिश करे। Portal के मुताबिक़ ऐसी शिकायत तीस दिन के अंदर करनी चाहिए।
+@ otp code phone screen
+शिकायत OTP से verify होती है। पर याद रखिए, portal ख़ुद चेतावनी देता है, कि कहीं भी अपना OTP, password, Aadhaar number या bank details मत लिखिए।
+@ emergency phone call worried
+और अगर पैसे कट चुके हैं, तो Chakshu नहीं, तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए। जितनी जल्दी, पैसा रुकने की उतनी ज़्यादा उम्मीद।
+
+# ये गलतियाँ मत कीजिए
+@ man pressing phone keypad
+पहली गलती। Call पर कहा जाए, offer के लिए एक दबाइए, या बात करने के लिए कोई नंबर दबाइए, तो मत दबाइए। Call काटिए।
+@ warning sign phone screen
+दूसरी। ये मत सोचिए, कि DND लगाने के बाद fraud calls भी रुक जाएँगी। DND registered companies की promotional calls के लिए है। ठग नियम मानकर call नहीं करते, इसलिए सावधानी आपको ही रखनी है।
+@ apps permissions phone
+तीसरी। Spam रोकने के नाम पर, किसी भी अनजान app को contacts, SMS और call log की permission मत दीजिए। पहले सरकारी और phone के अपने तरीके इस्तेमाल कीजिए।
+@ bank officer desk
+और चौथी। कोई भी असली bank, police या सरकारी विभाग, phone पर आपसे OTP नहीं माँगता। जो माँगे, वो वहीं ठग साबित हो जाता है।
+
+# Recap
+@ checklist notebook pen
+तो जल्दी से दोहरा लेते हैं। एक, एक नौ शून्य नौ पर START शून्य भेजकर, या telecom app से DND चालू कीजिए। दो, TRAI DND app लगाइए। तीन, block के साथ सात दिन के अंदर report कीजिए।
+@ phone settings toggle on
+चार, Android में Filter spam calls चालू कीजिए। पाँच, iPhone में Silence Unknown Callers। छह, Suspected Spam जैसे label पर ध्यान दीजिए। और सात, fraud की शिकायत Chakshu पर, और पैसे कटें तो तुरंत एक नौ तीन शून्य।
+@ people typing comment phone
+Comment में बताइए, आपको रोज़ कितनी spam calls आती हैं, और इनमें से कौन सा तरीका आप आज ही चालू करेंगे?
+@ young man smiling phone
+ऐसी ही काम की जानकारी के लिए channel subscribe कीजिए। अगली video में बताऊँगा, कि WhatsApp account hack हो जाए, तो उसे वापस कैसे पाएँ।
