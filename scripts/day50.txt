@@ -1,0 +1,103 @@
+# WhatsApp hack हो गया? घबराइए मत
+@ shocked man looking phone
+अचानक दोस्त का call आता है, भाई, तूने मुझसे पैसे क्यों माँगे? और आपने तो कोई message भेजा ही नहीं।
+@ woman worried phone night
+अगर आपका WhatsApp किसी और के हाथ में चला गया है, तो इस video में मैं आपको, step by step बताऊँगा, कि account वापस कैसे लेना है, ठग को बाहर कैसे निकालना है, और दोबारा ऐसा न हो, उसके लिए कौन सी settings चालू करनी हैं।
+@ settings menu phone screen
+एक बात पहले ही। Android और iPhone में, और WhatsApp के version के हिसाब से, menu के नाम थोड़े अलग हो सकते हैं। पर रास्ता लगभग यही रहता है।
+
+# कैसे पता चलेगा, कि account hack हुआ है
+@ chat messages phone screen
+पहला निशान। आपके नाम से ऐसे messages गए हैं, जो आपने कभी भेजे ही नहीं। अक्सर पैसे माँगने वाले, या कोई link भेजने वाले।
+@ phone logout message screen
+दूसरा निशान। WhatsApp अपने आप बंद हो गया, और screen पर लिखा आया, कि आपका number अब इस phone पर registered नहीं है। यानी किसी ने आपका number, अपने phone पर चालू कर लिया है।
+@ laptop web browser chat
+तीसरा निशान। आपका WhatsApp चल तो रहा है, पर Linked devices में कोई अनजान computer या browser दिख रहा है। यानी कोई चुपचाप, आपकी chats पढ़ रहा है।
+
+# Hack होता कैसे है
+@ man sharing code phone
+ज़्यादातर मामलों में, कोई जादू नहीं होता। ठग बस आपसे, आपका छह अंकों वाला WhatsApp code निकलवा लेता है। किसी दोस्त के hack हुए number से message आता है, गलती से तुम्हें code चला गया, ज़रा भेज दो।
+@ hacker dark room laptop
+दूसरा तरीका नया है, और सरकार ने इस पर चेतावनी भी दी है। इसका नाम है GhostPairing। दिसंबर दो हज़ार पच्चीस में CERT-In और IT मंत्रालय ने इसके बारे में advisory जारी की थी।
+@ phone link preview message
+इसमें किसी जान पहचान वाले के number से message आता है, Hi, check this photo। Link खोलने पर एक नकली page, phone number और code माँगता है। और जैसे ही आप ये कर देते हैं, ठग का browser, आपके WhatsApp से linked device की तरह जुड़ जाता है। न password चोरी होता है, न SIM बदलती है।
+
+# Step एक: Linked devices से ठग को बाहर निकालिए
+@ android phone three dots menu
+अगर आपका WhatsApp अभी भी आपके phone पर चल रहा है, तो सबसे पहले ये कीजिए। Android में, ऊपर तीन बिंदु दबाइए, फिर Linked devices।
+@ iphone settings menu tap
+iPhone में, नीचे Settings में जाइए, फिर Linked devices।
+@ finger tapping logout button
+यहाँ जितने भी computer या browser दिख रहे हैं, उनमें से जो आपके नहीं हैं, या जिन्हें आप पहचानते नहीं, उस पर tap कीजिए, और Log out दबाइए। शक हो, तो सबको log out कर दीजिए। अपना laptop बाद में दोबारा जोड़ा जा सकता है।
+
+# Step दो: Logged out हो गए? अपने number से दोबारा verify
+@ sim card phone slot
+अगर WhatsApp बंद हो चुका है, तो पहले देखिए, कि आपका SIM आपके phone में ही है, और उसमें network आ रहा है। क्योंकि code इसी number पर आएगा।
+@ phone app login screen
+अब WhatsApp खोलिए, अपना number डालिए, और SMS से आया छह अंकों का code डालिए। SMS न आए, तो call से code माँगने का option भी मिलता है।
+@ relieved man phone smiling
+WhatsApp की stolen accounts वाली help page के मुताबिक़, जैसे ही आप ये छह अंकों वाला code डालते हैं, आपका account इस्तेमाल कर रहा दूसरा इंसान, अपने आप log out हो जाता है। यानी सबसे ज़रूरी कदम यही है, और ये जितनी जल्दी हो, उतना अच्छा।
+@ chat backup restore screen
+इसके बाद WhatsApp आपसे backup से chats वापस लाने को पूछेगा। Backup हो, तो restore कर लीजिए।
+@ mobile store counter customer
+और अगर आपके SIM में अचानक network ही नहीं आ रहा, और आपने SIM बदलवाने को कहा भी नहीं, तो ये ख़तरे का निशान है। हो सकता है किसी ने आपके नाम से duplicate SIM निकलवा ली हो। ऐसे में देर मत कीजिए, अपनी ID लेकर तुरंत अपनी telecom company के store जाइए, SIM बंद करवाइए, और नई SIM लेकर WhatsApp दोबारा verify कीजिए।
+
+# Step तीन: PIN माँग रहा है, जो आपने कभी बनाया ही नहीं
+@ phone pin lock screen
+कई बार ठग, account लेते ही two step verification चालू कर देता है। तब code डालने के बाद, WhatsApp आपसे एक छह अंकों का PIN माँगता है, जो आपको पता ही नहीं।
+@ email inbox phone screen
+यहाँ Forgot PIN दबाइए। अगर आपने पहले से अपना email WhatsApp में जोड़ा हुआ था, तो उस email पर reset का link आता है। Link खोलिए, confirm कीजिए, और नया PIN बनाइए।
+@ calendar dates waiting
+और अगर email जुड़ा नहीं था, तो सात दिन इंतज़ार करना पड़ता है। सात दिन बाद, आप बिना PIN के, अपने number से दोबारा verify कर पाएँगे।
+@ man calm phone waiting
+घबराइए नहीं। Code डालते ही ठग वैसे भी log out हो चुका होता है। इन सात दिनों में, बस बाक़ी steps पूरे कीजिए।
+
+# Step चार: सबको तुरंत बता दीजिए
+@ elderly man reading phone message
+एक छोटा सा उदाहरण। किसी के hack हुए WhatsApp से, उसके चाचा को message जाता है, hospital में हूँ, अभी दस हज़ार भेज दीजिए। आवाज़ नहीं, बस message। और भरोसा, क्योंकि नाम और photo, दोनों अपने भतीजे के हैं।
+@ man phone call family
+ठग का असली निशाना आप नहीं, आपके contacts होते हैं। वो आपके नाम से उधार माँगता है, या link भेजता है।
+@ family members reading phone
+इसलिए परिवार और करीबी दोस्तों को खुद call करके बताइए, कि मेरा WhatsApp hack हुआ था, मेरे नाम से पैसे माँगे जाएँ, तो मत भेजना।
+@ group chat phone screen
+बाक़ी लोगों के लिए, किसी दूसरे number से, या SMS से, एक छोटा सा message काफ़ी है। और groups में भी बता दीजिए, क्योंकि ठग अक्सर groups में भी link डाल देता है।
+
+# Step पाँच: अब ताला लगाइए
+@ phone lock security shield
+Account वापस मिल गया? अब उसे इतना मज़बूत बनाइए, कि अगली बार कोई code निकलवा भी ले, तो अंदर न घुस पाए।
+@ settings account menu phone
+पहला ताला, Two step verification। रास्ता है, Settings, फिर Account, फिर Two step verification। यहाँ अपना छह अंकों का PIN बनाइए, और साथ में अपना email ज़रूर जोड़िए, ताकि PIN भूलें, तो reset हो सके।
+@ fingerprint unlock phone
+दूसरा ताला, Passkey। Settings, Account, Passkeys में जाकर, आप अपने phone के fingerprint, face या screen lock से login पक्का कर सकते हैं। ये option हर phone में अभी दिखे, ज़रूरी नहीं।
+@ phone app lock screen
+तीसरा, अपने phone पर screen lock रखिए, और WhatsApp में app lock चालू कीजिए, ताकि phone किसी के हाथ लगे, तो भी chats न खुलें।
+@ person checking phone settings
+और हफ़्ते में एक बार, Linked devices खोलकर देख लीजिए। अनजान device दिखे, तो वहीं log out।
+
+# ये गलतियाँ बिल्कुल मत कीजिए
+@ warning sign phone screen
+पहली गलती। छह अंकों वाला WhatsApp code, किसी को भी भेजना। दोस्त हो, रिश्तेदार हो, या WhatsApp का अधिकारी होने का दावा करने वाला। ये code सिर्फ़ आपके लिए है।
+@ fake link phone message
+दूसरी। Photo देखने या verify करने के नाम पर, किसी website पर अपना phone number और code डालना। यही GhostPairing का जाल है।
+@ man installing app phone
+तीसरी। Account वापस पाने के लिए, कोई recovery app download करना, या पैसे लेकर account वापस दिलाने वाले से बात करना। Account वापस पाने का असली रास्ता, अपने number से दोबारा verify करना ही है।
+@ person panicking phone
+और चौथी। घबराकर नया SIM ले लेना, या number बदल देना। ऐसा करने से account वापस लेने का रास्ता ही बंद हो सकता है।
+
+# शिकायत कहाँ करें
+@ police cyber cell office
+अगर ठग ने आपके नाम से किसी से पैसे ले लिए, या आपके UPI तक पहुँच गया, तो देर मत कीजिए। एक नौ तीन शून्य पर call कीजिए, ये सरकार की cyber fraud helpline है।
+@ laptop government website form
+साथ ही, cybercrime dot gov dot in पर online शिकायत दर्ज कीजिए। Screenshots, ठग का number, और पैसे के transaction की जानकारी, सब संभालकर रखिए।
+@ bank customer care call
+और अगर पैसे आपके account से गए हैं, तो अपने bank को भी तुरंत बताइए।
+
+# Recap
+@ notebook checklist close up
+तो एक बार फिर। पहला, Linked devices में अनजान device log out। दूसरा, अपने number से दोबारा verify, ताकि ठग बाहर हो जाए। तीसरा, PIN माँगे, तो email से reset, या सात दिन इंतज़ार। चौथा, सबको खुद बताइए। और पाँचवाँ, two step verification और email, अभी चालू कीजिए।
+@ man smiling phone relief
+सबसे ज़रूरी बात, छह अंकों वाला code, कभी किसी को नहीं।
+@ people watching phone comment
+Comment में बताइए, क्या आपके किसी जानने वाले का WhatsApp कभी hack हुआ है? उन्हें ये video भेज दीजिए, शायद काम आ जाए।
+@ young man smiling phone subscribe
+ऐसी ही काम की phone tips के लिए channel subscribe कीजिए। अगली video में, रोज़ की एक और phone problem का पक्का हल। मिलते हैं।

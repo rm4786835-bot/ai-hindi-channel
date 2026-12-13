@@ -1,0 +1,12 @@
+# एक code, और account गया
+@ man sharing code phone
+आपका WhatsApp छीनने के लिए, ठग को बस एक छह अंकों का code चाहिए। पर एक setting के बाद, वो code भी काम नहीं आएगा।
+# Setting
+@ settings account menu phone
+WhatsApp खोलिए। Settings, फिर Account, फिर Two step verification। अपना छह अंकों का PIN बनाइए, और अपना email भी जोड़िए।
+# फ़ायदा
+@ phone lock security shield
+अब कोई code निकलवा भी ले, तो PIN के बिना आपका account नहीं खोल पाएगा।
+# अगर hack हो चुका है
+@ worried man phone
+तो account वापस कैसे लें, पूरा तरीका आज शाम छह बजे की video में।

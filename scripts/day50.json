@@ -1,0 +1,39 @@
+{
+ "day": "day50",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "worried man looking phone",
+ "thumb_query": "shocked indian man looking at phone close up",
+ "publish_long": "2026-12-13T18:00:00+05:30",
+ "publish_short": "2026-12-13T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "'Hi, check this photo' वाला link मत खोलना #shorts",
+   "description": "GhostPairing: किसी जान-पहचान वाले के number से 'Hi, check this photo' जैसा message और link आता है। Link एक नकली page खोलता है जो आपका phone number और code माँगता है; ये डालते ही ठग का browser आपके WhatsApp से linked device की तरह जुड़ जाता है और वो आपकी chats पढ़ सकता है।\nबचाव: ऐसे links न खोलें, किसी website पर अपना number या code न डालें, और WhatsApp → Linked devices में अनजान device दिखे तो Log out करें।\n\nSource: MeitY advisory (News On AIR, 21 Dec 2025); CERT-In advisory on GhostPairing (CIOL report, 22 Dec 2025).\n\n#shorts #WhatsApp #GhostPairing #CyberSafety #AIHindi",
+   "publish": "2026-12-13T22:30:00+05:30"
+  }
+ ],
+ "title": "WhatsApp Hack हो गया? Account वापस कैसे पाएँ, 5 Steps (2026)",
+ "short_title": "WhatsApp hack से बचाने वाली 1 setting #shorts",
+ "thumb": [
+  "WHATSAPP HACK?",
+  "Account वापस पाएँ"
+ ],
+ "description": "WhatsApp hack हो गया? अपने phone में अपना SIM डालकर WhatsApp में अपना number दोबारा verify कीजिए: WhatsApp के मुताबिक़ SMS वाला 6 अंकों का code डालते ही आपका account चला रहा दूसरा इंसान अपने आप log out हो जाता है।\nअगर WhatsApp अभी भी चल रहा है तो Linked devices में अनजान computer/browser को Log out कीजिए; PIN माँगे जो आपने नहीं बनाया, तो Forgot PIN (email जुड़ा हो तो तुरंत reset, वरना 7 दिन इंतज़ार)।\n\nइस video में: hack के 3 निशान, GhostPairing scam, Linked devices, दोबारा verify, PIN और 7 दिन, contacts को बताना, Two-step verification + email + Passkey, 4 गलतियाँ, और 1930 / cybercrime.gov.in पर शिकायत।\n(Menu के नाम Android/iPhone और WhatsApp version के हिसाब से अलग हो सकते हैं।)\n\nChapters:\n{chapters}\n\nSources: WhatsApp Help Center, \"How to recover a compromised account\" / stolen accounts; Kaspersky Daily, \"What to do if your WhatsApp account gets hacked\"; MeitY advisory on GhostPairing (News On AIR, 21 Dec 2025); CIOL, CERT-In GhostPairing report (22 Dec 2025); National Cyber Crime Reporting Portal (cybercrime.gov.in), helpline 1930.\n\nComment में बताइए: क्या आपके किसी जानने वाले का WhatsApp कभी hack हुआ है?\n\n#WhatsAppHack #WhatsApp #CyberSafety #GhostPairing #AIHindi",
+ "short_description": "WhatsApp → Settings → Account → Two-step verification: 6 अंकों का PIN बनाइए और email जोड़िए। अब कोई आपका SMS code निकलवा भी ले, तो PIN के बिना account नहीं खोल पाएगा। Hack हो चुका हो तो account वापस पाने का पूरा तरीका आज शाम 6 बजे की video में।\n\nSource: WhatsApp Help Center (two-step verification).\n\n#shorts #WhatsApp #TwoStepVerification #AIHindi",
+ "tags": [
+  "whatsapp hack ho gaya kya kare",
+  "whatsapp hack ho jaye to kya kare",
+  "whatsapp account hacked",
+  "hacked whatsapp account wapas kaise laye",
+  "whatsapp account recover kaise kare",
+  "whatsapp linked devices",
+  "whatsapp two step verification",
+  "whatsapp 6 digit code",
+  "whatsapp pin bhool gaye",
+  "ghostpairing whatsapp",
+  "whatsapp hack kaise pata kare",
+  "whatsapp security settings hindi",
+  "AI Hindi"
+ ]
+}

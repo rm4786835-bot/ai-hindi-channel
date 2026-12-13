@@ -14,3 +14,9 @@
 
 ## Weekly reviews
 (add newest at the top: date, top 3 videos by engaged views and watch time, what to repeat, what to stop)
+
+### 13 Dec 2026 (Sunday) — no analytics this week
+- vidIQ free credits: 0 of 150 (refill on 25 Dec 2026), so top_videos and shorts_vs_longform_split were NOT pulled (never buy credits).
+- Free channel list only: tech channel (UCHPMy7nkBRjsxoboR8I2L9Q) 2 subscribers, about 1,300 views, 164 videos (was 154 videos / 1,252 views on 9 Dec).
+- Quality mode is only 4 days old; no data yet to judge it. Keep it unchanged: 1 long + 2 Shorts per channel, search-first tech titles,
+  real stories daily, Shorts with a real payoff. Next review: 20 Dec 2026 (credits may still be 0 until 25 Dec; then pull both reports).

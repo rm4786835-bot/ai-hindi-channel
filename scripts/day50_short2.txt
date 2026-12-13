@@ -1,0 +1,9 @@
+# Hi, check this photo
+@ phone link preview message
+दोस्त के number से message आए, Hi, check this photo, तो link मत खोलिए। ये GhostPairing हो सकता है।
+# होता क्या है
+@ hacker dark room laptop
+CERT-In और IT मंत्रालय की चेतावनी के मुताबिक़, link एक नकली page खोलता है, जो आपका number और code माँगता है। ये डालते ही, ठग का browser आपके WhatsApp से जुड़ जाता है, और वो आपकी chats पढ़ने लगता है।
+# बचाव
+@ android phone three dots menu
+अभी WhatsApp में Linked devices खोलिए। कोई अनजान device दिखे, तो तुरंत Log out।
