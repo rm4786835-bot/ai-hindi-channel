@@ -1,0 +1,116 @@
+# Google Storage Full? घबराइए मत
+@ phone notification storage full
+Phone पर बार बार message आ रहा है, Google storage full है, या Gmail में नई mail आनी बंद हो गई है?
+@ man worried looking phone
+तो इस video में मैं आपको, बिना पैसे दिए, Google की storage ख़ाली करने के सात तरीके बताऊँगा। सबसे आसान से शुरू करके, सबसे काम के तक।
+@ settings menu phone screen
+एक बात पहले ही। Android, iPhone और computer में, और app के version के हिसाब से, menu के नाम थोड़े अलग हो सकते हैं। पर रास्ता लगभग यही रहता है।
+
+# पंद्रह GB, और भर जाने पर क्या होगा
+@ cloud storage icon screen
+Google के मुताबिक़, हर Google account के साथ पंद्रह GB free storage मिलती है। और ये पंद्रह GB, तीन जगह बँटी होती है। Gmail, Google Drive, और Google Photos।
+@ email inbox laptop screen
+यानी आपकी हर mail और उसका attachment, Spam और Trash वाली mails भी, इसी में गिनी जाती हैं।
+@ photo gallery phone scrolling
+जून दो हज़ार इक्कीस के बाद backup हुई photos और videos भी, चाहे Storage saver quality में हों, यहीं जगह लेती हैं।
+@ chat backup phone screen
+और एक बात बहुत लोग नहीं जानते। Android phone में WhatsApp का backup, और phone का backup, जैसे SMS, call log और settings, वो भी अब इसी storage में गिना जाता है।
+
+@ email error message screen
+Google के help page के मुताबिक़, storage भर जाने पर Gmail में mail भेजने और पाने में दिक्कत आ सकती है। Photos का backup रुक जाता है, और Drive में नई file नहीं बनती।
+@ calendar pages time passing
+और सबसे ज़रूरी बात। अगर आपका account, दो साल या उससे ज़्यादा समय तक storage limit से ऊपर रहा, तो Google आपकी Gmail, Photos और Drive की सारी चीज़ें हटा सकता है। हालाँकि उससे पहले, कम से कम तीन महीने पहले चेतावनी भेजी जाती है।
+@ man thinking laptop desk
+इसलिए इस message को नज़रअंदाज़ मत कीजिए। चलिए, जगह ख़ाली करते हैं।
+
+# तरीका एक: देखिए जगह खा कौन रहा है
+@ browser address bar typing
+सबसे पहले, phone या computer के browser में खोलिए, one dot google dot com slash storage slash management। या Google One app में Storage वाला हिस्सा।
+@ storage bar chart screen
+यहाँ आपको साफ़ दिखेगा, कि Gmail कितनी जगह ले रहा है, Drive कितनी, और Photos कितनी। जो सबसे बड़ा है, पहले उसी पर काम कीजिए।
+@ person scrolling list phone
+इसी page पर नीचे Backups भी दिखते हैं। पुराने phone का backup, जो phone अब आपके पास है ही नहीं, उसे यहाँ से हटा सकते हैं।
+
+# तरीका दो: Trash और Spam ख़ाली कीजिए
+@ trash bin icon delete
+ये सबसे आसान काम है, और कई बार इसी से अच्छी ख़ासी जगह बन जाती है।
+@ email inbox laptop screen
+Gmail में बाईं तरफ़ के menu में Trash खोलिए, ऊपर Empty Trash now दबाइए। यही Spam folder में कीजिए।
+@ cloud folder files computer
+Google Drive में Trash खोलिए, और उसे ख़ाली कीजिए। Google Photos में भी Trash होता है, उसे भी देख लीजिए।
+@ clock waiting time
+ध्यान रखिए। Google के मुताबिक़, ख़ाली करने के बाद storage का नंबर बदलने में अड़तालीस से बहत्तर घंटे लग सकते हैं। तो अगर तुरंत न बदले, तो परेशान मत होइए।
+
+# तरीका तीन: Gmail में बड़ी mails ढूँढिए
+@ search bar typing laptop
+Gmail की असली जगह, बड़े attachments खाते हैं। इन्हें ढूँढने का एक आसान search है।
+@ keyboard typing close up
+Gmail के search box में लिखिए, has colon attachment, फिर space, फिर larger colon दस M। यानी दस MB से बड़े attachment वाली सारी mails, एक साथ सामने आ जाएँगी।
+@ email list selecting checkbox
+जो काम की नहीं हैं, उन्हें select करके delete कीजिए। फिर Trash ख़ाली करना मत भूलिए, वरना जगह नहीं बनेगी।
+@ old letters pile
+पुरानी mails के लिए लिखिए, older underscore than colon दो y। यानी दो साल से पुरानी mails। और promotions वाली पुरानी mails भी, यानी offers और विज्ञापन, एक साथ हटाई जा सकती हैं।
+
+# तरीका चार: Drive की बड़ी files
+@ laptop files folder screen
+Google Drive खोलिए। बाईं तरफ़ Storage पर click कीजिए। यहाँ आपकी files, सबसे बड़ी से सबसे छोटी के क्रम में दिख जाती हैं।
+@ video file icon screen
+अक्सर सबसे ऊपर, कोई पुराना video, या किसी app का बड़ा backup निकलता है। ज़रूरत हो, तो पहले उसे computer या pen drive में download कर लीजिए, फिर Drive से हटाइए।
+@ duplicate documents papers
+एक और चीज़। Drive में duplicate files ढूँढने का अपना कोई button नहीं है। पर list में नाम के हिसाब से sort कीजिए, और जिन files के नाम के आगे bracket में एक लिखा है, या Copy of लिखा है, उन्हें देखिए।
+
+# तरीका पाँच: Google Photos की सफ़ाई
+@ photo gallery phone scrolling
+Google Photos app खोलिए। ऊपर अपनी profile photo दबाइए। फिर Photos settings, फिर Backup, फिर Manage storage।
+@ large video phone screen
+यहाँ Google ख़ुद बताता है, कि किन चीज़ों को हटाकर सबसे ज़्यादा जगह बनेगी, जैसे बड़ी photos और बड़े videos।
+@ family photos phone smiling
+यहाँ एक सावधानी। जो photo सिर्फ़ Google Photos में है, और phone में नहीं, उसे delete करने से पहले, अपने computer में ज़रूर download कर लीजिए। यादें दोबारा नहीं मिलतीं।
+
+# तरीका छह: WhatsApp backup छोटा कीजिए
+@ chat backup phone screen
+Android पर WhatsApp का backup, अब Google storage में गिना जाता है। और videos इसका बड़ा हिस्सा होते हैं।
+@ phone settings toggle switch
+WhatsApp खोलिए। Settings, फिर Chats, फिर Chat backup। यहाँ Include videos को बंद कर दीजिए।
+@ phone storage cleaning
+अगले backup से, उसमें videos नहीं जाएँगे, और backup छोटा हो जाएगा। ज़रूरी videos को, अलग से अपने phone या computer में रख लीजिए।
+
+# तरीका सात: नई mails को रोकिए
+@ email notifications many
+जगह ख़ाली करने के बाद, उसे फिर से भरने से रोकिए। रोज़ आने वाली offers वाली mails में, नीचे Unsubscribe का link होता है।
+@ hand blocking sign
+जो sender बिल्कुल नहीं चाहिए, उसकी mail खोलकर, तीन बिंदु वाले menu से Block कर सकते हैं। फिर उसकी mails सीधे Spam में जाएँगी।
+
+# सब किया, फिर भी storage full दिख रही है?
+@ confused man looking laptop
+ऐसा बहुत लोगों के साथ होता है। मान लीजिए, Sunita जी ने Gmail से सैकड़ों mails हटा दीं, पर storage का नंबर वहीं का वहीं रहा। असल में, उनकी जगह Photos के videos खा रहे थे।
+@ storage bar chart screen
+इसलिए हमेशा पहले storage page पर देखिए, कि कौन सा हिस्सा सबसे बड़ा है। सौ छोटी mails हटाने से, एक बड़ा video हटाना ज़्यादा काम का है।
+@ clock waiting time
+दूसरी वजह। Trash ख़ाली करने के बाद, नंबर बदलने में दो से तीन दिन लग सकते हैं। एक दो दिन रुककर फिर देखिए।
+@ phone settings backup screen
+तीसरी वजह, phone का backup। Storage page पर Backups में देखिए, कहीं किसी पुराने phone का बड़ा backup तो नहीं पड़ा।
+@ computer download files
+और अगर सब हटाने के बाद भी जगह कम पड़े, तो अपनी ज़रूरी photos और files, Google Takeout से download करके, अपने computer या hard disk में रखी जा सकती हैं। Takeout Google का अपना free tool है, जो आपकी सारी चीज़ों की एक copy बना देता है।
+@ man thinking laptop desk
+Paid storage लेना है या नहीं, ये आपका फ़ैसला है। पर पहले ये free तरीके ज़रूर आज़माइए।
+
+# क्या नहीं करना है
+@ warning sign red
+पहली गलती। Delete करने के बाद Trash ख़ाली न करना। जब तक Trash में है, जगह नहीं बनती।
+@ phishing email laptop screen
+दूसरी गलती। Storage full के नाम पर आई mail के link पर click करना। जनवरी दो हज़ार छब्बीस में, BleepingComputer ने ऐसी नकली mails के बारे में बताया था, जो कहती हैं, कि payment fail हुआ, आपकी photos delete हो जाएँगी। Link एक नकली page पर ले जाता है, जो card की details माँगता है।
+@ person typing phone app
+असली हालत जानने के लिए, हमेशा ख़ुद Google One app, या Gmail खोलकर देखिए। Mail के link से नहीं।
+@ phone password lock
+तीसरी गलती। storage ख़ाली करने वाले किसी अनजान app को, अपने Google account का password या पूरी access देना। ये काम Google के अपने tools से ही कीजिए।
+@ cybercrime helpline phone call
+और अगर ऐसे किसी link पर card की details डाल दीं, तो तुरंत bank को बताकर card block कराइए, और cyber crime helpline एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए।
+
+# Recap
+@ checklist notebook pen
+तो recap। पहले storage page पर देखिए, जगह कौन खा रहा है। Trash और Spam ख़ाली कीजिए। Gmail में बड़े attachments ढूँढिए। Drive की बड़ी files हटाइए। Photos में Manage storage देखिए। WhatsApp backup से videos हटाइए। और नई फ़ालतू mails रोकिए।
+@ man smiling phone relief
+ज़्यादातर लोगों के लिए, इतने में ही कई GB जगह बन जाती है, और पैसे देने की ज़रूरत नहीं पड़ती।
+@ subscribe button phone
+आपके account में सबसे ज़्यादा जगह कौन ले रहा है, Gmail, Photos या Drive? Comment में ज़रूर बताइए। Video काम की लगी हो, तो channel subscribe कीजिए। कल शाम छह बजे, phone की एक और आम समस्या का पक्का हल।

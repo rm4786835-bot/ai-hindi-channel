@@ -1,0 +1,9 @@
+# आपकी photos delete होने वाली हैं?
+@ phishing email laptop screen
+Mail आए, storage full है, payment fail हुआ, आपकी photos delete हो जाएँगी, तो रुकिए। ये ठगी हो सकती है।
+# होता क्या है
+@ hacker dark room laptop
+BleepingComputer की जनवरी दो हज़ार छब्बीस की report के मुताबिक़, ऐसी mails का link एक नकली page खोलता है। वो नकली scan दिखाकर, भारी discount का लालच देता है, और आख़िर में card की details माँगता है।
+# बचाव
+@ person typing phone app
+Mail के link पर कभी click मत कीजिए। Storage सच में भरी है या नहीं, ख़ुद Gmail या Google One app खोलकर देखिए।

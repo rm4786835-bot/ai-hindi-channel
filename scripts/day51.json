@@ -1,0 +1,39 @@
+{
+ "day": "day51",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "man looking phone storage",
+ "thumb_query": "worried indian man looking at phone close up",
+ "publish_long": "2026-12-14T18:00:00+05:30",
+ "publish_short": "2026-12-14T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "'Storage full, photos delete होंगी' mail? ठगी है #shorts",
+   "description": "\"Storage full है, payment fail हुआ, आपकी photos delete हो जाएँगी\" जैसी mails का link नकली page खोलता है: नकली scan, 80% discount का लालच, फिर card की details। ऐसे link पर click मत कीजिए; storage की असली हालत ख़ुद Gmail या Google One app खोलकर देखिए।\n\nSource: BleepingComputer, \"Cloud storage payment scam floods inboxes with fake renewals\" (31 Jan 2026).\n\n#shorts #CyberSafety #PhishingScam #GoogleStorage #AIHindi",
+   "publish": "2026-12-14T22:30:00+05:30"
+  }
+ ],
+ "title": "Google Storage Full? बिना पैसे दिए खाली करें, 7 तरीके (2026)",
+ "short_title": "Gmail Storage Full? ये 1 search लिखिए #shorts",
+ "thumb": [
+  "STORAGE FULL?",
+  "Free में खाली करें"
+ ],
+ "description": "Google storage full है? हर account की 15 GB free storage Gmail, Google Drive और Google Photos में बँटी होती है; पहले one.google.com/storage/management पर देखिए कौन सबसे ज़्यादा जगह ले रहा है, फिर Trash और Spam ख़ाली कीजिए।\nGmail में has:attachment larger:10M search करके बड़ी mails हटाइए, Drive में Storage पर click करके बड़ी files देखिए, Photos में Photos settings → Backup → Manage storage खोलिए, और WhatsApp → Settings → Chats → Chat backup में Include videos बंद कीजिए।\n\nइस video में: 15 GB में क्या गिना जाता है, storage भरी रहने पर क्या होता है (2 साल वाला नियम), 7 free तरीके, सब करने के बाद भी full क्यों दिखती है, नकली 'storage full' mails, और 3 गलतियाँ।\n(Menu के नाम Android/iPhone/computer और app version के हिसाब से अलग हो सकते हैं।)\n\nChapters:\n{chapters}\n\nSources: Google One Help, \"How your Google storage works\" और \"Manage your storage in Drive, Gmail & Photos\"; Google Photos Help, \"Manage your storage\"; Business Today (Sept 2026), Gmail storage tips; BleepingComputer (31 Jan 2026), cloud storage payment scam; National Cyber Crime Reporting Portal (cybercrime.gov.in), helpline 1930.\n\nComment में बताइए: आपके account में सबसे ज़्यादा जगह कौन ले रहा है, Gmail, Photos या Drive?\n\n#GoogleStorageFull #GmailStorageFull #GooglePhotos #GoogleDrive #AIHindi",
+ "short_description": "Gmail के search box में लिखिए: has:attachment larger:10M\n10 MB से बड़े attachment वाली सारी mails एक साथ दिख जाएँगी। बेकार वाली delete कीजिए और फिर Trash भी ख़ाली कीजिए, वरना जगह नहीं बनेगी। Photos, Drive और WhatsApp backup वाला पूरा तरीका आज शाम 6 बजे की video में।\n\nSource: Google One Help (Manage your storage in Drive, Gmail & Photos).\n\n#shorts #Gmail #GmailStorageFull #AIHindi",
+ "tags": [
+  "google storage full",
+  "google storage full kya kare",
+  "gmail storage full",
+  "gmail storage full kaise khali kare",
+  "google storage kaise khali kare",
+  "google photos storage full",
+  "google drive storage full",
+  "15 gb google storage",
+  "google one storage",
+  "whatsapp backup google storage",
+  "gmail large attachments delete",
+  "storage full scam email",
+  "AI Hindi"
+ ]
+}
