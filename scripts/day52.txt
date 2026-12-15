@@ -1,0 +1,107 @@
+# Phone गरम होता है? पहले ये जानिए
+@ hand holding hot phone
+Phone गरम हो रहा है? Charging पर, game में, या बस यूँ ही जेब में? आज आप जानेंगे, phone गरम क्यों होता है, कब ये नॉर्मल है, और उसे ठंडा रखने के आठ आसान तरीके।
+@ man looking phone worried
+और आख़िर में वो तीन ग़लतियाँ, जो लोग गरम phone के साथ करते हैं, और कब आपको service centre जाना चाहिए।
+@ phone settings menu screen
+एक बात पहले ही। Menu के नाम हर brand और Android version में थोड़े अलग होते हैं। इसलिए जहाँ मैं path बताऊँ, आपके phone में मिलते जुलते नाम ढूँढिए।
+
+# थोड़ा गरम होना नॉर्मल है
+@ phone charging cable table
+Google और Apple दोनों के support pages कहते हैं, कि कुछ कामों में phone का थोड़ा गरम होना आम बात है।
+@ phone video streaming
+जैसे, लंबा video देखना, game खेलना, HD video record करना, hotspot चलाना, बड़ी files download करना, नया phone set up करना, या backup से data वापस लाना।
+@ phone update progress screen
+Apple के मुताबिक़, बड़े software update के बाद भी, phone कुछ देर गरम रह सकता है। काम ख़त्म होते ही वो ठंडा हो जाता है।
+@ phone charging night bed
+और अगर ये सब काम charging के साथ हों, तो गर्मी और बढ़ जाती है। Samsung बताता है, fast charging और wireless charging में भी, phone ज़्यादा गरम महसूस होता है।
+
+# गर्मी के छिपे कारण
+@ phone low signal bars
+कुछ कारण ऐसे हैं, जिन पर हमारा ध्यान नहीं जाता। Samsung के support page के मुताबिक़, कमज़ोर signal या network न होना भी phone को गरम करता है, क्योंकि phone signal पकड़ने के लिए ज़्यादा मेहनत करता है। Roaming में भी यही होता है।
+@ many apps open screen
+बहुत सारे apps का पीछे चलते रहना, और लगातार sync होते email, cloud या accounts भी गर्मी बढ़ाते हैं।
+@ damaged charging cable close up
+और charging के वक़्त, कटी हुई या ख़राब cable, या charging port में धूल, नमी या कोई गंदगी।
+@ car dashboard sunlight
+बाहर की गर्मी भी बड़ा कारण है। धूप में रखा phone, या धूप में खड़ी car के अंदर छोड़ा phone।
+@ blanket bed pillow
+और सर्दियों में एक आम आदत। रज़ाई या तकिये के नीचे phone charge करना। Google कहता है, phone को बंद या कम हवा वाली जगह में मत रखिए।
+
+# गरम होने पर phone ख़ुद क्या करता है
+@ phone screen dim dark
+आजकल के phone ख़ुद को बचाने की कोशिश करते हैं। Google के मुताबिक़, ज़्यादा गर्मी में Pixel phone, processor की रफ़्तार कम कर देता है, charging धीमी कर देता है, camera या flash बंद कर सकता है, और mobile data या Wi-Fi भी कुछ देर के लिए बंद कर सकता है।
+@ phone warning message screen
+Apple के मुताबिक़, iPhone की screen धुँधली हो सकती है, charging रुक सकती है, और temperature की चेतावनी आ सकती है।
+@ phone switched off black screen
+और अगर गर्मी फिर भी बढ़ती रहे, तो phone चेतावनी दिखाकर ख़ुद बंद भी हो सकता है। यानी screen धुँधली हो या camera न खुले, तो पहले phone को ठंडा होने दीजिए।
+
+# कितना तापमान ठीक है?
+@ thermometer hot summer street
+Phone के लिए बाहर का कितना तापमान ठीक है? Apple ने iPhone के लिए साफ़ बताया है। इस्तेमाल के वक़्त, आसपास का तापमान, शून्य से पैंतीस डिग्री Celsius के बीच होना चाहिए।
+@ car parked sunlight street
+और phone को रखने के लिए, यानी जब आप उसे चला नहीं रहे, माइनस बीस से पैंतालीस डिग्री तक। Apple के मुताबिक़, बहुत गर्मी में इस्तेमाल से battery की उम्र हमेशा के लिए कम हो सकती है।
+@ indian summer hot sun
+मतलब, मई जून की दोपहर में, जब बाहर पैंतीस डिग्री से ऊपर हो, तब phone पर लंबा game या navigation, उसे जल्दी गरम करेगा। Android phones के लिए भी, यही सावधानी काम की है।
+@ phone battery settings screen
+Pixel छह और उसके बाद के Pixel phones में, Settings, फिर Battery, फिर Battery diagnostics में, phone के बहुत गरम होने की जानकारी भी दिख सकती है। बाक़ी brands में ऐसा option अलग नाम से, या कहीं और हो सकता है।
+@ man checking phone settings
+तो अगली बार phone गरम लगे, तो पहले सोचिए। बाहर कितनी गर्मी है, और phone इस वक़्त क्या कर रहा है। ज़्यादातर बार, जवाब इन्हीं दो बातों में मिल जाता है।
+
+# अभी, तुरंत क्या करें
+@ unplugging charger phone
+अगर phone अभी बहुत गरम है, तो पहला काम। Charger निकालिए।
+@ phone on table shade
+फिर phone को किसी ठंडी, छाँव वाली जगह रख दीजिए, और ठंडा होने तक इस्तेमाल मत कीजिए। Google और Samsung दोनों यही कहते हैं।
+@ phone case removing hands
+अगर मोटा cover लगा है, तो उसे भी कुछ देर के लिए उतार दीजिए, ताकि गर्मी बाहर निकल सके। Google ये भी कहता है, कि अपने phone model के लिए बना cover ही इस्तेमाल कीजिए।
+@ phone off button hand
+Apple के मुताबिक़, अगर iPhone पर temperature की चेतावनी आए, तो उसे बंद करके ठंडी जगह रखिए। चेतावनी वाली screen पर भी, emergency call किया जा सकता है।
+
+# आठ तरीके, सबसे आसान पहले
+@ closing apps phone screen
+पहला तरीका। भारी काम बंद कीजिए। Video call, game, camera recording, लंबा navigation। Google कहता है, phone ठंडा होने के बाद आप इन्हें फिर चला सकते हैं।
+@ phone brightness slider
+दूसरा तरीका। Brightness कम कीजिए। ऊपर से नीचे swipe करके, brightness की पट्टी को थोड़ा कम कीजिए। Pixel में ये Settings के Display वाले हिस्से में भी मिलता है।
+@ phone battery usage screen
+तीसरा तरीका। देखिए, कौन सा app सबसे ज़्यादा battery खा रहा है। Settings में Battery खोलिए, फिर Battery usage। जो app आप कम चलाते हैं, पर list में ऊपर है, उसे बंद कीजिए, update कीजिए, या ज़रूरत न हो तो हटा दीजिए।
+@ phone restart screen
+चौथा तरीका। Phone restart कीजिए। Samsung के मुताबिक़, कभी कभी apps आपस में टकराते हैं, और restart से ये ठीक हो जाता है।
+@ software update phone screen
+पाँचवाँ तरीका। Software update कीजिए। Samsung phone में, Settings, फिर Software update, फिर Download and install। Apps को भी Play Store या App Store से update रखिए।
+@ wifi icon phone
+छठा तरीका। जहाँ Wi-Fi हो, वहाँ mobile data की जगह Wi-Fi चलाइए, ये Google की सलाह है। और Bluetooth, GPS, hotspot ज़रूरत न हो तो बंद रखिए।
+@ phone display settings smooth
+सातवाँ तरीका। Samsung के कई phones में screen की refresh rate, High से Standard कर सकते हैं। Samsung का support page भी Standard mode की सलाह देता है। Screen थोड़ी कम smooth लगेगी, पर phone कम मेहनत करेगा।
+@ phone charging desk table
+आठवाँ तरीका। सही तरीके से charge कीजिए। Phone को खुली जगह, table पर charge कीजिए, रज़ाई, तकिये या gaddi पर नहीं। Charging के वक़्त भारी game मत खेलिए। और कटी हुई cable या ख़राब charger बदल दीजिए।
+
+# क्या नहीं करना है
+@ refrigerator door open
+पहली ग़लती। गरम phone को fridge या freezer में रखना। Apple के मुताबिक़, बहुत ज़्यादा ठंड भी phone के लिए ठीक नहीं। और अचानक ठंडक से अंदर नमी जम सकती है। बस छाँव और हवा काफ़ी है।
+@ car dashboard sunlight
+दूसरी ग़लती। Phone को धूप में खड़ी car के dashboard पर छोड़ देना। Apple कहता है, car के अंदर का तापमान phone की सहने की सीमा से ऊपर जा सकता है।
+@ cheap charger cables pile
+तीसरी ग़लती। कोई भी सस्ता, टूटा या कटा हुआ charger या cable चलाना। Samsung साफ़ कहता है, ख़राब cable, charger या battery का इस्तेमाल मत कीजिए।
+
+# कब service centre जाएँ
+@ phone service center counter
+अगर phone बार बार गर्मी से बंद हो रहा है, तो Google की सलाह है, support से संपर्क कीजिए।
+@ swollen phone back cover
+अगर phone का पिछला हिस्सा फूला हुआ दिखे, screen उठी हुई लगे, या जलने जैसी गंध आए, तो उसे charge मत कीजिए, इस्तेमाल बंद कीजिए, और सीधे brand के authorised service centre जाइए। ये battery की ख़राबी हो सकती है।
+@ man thinking phone repair
+और ऊपर के सारे तरीके आज़माने के बाद भी, आम इस्तेमाल में phone रोज़ बहुत गरम होता है, तो भी service centre में दिखाइए, ख़ासकर अगर phone warranty में है।
+
+# Recap
+@ notebook checklist writing
+तो recap। थोड़ा गरम होना नॉर्मल है। बहुत गरम हो, तो charger निकालिए, cover उतारिए, छाँव में रखिए।
+@ phone settings menu screen
+फिर, भारी काम बंद, brightness कम, Battery usage में भूखा app ढूँढिए, restart और update, जहाँ हो Wi-Fi, Samsung में refresh rate Standard, और रज़ाई के नीचे charging बिल्कुल नहीं।
+@ refrigerator door open
+Fridge नहीं, धूप वाली car नहीं, ख़राब charger नहीं। और फूली battery दिखे, तो सीधे service centre।
+
+# आपकी बारी
+@ people watching phone comment
+आपका phone सबसे ज़्यादा कब गरम होता है? Charging पर, game में, या video call पर? Comment में बताइए, अपने phone के brand के साथ।
+@ young man smiling phone subscribe
+ऐसी ही काम की phone tips के लिए, channel subscribe कीजिए। अगली video में, phone की एक और आम परेशानी का पूरा हल। कल शाम छह बजे मिलते हैं।

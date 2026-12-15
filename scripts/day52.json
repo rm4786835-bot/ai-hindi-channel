@@ -1,0 +1,39 @@
+{
+ "day": "day52",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "hand holding hot phone",
+ "thumb_query": "worried indian man holding phone close up",
+ "publish_long": "2026-12-15T18:00:00+05:30",
+ "publish_short": "2026-12-15T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "Phone को कौन गरम कर रहा है? ऐसे पकड़िए #shorts",
+   "description": "Settings → Battery → Battery usage खोलिए और देखिए कौन से apps list में सबसे ऊपर हैं। जो app आप कम चलाते हैं पर ऊपर है, उसे update कीजिए या ज़रूरत न हो तो हटा दीजिए। (Menu के नाम brand के हिसाब से अलग हो सकते हैं।)\n\nSource: Google Pixel Help, \"Fix an overheating phone\"; Samsung Support, \"What to do when your phone heats up\".\n\n#shorts #PhoneHeating #BatteryDrain #AndroidTips #AIHindi",
+   "publish": "2026-12-15T22:30:00+05:30"
+  }
+ ],
+ "title": "Phone Heating Problem? गरम होने के कारण और 8 आसान तरीके (2026)",
+ "short_title": "रज़ाई के नीचे phone charge? आज से मत कीजिए #shorts",
+ "thumb": [
+  "PHONE गरम?",
+  "8 आसान तरीके"
+ ],
+ "description": "Phone गरम हो रहा है? तुरंत charger निकालिए, मोटा cover उतारिए और phone को छाँव में ठंडा होने दीजिए; fridge में मत रखिए। फिर भारी apps बंद कीजिए, brightness कम कीजिए और Settings → Battery → Battery usage में देखिए कौन सा app battery खा रहा है।\nRestart और software update कीजिए, जहाँ हो Wi-Fi चलाइए, Samsung में refresh rate Standard कीजिए, और phone को रज़ाई-तकिये के नीचे नहीं, खुली table पर charge कीजिए।\n\nइस video में: कब गरम होना नॉर्मल है, छिपे कारण (कमज़ोर signal, background apps, ख़राब cable), गरम होने पर phone ख़ुद क्या करता है, कितना तापमान ठीक है (iPhone: 0–35°C), 8 तरीके, 3 ग़लतियाँ, और कब service centre जाएँ (फूली battery, बार बार बंद होना)।\n(Menu के नाम brand, Android/iOS version के हिसाब से अलग हो सकते हैं।)\n\nChapters:\n{chapters}\n\nSources: Google Pixel Help, \"Fix an overheating phone\"; Samsung Support, \"What to do when your phone heats up\"; Apple Support, \"If your iPhone or iPad gets too hot or too cold\".\n\nComment में बताइए: आपका phone सबसे ज़्यादा कब गरम होता है, और brand कौन सा है?\n\n#PhoneHeating #PhoneGaramHoRahaHai #MobileOverheating #AndroidTips #AIHindi",
+ "short_description": "रात को phone रज़ाई या तकिये के नीचे charge मत कीजिए। Charging में phone वैसे ही गरम होता है, और बंद जगह में गर्मी बाहर नहीं निकलती। खुली table पर charge कीजिए। गरम phone ठंडा करने के 8 तरीके आज शाम 6 बजे की video में।\n\nSource: Google Pixel Help, \"Fix an overheating phone\".\n\n#shorts #PhoneHeating #ChargingTips #AIHindi",
+ "tags": [
+  "phone heating problem",
+  "phone garam ho raha hai",
+  "phone garam kyu hota hai",
+  "mobile heating problem solution",
+  "phone heating problem solution in hindi",
+  "phone overheating fix",
+  "charging me phone garam",
+  "samsung phone heating problem",
+  "iphone heating problem",
+  "phone heat kaise kam kare",
+  "battery drain problem",
+  "phone ko thanda kaise kare",
+  "AI Hindi"
+ ]
+}

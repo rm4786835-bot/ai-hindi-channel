@@ -1,0 +1,15 @@
+# रास्ता भूल गए?
+@ woman lost city street map
+नए शहर में रास्ता भूल गए, और सामने वाला सिर्फ़ English समझता है? घबराइए मत, बस ये दो lines बोलिए।
+# पहली line
+@ young woman polite asking shop
+EN: Excuse me, could you help me? I'm looking for the metro station.
+@ teacher pointing board
+Could you से बात polite लगती है, और I'm looking for से साफ़ पता चलता है, आपको क्या चाहिए।
+# दूसरी line
+@ shopkeeper pointing street
+जवाब सुनने के बाद, रास्ता दोहराइए, और पूछिए,
+EN: So, straight and then the second left. Right?
+# बस
+@ young woman smiling thumbs up
+गलत समझा होगा, तो वो वहीं ठीक कर देंगे।

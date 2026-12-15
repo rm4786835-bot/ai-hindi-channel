@@ -1,0 +1,9 @@
+# Phone को कौन गरम कर रहा है?
+@ hand holding hot phone
+Phone बिना वजह गरम होता है? हो सकता है, कोई एक app चुपचाप battery खा रहा हो।
+# ऐसे पकड़िए
+@ phone battery usage screen
+Settings खोलिए, फिर Battery, फिर Battery usage। देखिए, list में सबसे ऊपर कौन से apps हैं।
+# फिर
+@ closing apps phone screen
+जो app आप कम चलाते हैं, पर list में ऊपर है, उसे update कीजिए, या ज़रूरत न हो तो हटा दीजिए। Menu के नाम brand के हिसाब से थोड़े अलग हो सकते हैं। पूरा तरीका, आज शाम छह बजे की video में।
