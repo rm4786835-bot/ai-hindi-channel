@@ -1,0 +1,39 @@
+{
+ "day": "day53",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "frustrated man frozen phone",
+ "thumb_query": "frustrated indian man looking at phone close up",
+ "publish_long": "2026-12-16T18:00:00+05:30",
+ "publish_short": "2026-12-16T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "Phone किस App से अटक रहा है? Safe Mode से पकड़िए #shorts",
+   "description": "Safe mode में phone आपके download किए सारे apps कुछ देर के लिए बंद कर देता है। अगर तब phone ठीक चले, तो दिक्कत किसी download किए app में है। Normal restart कीजिए और हाल में डाले apps एक एक करके हटाइए, हर बार restart करके देखिए। (Safe mode का तरीका brand के हिसाब से अलग है।)\n\nSource: Google Pixel Help, \"Find problem apps by rebooting to safe mode\"; Android Help, \"Speed up a slow Android device\".\n\n#shorts #PhoneHang #SafeMode #AndroidTips #AIHindi",
+   "publish": "2026-12-16T22:30:00+05:30"
+  }
+ ],
+ "title": "Phone Hang हो रहा है? Slow Phone तेज़ करने के 8 तरीके (2026)",
+ "short_title": "Phone बार बार Hang? 10% Storage का Rule #shorts",
+ "thumb": [
+  "PHONE HANG?",
+  "8 पक्के तरीके"
+ ],
+ "description": "Phone hang या slow हो रहा है? पहले restart कीजिए (पूरी तरह अटका हो तो power button करीब 30 सेकंड दबाकर रखिए), कम से कम 10% storage खाली रखिए, और Settings → System → Software update से phone update कीजिए।\nफिर Play Store → profile icon → Manage apps & devices → Update all, फ़ालतू apps को Force stop कीजिए, safe mode से ख़राब app पकड़िए, Samsung में Device care → Auto optimisation → Auto restart चालू कीजिए, और backup लेकर ही factory reset कीजिए।\n\nइस video में: phone slow होने के 4 कारण, 8 तरीके आसान से भारी तक, 3 ग़लतियाँ (backup बिना reset, अनजान booster apps, link से apk), और कब service centre जाएँ।\n(Menu के नाम brand, Android version के हिसाब से अलग हो सकते हैं।)\n\nChapters:\n{chapters}\n\nSources: Android Help, \"Speed up a slow Android device\" और \"Fix an Android device that freezes or won't respond\"; Google Pixel Help, \"Find problem apps by rebooting to safe mode\"; Samsung Support, \"Why is my phone slowing down and how can I speed it up?\".\n\nComment में बताइए: आपका phone कौन सा है, और सबसे ज़्यादा कहाँ अटकता है?\n\n#PhoneHang #SlowPhone #PhoneFastKaiseKare #AndroidTips #AIHindi",
+ "short_description": "Google के support page के मुताबिक़, जब phone में 10% से कम storage खाली बचती है, तो दिक्कतें शुरू हो सकती हैं। 128 GB का phone है तो करीब 13 GB खाली रखिए। Slow phone तेज़ करने के 8 तरीके आज शाम 6 बजे की video में।\n\nSource: Android Help, \"Speed up a slow Android device\".\n\n#shorts #PhoneHang #SlowPhone #StorageFull #AIHindi",
+ "tags": [
+  "phone hang ho raha hai",
+  "phone hang problem",
+  "slow phone fast kaise kare",
+  "mobile hang problem solution",
+  "phone slow ho gaya hai kya kare",
+  "phone hang problem solution in hindi",
+  "android phone slow fix",
+  "phone lag problem",
+  "safe mode android",
+  "samsung phone hang problem",
+  "phone fast kaise kare",
+  "mobile slow chal raha hai",
+  "AI Hindi"
+ ]
+}

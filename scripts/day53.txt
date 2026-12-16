@@ -1,0 +1,107 @@
+# Phone hang होता है? आज इसका इलाज
+@ frustrated man frozen phone
+Phone बार बार hang होता है? App खोलो तो अटक जाता है, typing करो तो अक्षर देर से आते हैं? आज आप जानेंगे, phone slow क्यों होता है, और उसे फिर से तेज़ करने के आठ तरीके।
+@ hand tapping phone screen
+सबसे आसान तरीका सबसे पहले, और सबसे भारी तरीका सबसे आख़िर में। और बीच में वो ग़लतियाँ, जो phone को और धीमा कर देती हैं।
+@ phone settings menu screen
+एक बात पहले ही। Menu के नाम हर brand और Android version में थोड़े अलग होते हैं। जहाँ मैं path बताऊँ, आपके phone में मिलता जुलता नाम ढूँढिए। सारे steps, Google और Samsung के अपने support pages से लिए गए हैं।
+
+# Phone slow क्यों होता है?
+@ phone storage full warning
+Samsung के support page के मुताबिक़, phone के अटकने, रुकने और apps के बंद होने के दो सबसे आम कारण हैं। भरी हुई storage, और पुराना software।
+@ many apps open screen
+तीसरा कारण, बहुत सारे apps का पीछे चलते रहना। आप app बंद समझते हैं, पर वो background में काम करता रहता है।
+@ phone apps download screen
+चौथा कारण, कोई एक ख़राब या नया download किया हुआ app। Google कहता है, अगर नया app install करने के बाद दिक्कत शुरू हुई, तो शक उसी पर कीजिए।
+@ slow internet loading screen
+और कभी कभी phone नहीं, internet धीमा होता है। Google के page पर भी, सबसे पहला step यही है, network और connection की settings जाँचिए। इसलिए पहले Wi-Fi या mobile data बदलकर देखिए। अगर सिर्फ़ internet वाले apps धीमे हैं, तो दिक्कत network की हो सकती है।
+
+# तरीका एक: Restart, सही तरीके से
+@ hand holding power button phone
+पहला और सबसे आसान काम। Phone को restart कीजिए। कई दिन से बंद नहीं हुआ phone, एक restart से ही हल्का हो जाता है।
+@ frozen phone screen stuck
+अगर phone पूरी तरह अटक गया है, और touch भी नहीं ले रहा, तो Google के मुताबिक़, power button को लगभग तीस सेकंड तक दबाकर रखिए, जब तक phone restart न हो जाए।
+@ phone restart logo screen
+Google के freeze वाले page पर, ज़्यादा अटके phone के लिए, साठ सेकंड तक भी लिखा है। कुछ brands में power के साथ volume button भी दबाना पड़ता है। अपने phone का तरीका उसके support page पर देखिए।
+
+# तरीका दो: दस प्रतिशत storage खाली रखिए
+@ phone storage settings screen
+दूसरा तरीका। Storage देखिए। Settings खोलिए, और Storage ढूँढिए। Samsung में ये है, Settings, फिर Device care, फिर Storage।
+@ storage bar almost full
+Google के support page पर साफ़ लिखा है, जब phone में दस प्रतिशत से कम जगह खाली रह जाती है, तो दिक्कतें शुरू हो सकती हैं।
+@ deleting files phone screen
+मतलब, अगर phone एक सौ अट्ठाईस GB का है, तो करीब तेरह GB हमेशा खाली रखिए। पुराने videos, WhatsApp की forwarded files, और वो apps हटाइए, जो महीनों से नहीं खोले।
+@ old man using phone home
+एक उदाहरण। मान लीजिए, पापा का phone हर सुबह WhatsApp खोलते ही अटक जाता है। Storage देखी, तो बस दो GB खाली थे, और सारी जगह good morning वाले forwarded videos ने घेर रखी थी। वो हटाए, और phone फिर से ठीक चलने लगा।
+@ phone gallery photos scrolling
+बिना photos delete किए storage कैसे खाली करें, इस पर हमारी पूरी video, channel पर पहले से है।
+
+# तरीका तीन और चार: Software और apps update
+@ software update download screen
+तीसरा तरीका। Phone का software update कीजिए। Google के मुताबिक़ path है, Settings, फिर System, फिर Software update। Samsung में, Settings, फिर Software update, फिर Download and install।
+@ phone charging wifi update
+Update से पहले phone charge कर लीजिए, और Wi-Fi से जोड़िए, क्योंकि update बड़ा हो सकता है।
+@ play store apps update screen
+चौथा तरीका। Apps update कीजिए। Play Store खोलिए। ऊपर दाईं तरफ़ अपनी profile की गोल photo पर tap कीजिए। फिर Manage apps and devices। वहाँ Updates available में, Update all दबा दीजिए।
+@ person using phone happy
+पुराने app नए software के साथ अटक सकते हैं। Update में अक्सर, ऐसी गड़बड़ियों के सुधार आते हैं।
+
+# तरीका पाँच: पीछे चल रहे apps रोकिए
+@ closing apps phone screen
+पाँचवाँ तरीका। जो apps आप अभी इस्तेमाल नहीं कर रहे, उन्हें रोकिए। Google इसे Force stop कहता है।
+@ app info settings screen
+Settings खोलिए, फिर Apps, फिर वो app चुनिए, और Force stop दबाइए। Google ये भी कहता है, कि जिन apps को आप रोकें, उनकी एक list बना लीजिए, ताकि बाद में पता रहे।
+@ phone memory clean screen
+Samsung में एक और आसान रास्ता है। Settings, फिर Device care, फिर Memory। वहाँ apps चुनिए, और Clean now दबाइए।
+@ man scrolling phone relaxed
+हाँ, WhatsApp या bank जैसे ज़रूरी apps रोकेंगे, तो उनके notifications देर से आ सकते हैं। इसलिए सिर्फ़ वही apps रोकिए, जिनकी अभी ज़रूरत नहीं।
+
+# तरीका छह: Safe mode से ख़राब app पकड़िए
+@ phone safe mode screen
+अब एक जासूसी वाला तरीका। Safe mode। इसमें phone, आपके download किए हुए सारे apps को कुछ देर के लिए बंद कर देता है।
+@ hand holding power button phone
+Google Pixel छह और उसके बाद के phones में, power और volume up साथ दबाइए, फिर Power off या Restart पर उँगली टिकाकर रखिए, और OK दबाइए। नीचे Safe mode लिखा दिखेगा। बाक़ी brands का तरीका अलग है, उनके support page पर देखिए।
+@ phone working smoothly screen
+अगर safe mode में phone बिल्कुल ठीक चलता है, तो दिक्कत किसी download किए app में है।
+@ uninstall app phone screen
+फिर phone को normal restart कीजिए। और हाल में डाले गए apps को एक एक करके हटाइए। हर app हटाने के बाद restart करके देखिए। जैसे ही phone ठीक हो, समझिए, आख़िरी हटाया गया app ही ख़राब था। बाक़ी apps फिर से Play Store से डाल लीजिए।
+
+# तरीका सात और आठ: Auto restart, और आख़िरी रास्ता
+@ phone settings toggle screen
+सातवाँ तरीका, Samsung वालों के लिए। Settings, फिर Device care, फिर Auto optimisation, और Auto restart चालू कीजिए। Phone ज़रूरत पड़ने पर, या आपके चुने हुए समय पर, ख़ुद restart होगा।
+@ phone schedule clock night
+Samsung के page के मुताबिक़, यहाँ दो option हैं। Restart when needed, यानी जब phone को performance में दिक्कत दिखे, तब restart। और Restart on schedule, जिसमें आप दिन और समय चुनते हैं। जैसे, हर सोमवार रात तीन बजे, जब phone वैसे भी आपके हाथ में नहीं होता।
+@ phone home screen widget
+Samsung में एक और छोटी सुविधा है। Home screen पर उँगली दबाकर रखिए, Widgets में Device care चुनिए, और Add कीजिए। फिर storage और memory, एक नज़र में दिखती रहेगी।
+@ backup cloud upload phone
+आठवाँ और आख़िरी तरीका। Factory data reset। पर ये सबसे आख़िर में, जब बाक़ी सब कर चुके हों।
+@ phone factory reset warning
+Google साफ़ चेतावनी देता है। Factory reset phone का सारा data मिटा देता है। सिर्फ़ Google account में बचा data वापस आता है, बाक़ी apps और उनका data चला जाता है। इसलिए पहले backup लीजिए।
+@ man thinking phone decision
+और Google के मुताबिक़, reset के बाद जब apps वापस डालें, और वही दिक्कत लौटे, तो वो app ही वजह हो सकता है।
+
+# ये ग़लतियाँ मत कीजिए
+@ warning sign phone screen
+अब तीन ग़लतियाँ। पहली। Backup लिए बिना reset। Photos और chats हमेशा के लिए जा सकते हैं।
+@ suspicious app download screen
+दूसरी। Phone तेज़ करने का दावा करने वाले, अनजान cleaner या booster apps के पीछे भागना। Google के अपने steps में, किसी ऐसे app की ज़रूरत नहीं बताई गई। उल्टा, एक और app, एक और बोझ बन सकता है।
+@ link message phone scam
+तीसरी। किसी link से आई apk file install करना, कि इससे phone तेज़ होगा। ऐसी files से phone में ख़तरनाक app भी आ सकता है।
+
+# Service centre कब जाएँ
+@ phone repair service centre
+अगर reset के बाद भी phone अटकता है, तो Google कहता है, अपने phone बनाने वाली company, या mobile operator से संपर्क कीजिए।
+@ phone diagnostics test screen
+Samsung में जाने से पहले, Samsung Members app खोलिए, Support में Phone diagnostics चुनिए, और Test all दबाइए। इससे पता चल सकता है, कि कोई hardware ख़राब तो नहीं।
+@ swollen battery phone close up
+और अगर battery फूली हुई दिखे, या phone बार बार अपने आप बंद हो, तो ख़ुद मत खोलिए। सीधे authorised service centre जाइए।
+
+# Recap
+@ checklist notebook close up
+तो याद रखिए। एक, restart। दो, दस प्रतिशत storage खाली। तीन, software update। चार, apps update। पाँच, फ़ालतू apps को Force stop।
+@ phone safe mode screen
+छह, safe mode से ख़राब app पकड़िए। सात, Samsung में Auto restart। और आठ, backup लेकर ही factory reset।
+@ people watching phone comment
+Comment में बताइए, आपका phone कौन सा है, और सबसे ज़्यादा कहाँ अटकता है। अगली video उसी सवाल पर बन सकती है।
+@ young man smiling subscribe
+ऐसे ही काम के phone तरीके रोज़ चाहिए, तो channel subscribe कीजिए। अगली video में, phone की एक और आम परेशानी का पक्का इलाज। कल शाम छह बजे मिलते हैं।

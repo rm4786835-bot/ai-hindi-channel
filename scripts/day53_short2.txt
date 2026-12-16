@@ -1,0 +1,9 @@
+# कौन सा app phone अटका रहा है?
+@ phone safe mode screen
+Phone अटकता है, पर पता नहीं कौन सा app दोषी है? Safe mode से पकड़िए।
+# कैसे
+@ hand holding power button phone
+Safe mode में phone, आपके download किए हुए सारे apps कुछ देर के लिए बंद कर देता है। अगर तब phone ठीक चले, तो दिक्कत किसी download किए app में है।
+# फिर
+@ uninstall app phone screen
+Normal restart कीजिए, और हाल में डाले apps एक एक करके हटाइए। हर बार restart करके देखिए। Safe mode का तरीका brand के हिसाब से अलग है। पूरा तरीका, channel की आज की video में।
