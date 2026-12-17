@@ -1,0 +1,11 @@
+# चोरी से पहले ये test कीजिए
+@ man shocked empty pocket
+आपका phone आज चोरी हो जाए, तो क्या आप उसे map पर देख पाएँगे? अभी test कर लीजिए।
+# दो मिनट का test
+@ laptop map location screen
+किसी दूसरे phone या computer के browser में खोलिए, android dot com slash find। अपने Google account से sign in कीजिए।
+@ phone ringing loud
+आपका phone map पर दिखे, तो Play sound दबाकर देखिए। Silent पर भी वो पूरी आवाज़ में बजेगा।
+# नहीं दिखा?
+@ phone settings menu screen
+तो phone की settings में Find Hub ढूँढकर चालू कीजिए, location चालू रखिए, और screen lock ज़रूर लगाइए। चोरी के दिन नहीं, आज ही।

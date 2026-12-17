@@ -1,0 +1,111 @@
+# Phone चोरी हो गया? पहले घंटे में ये कीजिए
+@ man shocked empty pocket
+Phone चोरी हो गया, या कहीं गिर गया? घबराइए मत। आज आप जानेंगे, पहले एक घंटे में कौन से काम करने हैं, ताकि आपका पैसा और data बचे, और phone वापस मिलने का मौका भी बढ़े।
+@ worried man street night
+सबसे ज़रूरी काम सबसे पहले। और आख़िर में, सरकार का Sanchar Saathi portal, जिससे चोरी का phone पूरे भारत में block होता है।
+@ phone settings menu screen
+एक बात पहले ही। Menu के नाम हर brand और Android version में थोड़े अलग होते हैं। सारे steps, Google, सरकार के Sanchar Saathi और WhatsApp की अपनी जानकारी से लिए गए हैं।
+
+# असली ख़तरा phone नहीं, आपका पैसा
+@ hand holding smartphone close
+Phone महँगा है, पर उससे भी कीमती है उसके अंदर का सामान। आपका SIM, आपके UPI apps, आपका WhatsApp, और आपका email।
+@ thief hand taking phone
+चोर का सबसे बड़ा फ़ायदा आपका SIM है। उसी SIM पर OTP आते हैं। अगर phone पर screen lock नहीं था, तो ख़तरा और बड़ा है।
+@ clock ticking close up
+इसलिए पहला घंटा बहुत कीमती है। पहले रास्ते बंद कीजिए, फिर phone ढूँढिए।
+@ crowded market india evening
+एक example लीजिए। मान लीजिए, शाम को भीड़ वाले बाज़ार में किसी की जेब से phone निकल गया। अगर वो घर जाकर सुबह तक इंतज़ार करता है, तो चोर के पास पूरी रात है। पर अगर वो वहीं किसी दुकानदार का phone माँगकर, दस मिनट में SIM बंद करवा देता है, तो चोर के हाथ में बस एक बंद डिब्बा बचता है।
+@ man calm breathing street
+तो घबराहट में इधर उधर भागने से पहले, एक गहरी साँस लीजिए, और इसी क्रम में काम कीजिए।
+
+# काम एक: SIM तुरंत बंद करवाइए
+@ man calling from friend phone
+किसी दोस्त या घर वाले के phone से, अपने mobile operator के customer care पर call कीजिए। बताइए कि phone चोरी हो गया है, और SIM block करवाइए।
+@ customer care call center
+Customer care का number operator की website पर मिलता है। SIM block होते ही, चोर आपके number पर OTP नहीं पा सकेगा।
+@ mobile store counter india
+फिर अपनी ID लेकर operator के store पर जाइए, और उसी number की duplicate SIM लीजिए। ये बहुत ज़रूरी है, क्योंकि आगे Sanchar Saathi पर OTP इसी नए SIM पर आएगा।
+
+# काम दो: UPI और bank बंद करवाइए
+@ bank customer care phone
+अब अपने bank के customer care पर call कीजिए, या नज़दीकी branch जाइए। Mobile banking और UPI बंद करवाइए।
+@ upi payment phone screen
+अगर phone में कोई wallet या पैसे वाला app था, तो उसकी helpline पर भी बताइए।
+@ cyber crime helpline phone
+और अगर खाते से पैसे कट चुके हैं, तो देर मत कीजिए। तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत दर्ज कीजिए। जितनी जल्दी शिकायत, उतना बेहतर मौका।
+
+# काम तीन: Find Hub से phone ढूँढिए
+@ laptop map location screen
+अब phone ढूँढने की बारी। Android phone के लिए, किसी भी computer या दूसरे phone के browser में खोलिए, android dot com slash find। इसे अब Find Hub कहते हैं।
+@ man typing password laptop
+अपने Google account से sign in कीजिए, और अपना phone चुनिए। Map पर उसकी location दिखेगी, अगर phone चालू है, internet से जुड़ा है, और उसमें Find Hub पहले से चालू था।
+@ phone ringing loud
+अगर phone पास में ही कहीं गिरा है, तो Play sound दबाइए। Google के मुताबिक़, phone पाँच मिनट तक पूरी आवाज़ में बजेगा, silent पर भी।
+@ phone lock screen message
+दूसरा option है, Mark as lost। इससे phone lock हो जाता है, और आप lock screen पर अपना कोई दूसरा number या message लिख सकते हैं, ताकि ईमानदार आदमी लौटा सके।
+@ iphone map find
+iPhone है, तो Apple का Find My, यानी icloud dot com slash find इस्तेमाल कीजिए। वहाँ भी phone को lost mark कर सकते हैं।
+
+# Factory reset कब करें?
+@ phone data erase screen
+Find Hub में phone का सारा data मिटाने का option भी है, Factory reset। पर इसे सोचकर दबाइए।
+@ man thinking serious
+Google साफ़ लिखता है, reset के बाद phone Find Hub में दिखेगा ही नहीं। यानी location ढूँढना बंद।
+@ private photos documents phone
+इसलिए ये आख़िरी कदम है। जब लगे कि phone वापस नहीं मिलेगा, और उसमें ज़रूरी documents या निजी photos हैं, तब।
+
+# काम चार: Police complaint दर्ज कीजिए
+@ police station india entrance
+अब police complaint। चोरी हुई है तो FIR, और phone खो गया है तो lost report। कई राज्यों में ये complaint online भी हो जाती है।
+@ man writing complaint paper
+Complaint में phone का brand, model, और IMEI number लिखवाइए। Complaint की copy और उसका number संभालकर रखिए। अगले कदम में यही चाहिए।
+
+# काम पाँच: Sanchar Saathi पर phone block
+@ laptop government website screen
+अब सबसे काम का कदम। सरकार के Department of Telecommunications का portal, Sanchar Saathi। Website है, sancharsaathi dot gov dot in। इसका app भी है।
+@ hand clicking laptop menu
+वहाँ Citizen centric services में, Block your lost or stolen mobile handset चुनिए। फिर phone की जानकारी, चोरी या खोने की जानकारी, और अपनी जानकारी भरिए।
+@ documents bill id card
+इसके लिए चाहिए, phone का IMEI number, खरीद का bill, complaint का number और copy, अपनी ID, और duplicate SIM, जिस पर OTP आएगा।
+@ phone blocked screen
+आख़िर में Declaration वाले box पर tick कीजिए, और Proceed दबाइए। जानकारी में गलती हो, या documents से मेल न खाए, तो request reject भी हो सकती है। इसलिए IMEI और complaint number ध्यान से भरिए।
+@ man writing note paper
+Submit करने पर एक Request ID मिलती है। उसे लिख लीजिए। इसी से आप Check request status में जाकर देख सकते हैं, कि phone block हुआ या नहीं।
+@ police officer computer desk
+Block होने के बाद, चोर उस phone में कोई भी नया SIM डाले, भारत के किसी network पर वो नहीं चलेगा। और जब कोई उसमें SIM डालता है, तो police को phone trace करने में मदद मिलती है।
+@ happy family receiving phone
+सरकार की दो दिसंबर दो हज़ार पच्चीस की PIB release के मुताबिक़, तब तक बयालीस लाख से ज़्यादा खोए या चोरी हुए phone block हुए थे, छब्बीस लाख trace हुए, और सात लाख तेईस हज़ार phone अपने मालिकों तक लौटे।
+
+# काम छह: WhatsApp और passwords
+@ whatsapp chat screen phone
+अब WhatsApp। Duplicate SIM मिलते ही, किसी दूसरे phone में उसी number से WhatsApp चालू कीजिए। एक number पर WhatsApp एक ही main phone पर चलता है, इसलिए पुराने phone पर वो बंद हो जाएगा।
+@ email typing laptop
+अगर तुरंत नया SIM नहीं मिल रहा, तो WhatsApp की help में lost या stolen phone के लिए account बंद करवाने का तरीका है। उसमें अपना number पूरे country code के साथ लिखना होता है।
+@ password change screen laptop
+फिर अपने Google account, email, और social media के passwords बदलिए। Google account की security वाली setting में, उस phone को account से हटा भी सकते हैं।
+
+# ये गलतियाँ मत कीजिए
+@ man stop hand gesture
+पहली गलती। कोई call करे और कहे, आपका phone मिल गया है, बस एक OTP या link पर click कीजिए। ऐसे झाँसे में मत आइए। OTP किसी को मत बताइए।
+@ shady man street alley
+दूसरी गलती। Map पर location दिखे, तो ख़ुद वहाँ पहुँचकर चोर से भिड़ने मत जाइए। Location police को दीजिए।
+@ second hand phone market
+तीसरी गलती। बिना bill का सस्ता second hand phone मत खरीदिए। हो सकता है वो किसी और का चोरी का phone हो, और block हो जाए।
+
+# Phone मिल जाए तो?
+@ man smiling holding phone
+अगर phone मिल जाए, तो police को बताइए, और Sanchar Saathi पर Unblock found mobile handset चुनिए। Request ID और duplicate SIM पर आया OTP डालिए।
+@ checking phone status screen
+Department जाँच करता है, इसलिए unblock होने में थोड़ा समय लग सकता है। हो जाने पर SMS या email आता है।
+
+# Recap, और आज की तैयारी
+@ notebook checklist pen
+तो याद रखिए। पहले SIM बंद, फिर UPI और bank बंद, फिर Find Hub से ढूँढना और lock करना, फिर police complaint, फिर Sanchar Saathi पर block, और आख़िर में WhatsApp और passwords।
+@ hand dialing phone keypad
+और आज ही, जब phone आपके हाथ में है, एक काम कर लीजिए। Dial pad पर डालिए, star hash शून्य छह hash। आपका IMEI number दिखेगा। उसका photo किसी दूसरी जगह, जैसे email में, save कर लीजिए।
+@ phone lock screen pin
+साथ ही screen lock लगाइए, और देख लीजिए कि Find Hub चालू है। चोरी से पहले की ये दो मिनट की तैयारी, बाद के कई घंटे बचाती है।
+@ people watching phone comment
+Comment में बताइए, क्या कभी आपका या किसी जान पहचान वाले का phone चोरी हुआ, और वापस मिला? आपका अनुभव दूसरों के काम आएगा।
+@ young man smiling subscribe
+ऐसी काम की video के लिए channel subscribe कीजिए। अगली video में, एक और रोज़ की phone problem का पक्का हल।

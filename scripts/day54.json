@@ -1,0 +1,39 @@
+{
+ "day": "day54",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "man shocked empty pocket",
+ "thumb_query": "shocked indian man checking empty pocket close up",
+ "publish_long": "2026-12-17T18:00:00+05:30",
+ "publish_short": "2026-12-17T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "Phone चोरी से पहले ये 2 मिनट का Test कीजिए #shorts",
+   "description": "दूसरे phone या computer के browser में android.com/find खोलिए और अपने Google account से sign in कीजिए। Phone map पर दिखे तो Play sound दबाकर देखिए (Google के मुताबिक़ 5 मिनट तक पूरी आवाज़ में बजता है, silent पर भी)। नहीं दिखा, तो phone की settings में Find Hub चालू कीजिए, location चालू रखिए और screen lock लगाइए। (Menu के नाम brand के हिसाब से अलग हो सकते हैं।)\n\nSource: Android Help, \"Find, secure or erase a lost Android device\".\n\n#shorts #FindHub #PhoneChori #AndroidTips #AIHindi",
+   "publish": "2026-12-17T22:30:00+05:30"
+  }
+ ],
+ "title": "Phone चोरी हो गया तो क्या करें? Block, Track और 6 ज़रूरी काम (2026)",
+ "short_title": "Phone चोरी से पहले ये Number Save कीजिए #shorts",
+ "thumb": [
+  "PHONE चोरी?",
+  "पहले 1 घंटे में ये करें"
+ ],
+ "description": "Phone चोरी हो गया या खो गया? सबसे पहले किसी दूसरे phone से operator के customer care पर call करके SIM block करवाइए, फिर bank से UPI और mobile banking बंद करवाइए; पैसे कट गए हों तो तुरंत 1930 या cybercrime.gov.in।\nफिर android.com/find (Find Hub) से phone ढूँढिए और Mark as lost कीजिए, police complaint (FIR या lost report) दर्ज कीजिए, duplicate SIM लीजिए और sancharsaathi.gov.in पर \"Block your lost/stolen mobile handset\" से IMEI block कीजिए।\n\nइस video में: पहले घंटे के 6 काम सही क्रम में, Factory reset कब करें, Sanchar Saathi पर ज़रूरी documents (IMEI, bill, complaint copy, ID, duplicate SIM), WhatsApp और passwords, 3 ग़लतियाँ, phone मिलने पर unblock, और आज की तैयारी (*#06# से IMEI)।\n(Menu के नाम brand और Android version के हिसाब से अलग हो सकते हैं।)\n\nChapters:\n{chapters}\n\nSources: Sanchar Saathi (sancharsaathi.gov.in, Department of Telecommunications); PIB, 2 Dec 2025 (42 लाख+ phones blocked, 26 लाख traced, 7.23 लाख लौटाए गए); Android Help, \"Find, secure or erase a lost Android device\"; Digit, \"How to block, unblock and check status of your lost or stolen device on Sanchar Saathi\".\n\nComment में बताइए: क्या कभी आपका या किसी जान पहचान वाले का phone चोरी हुआ, और वापस मिला?\n\n#PhoneChori #SancharSaathi #LostPhone #IMEIBlock #AIHindi",
+ "short_description": "Dial pad पर *#06# डालिए, आपका IMEI number दिखेगा (dual SIM में दो)। Phone चोरी होने पर police complaint और Sanchar Saathi पर phone block करने के लिए यही चाहिए। Screenshot email में save कर लीजिए। पूरा तरीका आज शाम 6 बजे की video में।\n\nSource: Sanchar Saathi (Department of Telecommunications).\n\n#shorts #IMEI #PhoneChori #SancharSaathi #AIHindi",
+ "tags": [
+  "phone chori ho jaye to kya kare",
+  "mobile chori ho gaya kya kare",
+  "lost phone kaise dhunde",
+  "sanchar saathi",
+  "ceir portal",
+  "phone block kaise kare imei",
+  "stolen phone block india",
+  "find my device android",
+  "find hub google",
+  "chori ka mobile kaise dhunde",
+  "imei number kaise pata kare",
+  "sim block kaise kare",
+  "AI Hindi"
+ ]
+}
