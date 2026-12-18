@@ -1,0 +1,39 @@
+{
+ "day": "day55",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "phone screen no signal",
+ "thumb_query": "frustrated indian man looking at phone no signal close up",
+ "publish_long": "2026-12-18T18:00:00+05:30",
+ "publish_short": "2026-12-18T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "Network गया और 'Customer Care' का Call? रुकिए #shorts",
+   "description": "Network अचानक चला जाए और उसी वक़्त कोई customer care बनकर SIM upgrade या eSIM की बात करे, तो call काटिए। India TV की report के मुताबिक़ गृह मंत्रालय के I4C (Indian Cyber Crime Coordination Centre) ने Mumbai की एक महिला का मामला बताया: ठगों ने उनके नाम पर नया SIM/eSIM लेकर OTP पाए और कुछ मिनटों में करीब ₹11 लाख निकल गए। Operator ख़ुद call करके SIM upgrade नहीं करवाते; network की problem हो तो operator के official number या store से ख़ुद संपर्क कीजिए। पैसे कटें तो तुरंत 1930 या cybercrime.gov.in।\n\nSource: India TV News, \"Mumbai woman loses Rs 11 lakh in minutes: How e-SIM fraud can empty your bank account\" (Feb 2026); I4C eSIM fraud advisory (India TV, Aug 2025).\n\n#shorts #eSIMScam #CyberFraud #NetworkProblem #AIHindi",
+   "publish": "2026-12-18T22:30:00+05:30"
+  }
+ ],
+ "title": "Phone में Network नहीं आ रहा? No Service ठीक करने के 8 तरीके (2026)",
+ "short_title": "Network गायब? Service Centre से पहले ये 15 सेकंड #shorts",
+ "thumb": [
+  "NO SERVICE?",
+  "8 आसान तरीके"
+ ],
+ "description": "Phone में network नहीं आ रहा या \"No Service\" / \"Emergency calls only\" लिखा है? सबसे पहले Airplane mode 10–15 सेकंड चालू करके बंद कीजिए, फिर phone restart कीजिए, फिर SIM निकालकर साफ़ कीजिए और दोबारा लगाइए (दूसरे phone में भी जाँचिए)।\nफिर भी नहीं आया तो recharge और इलाक़े का network जाँचिए, Network mode को auto और Network operator को Select automatically कीजिए, Reset network settings कीजिए (photos नहीं मिटतीं, WiFi passwords हटते हैं), software update कीजिए, और *#06# से IMEI देखिए; IMEI खाली/null हो तो service centre।\n\nइस video में: network जाने के 5 कारण, 8 तरीके आसान से मुश्किल तक, Samsung के menu रास्ते (Settings > Connections > Mobile networks; Settings > General management > Reset > Reset network settings), कब operator store और कब service centre, और eSIM ठगी से बचाव।\n(Menu के नाम brand और Android version के हिसाब से अलग हो सकते हैं; Settings में search कीजिए।)\n\nChapters:\n{chapters}\n\nSources: Samsung Support, \"What to do when calls disconnect or there's no network signal on your Galaxy device\"; Asurion, \"How to fix no service or signal on a Samsung or Android phone\"; Guiding Tech, \"Top 10 ways to fix Emergency calls only on Android\"; India TV News (I4C eSIM fraud case, Feb 2026).\n\nComment में बताइए: कौन से तरीके से आपका network लौटा?\n\n#NetworkProblem #NoService #EmergencyCallsOnly #AndroidTips #AIHindi",
+ "short_description": "Phone पर No Service? Screen के ऊपर से swipe करके Airplane mode चालू कीजिए, 10–15 सेकंड रुकिए, फिर बंद कीजिए। Phone tower से नए सिरे से जुड़ने की कोशिश करता है। नहीं आया तो 7 और तरीके, पूरा तरीका आज शाम 6 बजे की video में।\n\nSource: Samsung Support; Asurion.\n\n#shorts #NetworkProblem #NoService #AndroidTips #AIHindi",
+ "tags": [
+  "phone me network nahi aa raha",
+  "network problem kaise thik kare",
+  "no service problem android",
+  "emergency calls only problem",
+  "mobile network not available",
+  "sim card not working",
+  "network nahi aa raha kya kare",
+  "reset network settings",
+  "network mode settings",
+  "jio network problem",
+  "airtel network problem",
+  "no signal on phone fix",
+  "AI Hindi"
+ ]
+}

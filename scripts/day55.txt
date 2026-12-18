@@ -1,0 +1,119 @@
+# Network नहीं आ रहा? पहले ये सुनिए
+@ phone screen no signal
+Phone पर अचानक लिखा आ रहा है, No Service, या Emergency calls only? Call नहीं लग रहा, internet बंद है?
+@ man frustrated holding phone
+आज आप जानेंगे, आठ ऐसे तरीके, जो सबसे आसान से शुरू होते हैं। ज़्यादातर बार पहले तीन तरीकों में ही network लौट आता है।
+@ phone settings menu screen
+एक बात पहले ही। Menu के नाम हर brand और Android version में थोड़े अलग होते हैं। अगर आपको ठीक वही नाम न दिखे, तो Settings के ऊपर वाले search में वो शब्द लिखकर ढूँढ लीजिए।
+@ man worried phone street
+और आख़िर में, एक ख़तरनाक बात भी बताऊँगा। अगर network अचानक गया है, और उसी वक़्त कोई customer care बनकर call करे, तो क्या करना है।
+
+# Network जाता क्यों है?
+@ mobile tower sky
+पहले कारण समझ लीजिए, तो fix आसान हो जाता है। पहला कारण, आपके इलाक़े में operator का network ही बंद है। तब आपके phone में कोई कमी नहीं।
+@ sim card tray close up
+दूसरा कारण, SIM ठीक से नहीं बैठा, गंदा है, या पुराना होकर ख़राब हो गया है।
+@ phone settings toggle switch
+तीसरा कारण, phone की कोई setting बदल गई है। जैसे Airplane mode, network mode, या गलत network चुन लिया गया।
+@ recharge payment phone screen
+चौथा कारण, आपका plan ख़त्म हो गया है, या SIM लंबे समय तक बिना recharge के रहने से बंद हो गया है।
+@ broken phone repair table
+और पाँचवाँ कारण, phone के अंदर का कोई hardware ख़राब है। ये सबसे कम होता है, इसलिए इसे आख़िर में जाँचेंगे।
+
+# तरीका एक: Airplane mode on, फिर off
+@ phone quick settings panel
+सबसे आसान तरीका। Screen के ऊपर से नीचे swipe कीजिए, और Airplane mode चालू कीजिए।
+@ clock ticking close up
+दस से पंद्रह सेकंड रुकिए। फिर उसे बंद कर दीजिए।
+@ phone signal bars screen
+ऐसा करने से phone, tower से नए सिरे से जुड़ने की कोशिश करता है। कई बार बस इतने से ही signal वापस आ जाता है।
+@ phone settings menu screen
+अगर Airplane mode पहले से ही चालू था, गलती से, तो समझिए problem मिल गई। उसे बंद कीजिए, और network लौट आएगा।
+
+# तरीका दो: Phone restart कीजिए
+@ hand pressing phone button
+अब phone को एक बार restart कीजिए। Power button दबाकर रखिए, और Restart चुनिए।
+@ phone boot screen
+Restart से phone की छोटी मोटी अटकी हुई चीज़ें ठीक हो जाती हैं। ये बात सुनने में साधारण लगती है, पर Samsung जैसी कंपनियाँ भी अपनी help में यही पहला कदम बताती हैं।
+@ man sleeping phone bedside
+एक example लीजिए। मान लीजिए, किसी का phone कई दिनों से बंद ही नहीं हुआ, और सुबह अचानक signal गायब है। वो सीधे नया SIM लेने निकल पड़ता है। जबकि कई बार, एक restart ही काफ़ी होता है। इसलिए पहले ये दो मिनट का काम, फिर बाक़ी सब।
+
+# तरीका तीन: SIM निकालिए और साफ़ कीजिए
+@ sim ejector tool phone
+Phone बंद कीजिए। SIM निकालने वाली पिन से tray बाहर निकालिए।
+@ cleaning sim card cloth
+SIM को देखिए। उस पर धूल या दाग हो, तो सूखे, मुलायम कपड़े से हल्के हाथ से साफ़ कीजिए। पानी या कोई liquid मत लगाइए।
+@ sim card tray close up
+SIM को ठीक से tray में बैठाइए, tray अंदर डालिए, और phone चालू कीजिए।
+@ two sim cards close
+Dual SIM phone है, तो एक जाँच और कीजिए। SIM को दूसरे slot में डालकर देखिए। और अगर हो सके, तो अपना SIM किसी दूसरे phone में डालकर देखिए। वहाँ भी network नहीं आया, तो ख़राबी SIM में है, phone में नहीं।
+@ phone settings menu screen
+eSIM इस्तेमाल करते हैं? तो Settings में SIM manager या SIMs वाले हिस्से में जाकर देखिए, कि eSIM चालू है या नहीं।
+
+# तरीका चार: Recharge और इलाक़े का network जाँचिए
+@ recharge payment phone screen
+कई बार problem phone में नहीं होती। अपने operator के app या website पर देखिए, कि आपका plan चालू है या नहीं।
+@ family members phones same
+फिर घर में किसी और से पूछिए, जिसका उसी company का SIM है। उसके phone में भी network नहीं है, तो ये इलाक़े की problem है। तब कुछ देर इंतज़ार कीजिए, या operator के customer care पर बात कीजिए।
+@ house basement dark room
+एक छोटी बात और। Basement, lift, या मोटी दीवारों वाले कमरे में signal कमज़ोर हो जाता है। खिड़की के पास या बाहर जाकर देखिए।
+@ phone case metal cover
+और अगर आपने phone पर metal वाला cover या magnet लगाया है, तो उसे हटाकर भी एक बार देख लीजिए।
+
+# तरीका पाँच: Network mode और network चुनना
+@ phone settings menu screen
+अब settings की बारी। Samsung में रास्ता है, Settings, फिर Connections, फिर Mobile networks।
+@ finger tapping phone settings
+यहाँ Network mode खोलिए, और auto वाला option चुनिए, जैसे five G, LTE, three G auto connect। कई बार ये गलती से किसी पुराने mode पर अटका होता है।
+@ phone network list screen
+उसी जगह Network operators खोलिए। अगर Select automatically बंद है, तो उसे चालू कीजिए। अगर चालू है, तो उसे बंद करके, list में से अपनी company का network ख़ुद चुनिए।
+@ phone settings search bar
+दूसरे Android phones में ये options, Settings में Network and internet, या SIM and network जैसे नाम के अंदर मिलते हैं। आसान तरीका, Settings में search कीजिए, Network mode, या Network operator।
+
+# तरीका छह: Network settings reset
+@ phone reset settings screen
+अब तक बात नहीं बनी? तो network settings reset कीजिए। Samsung में रास्ता है, Settings, General management, Reset, फिर Reset network settings।
+@ phone settings search bar
+दूसरे phones में Settings में search कीजिए, Reset network। कई नए Android phones में इसका नाम होता है, Reset mobile network settings।
+@ wifi router home
+ध्यान रखिए। इससे आपकी photos या data नहीं मिटता। पर saved WiFi passwords और Bluetooth से जुड़े devices हट जाते हैं। इसलिए घर का WiFi password पहले से कहीं लिख लीजिए।
+
+# तरीका सात: Software update
+@ phone software update screen
+कई बार network की problem, phone के software की किसी गड़बड़ी से होती है, जो company बाद के update में ठीक कर देती है।
+@ phone charging wifi table
+WiFi से जुड़कर Settings में जाइए, Software update या System update ढूँढिए, और कोई update है तो install कीजिए। Update से पहले phone की battery अच्छी चार्ज रखिए।
+
+# तरीका आठ: IMEI जाँचिए, फिर service centre
+@ hand dialing phone keypad
+अगर कुछ भी काम नहीं आया, तो आख़िरी जाँच। Dial pad खोलिए, और डालिए, star hash शून्य छह hash।
+@ phone screen numbers close
+Screen पर आपका IMEI number आना चाहिए। अगर यहाँ number की जगह खाली, null, या सिर्फ़ शून्य दिखें, तो phone के अंदर की कोई problem है।
+@ mobile repair service centre
+ऐसे में, और तब भी जब आपका SIM दूसरे phone में ठीक चलता है, पर आपके phone में नहीं, सीधे company के authorised service centre जाइए।
+@ mobile store counter india
+और अगर SIM किसी भी phone में नहीं चलता, तो अपनी ID लेकर operator के store पर जाइए, और नया SIM लीजिए। Number वही रहता है।
+
+# ये गलती मत कीजिए
+@ man answering phone suspicious
+अब वो ज़रूरी बात। अगर network अचानक गया है, और उसी समय कोई call करके कहे, मैं customer care से हूँ, आपका SIM upgrade करना है, या eSIM बनाना है, तो रुकिए।
+@ news article phone screen
+India TV की एक report के मुताबिक़, गृह मंत्रालय के Indian Cyber Crime Coordination Centre ने, Mumbai की एक महिला का मामला बताया था। उनका network अचानक चला गया, ठग ने customer care बनकर call किया, उनके नाम पर नया SIM या eSIM ले लिया, और कुछ ही मिनटों में करीब ग्यारह लाख रुपये निकल गए।
+@ hand blocking phone call
+इसलिए किसी के भेजे link पर eSIM मत बनाइए, और call पर कोई OTP या जानकारी मत दीजिए। Network की problem हो, तो ख़ुद operator के official number या store से संपर्क कीजिए।
+@ cyber crime helpline phone
+और अगर network जाने के साथ ही खाते से पैसे कटने के message आएँ, तो तुरंत bank को बताइए, और एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत दर्ज कीजिए।
+@ phone settings toggle switch
+दो और गलतियाँ। Network के लिए अनजान apps install मत कीजिए, जो signal booster होने का दावा करते हैं। और SIM tray में कागज़ या tape फँसाकर SIM को कसने की कोशिश मत कीजिए, इससे slot ख़राब हो सकता है।
+
+# Recap
+@ notebook checklist pen
+तो याद रखिए, इसी क्रम में। एक, Airplane mode on, फिर off। दो, restart। तीन, SIM साफ़ करके दोबारा लगाइए, और दूसरे phone में जाँचिए।
+@ phone settings menu screen
+चार, recharge और इलाक़े का network जाँचिए। पाँच, network mode auto, और network operator चुनिए। छह, network settings reset।
+@ mobile repair service centre
+सात, software update। और आठ, star hash शून्य छह hash से IMEI जाँचिए, फिर service centre या operator store।
+@ man smiling holding phone
+अगर इस video से आपका network लौट आया, तो comment में बताइए, कौन सा तरीका काम आया। आपके comment से दूसरों को भी मदद मिलेगी।
+@ young man smiling subscribe
+Channel subscribe कीजिए। अगली video में, एक और ऐसी problem, जिसे लोग रोज़ YouTube पर ढूँढते हैं। मिलते हैं।
