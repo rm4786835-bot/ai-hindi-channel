@@ -1,0 +1,39 @@
+{
+ "day": "day56",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "phone charging cable close up",
+ "thumb_query": "frustrated indian man looking at phone charging close up",
+ "publish_long": "2026-12-19T18:00:00+05:30",
+ "publish_short": "2026-12-19T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "Station का Free USB Charging Point? पहले ये सुनिए #shorts",
+   "description": "Railway station या airport के public USB charging port पर phone लगाने से पहले सावधान। Business Today (30 March 2024) की report के मुताबिक़ केंद्र सरकार ने public charging ports को लेकर चेतावनी दी थी (juice jacking): दीवार वाले socket में अपना charger लगाइए या अपना power bank रखिए, phone पर PIN/password lock रखिए, अनजान devices से pair मत कीजिए। ठगी हो तो 1930 या cybercrime.gov.in।\n\nSource: Business Today, \"Centre issues warning over USB charger scam, here's how to stay safe\" (30 Mar 2024).\n\n#shorts #JuiceJacking #CyberSafety #PhoneCharging #AIHindi",
+   "publish": "2026-12-19T22:30:00+05:30"
+  }
+ ],
+ "title": "Phone Slow Charge हो रहा है? धीमी Charging ठीक करने के 8 तरीके (2026)",
+ "short_title": "Fast Charger है, फिर भी Slow Charging? ये Switch देखिए #shorts",
+ "thumb": [
+  "SLOW CHARGING?",
+  "8 आसान तरीके"
+ ],
+ "description": "Phone धीरे charge हो रहा है? सबसे पहले charger और cable बदलकर जाँचिए (original या मान्य charger, दीवार का socket), charging port को नरम brush से साफ़ कीजिए, और charge करते वक़्त game/video बंद रखिए।\nफिर Settings > Battery > Charging settings में Fast charging चालू कीजिए (fast charger ज़रूरी), और phone 80% पर रुकता है तो Settings > Battery > Battery protection देखिए; फिर restart, diagnostics, और ज़रूरत हो तो service centre।\n\nइस video में: धीमी charging के 6 कारण, 8 तरीके आसान से मुश्किल तक, Samsung के menu रास्ते, Samsung Members में Cable charging test, क्या बिल्कुल न करें (port में pin, सस्ता charger, public USB port), और कब service centre।\n(Menu के नाम brand और Android version के हिसाब से अलग हो सकते हैं; Settings में search कीजिए।)\n\nChapters:\n{chapters}\n\nSources: Samsung India Support, \"What to do if your Samsung Galaxy device is not charging\"; Samsung US Support, \"Samsung Galaxy device battery is not charging past 80% or 85%\"; Business Today (30 Mar 2024), public USB charging warning.\n\nComment में बताइए: कौन से तरीके से आपकी charging तेज़ हुई?\n\n#SlowCharging #PhoneChargingProblem #FastCharging #AndroidTips #AIHindi",
+ "short_description": "Fast charger लगाने पर भी phone धीरे charge हो रहा है? Samsung में Settings > Battery > Charging settings में Fast charging चालू कीजिए (दूसरे phones में Settings में \"fast charging\" search कीजिए)। ये तभी काम करता है जब charger भी fast charging support करे। बाकी 7 तरीके आज शाम 6 बजे की video में।\n\nSource: Samsung India Support.\n\n#shorts #SlowCharging #FastCharging #AndroidTips #AIHindi",
+ "tags": [
+  "phone slow charge ho raha hai",
+  "phone slow charging problem",
+  "mobile charge slow kyu hota hai",
+  "slow charging fix android",
+  "fast charging not working",
+  "fast charging kaise on kare",
+  "phone charging problem solution",
+  "charging port cleaning",
+  "battery protection 80 percent",
+  "phone 80 percent par charge ruk jata hai",
+  "samsung slow charging fix",
+  "juice jacking",
+  "AI Hindi"
+ ]
+}

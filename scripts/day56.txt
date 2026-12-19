@@ -1,0 +1,115 @@
+# Phone धीरे charge हो रहा है? पहले ये सुनिए
+@ phone charging cable close up
+Phone रात भर charge पर लगा रहा, फिर भी सुबह पूरा नहीं भरा? या पहले जो phone एक घंटे में भर जाता था, अब दो तीन घंटे लेता है?
+@ man frustrated holding phone
+आज आप जानेंगे, phone धीरे charge होने के असली कारण, और आठ तरीके, सबसे आसान से शुरू। ज़्यादातर बार, पहले तीन चार तरीकों में ही problem पकड़ में आ जाती है, और नया phone या नई battery लेने की ज़रूरत नहीं पड़ती।
+@ phone settings menu screen
+एक बात पहले ही। मैं menu के रास्ते Samsung के support page से बता रहा हूँ। दूसरे brands में नाम थोड़े अलग हो सकते हैं। अगर ठीक वही नाम न दिखे, तो Settings के ऊपर वाले search में, charging या battery लिखकर ढूँढ लीजिए।
+@ public charging station airport
+और आख़िर में, एक ज़रूरी चेतावनी भी। Railway station या airport के USB charging point पर phone लगाने से पहले, क्या सोचना चाहिए।
+
+# Phone धीरे charge क्यों होता है?
+@ phone charger adapter table
+पहले कारण समझ लीजिए। पहला कारण, charger या cable। कमज़ोर या ख़राब cable, या phone के हिसाब से कम ताक़त वाला adapter, charging को धीमा कर देता है।
+@ dusty phone port close up
+दूसरा कारण, charging port में धूल या रुई के रेशे। Pocket में रखे phone के port में, ये धीरे धीरे जमा होते रहते हैं, और cable ठीक से नहीं बैठती।
+@ young man gaming phone
+तीसरा कारण, charge करते वक़्त phone चलाना। Game, video, या लगातार scrolling से phone गरम होता है, और battery बचाने के लिए phone ख़ुद charging धीमी कर देता है।
+@ hot sun window phone
+चौथा कारण, बहुत ज़्यादा गर्मी या ठंड। Samsung के मुताबिक़, बहुत गरम या बहुत ठंडे माहौल में charging सीमित हो जाती है।
+@ phone settings menu screen
+पाँचवाँ कारण, settings। Fast charging का switch बंद हो सकता है। या battery बचाने वाला कोई feature, charging को अस्सी प्रतिशत पर रोक रहा हो सकता है।
+@ old phone battery close
+और छठा, पुरानी battery। कुछ साल बाद, हर battery की क्षमता कम होती है।
+
+# तरीका एक: Charger और cable बदलकर जाँचिए
+@ two phone chargers table
+सबसे पहला काम, सबसे आसान है। अपने phone का original charger, या उस brand का मान्य charger इस्तेमाल कीजिए।
+@ phone charging cable close up
+Samsung का support page साफ़ कहता है, कि घटिया या ग़ैर मान्य charger और cable से, charging धीमी हो सकती है, या बीच बीच में connection टूट सकता है।
+@ broken cable close up
+अब cable को ध्यान से देखिए। कहीं से कटी, मुड़ी या ढीली तो नहीं? पुरानी या टूटी cable बदल दीजिए।
+@ two phones charging desk
+एक आसान test। वही cable और charger, घर के किसी दूसरे phone पर लगाइए। और किसी दूसरे अच्छे charger से अपना phone charge कीजिए। जहाँ गड़बड़ है, वो ख़ुद सामने आ जाएगा।
+@ wall socket plug close
+Laptop के USB port या पुराने छोटे charger से charging हमेशा धीमी होती है। जाँचते वक़्त, phone को दीवार के socket वाले सही adapter से ही लगाइए।
+
+# तरीका दो: Charging port साफ़ कीजिए
+@ dusty phone port close up
+अगर cable port में ढीली बैठती है, या हिलाने पर charging रुक जाती है, तो port में गंदगी हो सकती है।
+@ soft brush cleaning phone
+Samsung के मुताबिक़, charging port की धूल, एक नरम brush से हटाइए। सफ़ाई से पहले phone बंद कर दीजिए, और हल्के हाथ से काम कीजिए।
+@ wireless charger pad phone
+अगर आप wireless charger इस्तेमाल करते हैं, तो phone और pad के बीच, कोई सिक्का, card या दूसरी चीज़ न हो, ये देख लीजिए।
+
+# तरीका तीन: Charge करते वक़्त phone मत चलाइए
+@ young man gaming phone
+ये सबसे आम ग़लती है। Phone charge पर लगा है, और साथ में game या video चल रहा है। तब battery भरने से ज़्यादा, ख़र्च हो रही होती है।
+@ man lying bed phone night
+एक आम example। कोई रात को phone charge पर लगाकर, घंटे भर videos देखता है, और सोचता है कि charger ख़राब है। जबकि उसी charger से, screen बंद रखकर, phone अक्सर जल्दी भरता है।
+@ phone screen off table
+Samsung के मुताबिक़, game, video streaming या browsing से phone का तापमान बढ़ता है, और charging धीमी होती है। इसलिए charge करते वक़्त, screen बंद करके phone को रख दीजिए।
+@ cool room table phone
+और phone को कमरे के सामान्य तापमान पर charge कीजिए। तेज़ धूप में, गाड़ी के dashboard पर, या बहुत ठंडी जगह पर नहीं।
+
+# तरीका चार: Fast charging चालू है?
+@ phone settings menu screen
+अब settings की बारी। बहुत लोगों के phone में fast charging का switch बंद होता है, और उन्हें पता भी नहीं।
+@ finger tapping phone screen
+Samsung में रास्ता है, Settings, फिर Battery, फिर Charging settings। यहाँ Fast charging, और wireless वाले phones में Fast wireless charging, चालू कर दीजिए।
+@ phone charger adapter table
+पर एक बात याद रखिए। Fast charging, साधारण charger से काम नहीं करती। इसके लिए ऐसा charger चाहिए, जो fast charging support करता हो।
+@ phone settings menu screen
+दूसरे brands में भी, Battery या Charging वाले menu में, ऐसा ही option हो सकता है। Settings में search कीजिए, fast charging।
+
+# तरीका पाँच: क्या phone अस्सी प्रतिशत पर रुक रहा है?
+@ phone battery percentage screen
+अगर आपका phone हर बार अस्सी या पचासी प्रतिशत पर charging रोक देता है, तो ये ख़राबी नहीं, एक feature हो सकता है।
+@ finger tapping phone screen
+नए Samsung phones में Battery protection नाम का feature है। Samsung के मुताबिक़, इसका Basic option charging को अस्सी प्रतिशत पर रोकता है, ताकि battery की उम्र बढ़े।
+@ phone settings menu screen
+देखने का रास्ता है, Settings, फिर Battery, फिर Battery protection। पूरा सौ प्रतिशत चाहिए, तो ऊपर वाला switch बंद कर दीजिए।
+@ old man reading phone
+पर सोचकर फ़ैसला कीजिए। रोज़ अस्सी प्रतिशत काफ़ी है, तो ये feature चालू रखना battery के लिए अच्छा है।
+
+# तरीका छह: Phone restart कीजिए
+@ phone restart screen
+कभी कभी कोई app या छोटी software गड़बड़, charging में दिक़्क़त करती है। एक restart इसे साफ़ कर देता है।
+@ hand pressing phone button
+Samsung के मुताबिक़, Power और Volume down बटन साथ दबाकर रखिए, जब तक phone restart न हो। ये बटन हर model में अलग हो सकते हैं। आसान तरीका है, power menu से Restart दबाना।
+@ phone settings menu screen
+साथ में, phone का software update भी जाँच लीजिए। Settings में, Software update।
+
+# तरीका सात: Charging time और diagnostics देखिए
+@ phone battery percentage screen
+Samsung में Settings, फिर Battery में, charging के वक़्त बचा हुआ समय दिखता है। अगर phone बहुत गरम या ठंडा हो, तो ये समय नहीं दिखता।
+@ finger tapping phone screen
+अगर आपके पास Samsung है, तो Samsung Members app खोलिए। Support में जाइए, Phone diagnostics में Get started दबाइए, फिर Battery status या Cable charging का test चलाइए।
+@ man reading phone screen
+दूसरे brands के अपने support apps या diagnostics होते हैं। ये test बता देता है, कि problem battery में है, port में, या cable में।
+
+# तरीका आठ: Battery पुरानी है, तो service centre
+@ old phone battery close
+अगर ऊपर के सारे तरीके आज़मा लिए, फिर भी charging बहुत धीमी है, या phone charge करते वक़्त बहुत गरम हो जाता है, तो battery या port की जाँच ज़रूरी है।
+@ phone repair shop technician
+अपने brand के authorised service centre जाइए। Battery या charging port बदलना, अक्सर नए phone से बहुत सस्ता पड़ता है।
+@ swollen battery warning
+और अगर phone फूला हुआ लगे, back cover उठ रहा हो, या जलने की गंध आए, तो charge करना तुरंत बंद कीजिए, और सीधे service centre ले जाइए।
+
+# ये बिल्कुल मत कीजिए
+@ needle pin danger close
+पहली ग़लती, port में सुई, pin या धातु की चीज़ डालकर सफ़ाई। इससे port के अंदर के हिस्से ख़राब हो सकते हैं।
+@ cheap charger street stall
+दूसरी, सड़क किनारे का सबसे सस्ता charger या cable, सिर्फ़ पैसे बचाने के लिए। ऊपर बताया, ग़ैर मान्य charger से charging धीमी या रुक रुककर होती है।
+@ public charging station airport
+और तीसरी, public USB charging point पर बिना सोचे phone लगाना। Business Today की मार्च दो हज़ार चौबीस की report के मुताबिक़, केंद्र सरकार ने लोगों को public places के charging ports से सावधान किया था। सलाह थी, दीवार वाले socket में अपना charger लगाइए, या अपना power bank रखिए।
+@ man calling phone worried
+अगर ऐसी किसी ठगी में पैसे कटें, तो तुरंत cyber helpline एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए।
+
+# Recap, और अगली video
+@ notebook recap checklist
+तो याद रखिए। पहले, charger और cable बदलकर जाँचिए। दूसरा, port नरम brush से साफ़ कीजिए। तीसरा, charge करते वक़्त phone मत चलाइए। चौथा, fast charging चालू कीजिए। पाँचवाँ, अस्सी प्रतिशत वाली battery protection देखिए। छठा, restart और update। सातवाँ, diagnostics। और आठवाँ, ज़रूरत हो तो service centre।
+@ people watching phone comment
+आपके phone में कौन सा तरीका काम आया? Comment में लिखिए, ताकि दूसरों को भी मदद मिले।
+@ young man smiling subscribe
+ऐसी ही काम की phone tips के लिए, channel subscribe कीजिए। कल शाम छह बजे, एक और रोज़ की phone problem का पूरा हल।

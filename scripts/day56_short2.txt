@@ -1,0 +1,11 @@
+# Station का USB point
+@ public charging station airport
+Railway station पर free USB charging point दिखा, और battery दस प्रतिशत पर है। Phone लगाने से पहले, ये सुनिए।
+# सरकार की चेतावनी
+@ man reading phone worried
+मार्च दो हज़ार चौबीस में, केंद्र सरकार ने public charging ports को लेकर लोगों को सावधान किया था। इसे juice jacking कहा जाता है, यानी charging के बहाने phone से छेड़छाड़।
+# क्या करें
+@ wall socket plug close
+दीवार वाले socket में अपना charger लगाइए, या अपना power bank रखिए। Phone पर lock लगाकर रखिए।
+@ man calling phone worried
+ठगी हो, तो एक नौ तीन शून्य।
