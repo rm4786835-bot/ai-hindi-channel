@@ -1,0 +1,11 @@
+# Ad दिखते ही ये बटन
+@ phone full screen advertisement
+Home screen पर अचानक पूरा ad? उसे बंद करने से पहले, बस एक बटन दबाइए।
+# Recent apps
+@ phone recent apps screen
+Recent apps वाला बटन, या नीचे से ऊपर swipe करके रुकिए। कई बार ad के ऊपर ही, उस app का नाम या icon दिख जाता है, जो ad दिखा रहा है।
+# फिर
+@ finger long press app icon
+उसी app के icon पर उँगली दबाइए, App info, फिर Uninstall। Torch, cleaner या wallpaper app हो, तो पहले उसी पर शक कीजिए।
+@ man smiling phone relief
+Ad ही आपको ad की जड़ तक ले जाएगा।

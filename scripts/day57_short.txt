@@ -1,0 +1,11 @@
+# Allow दबाया था?
+@ phone notification bar close
+रोज़ आने वाले नक़ली इनाम और virus वाले notifications, अक्सर किसी website से आते हैं, जिसे आपने कभी Allow दबा दिया था।
+# बंद कैसे करें
+@ phone browser chrome menu
+Chrome खोलिए। ऊपर तीन बिंदु, फिर Settings, फिर Site settings, फिर Notifications।
+@ phone settings list screen
+यहाँ उन websites की list है, जिन्हें इजाज़त मिली हुई है। जो site नहीं पहचानते, उसे दबाइए, और Block कीजिए।
+# आगे से
+@ finger tapping phone screen
+अनजान site notification माँगे, तो Don't allow। Ads के बाकी सात तरीके, पूरा तरीका आज शाम छह बजे की video में।

@@ -1,0 +1,39 @@
+{
+ "day": "day57",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "man annoyed phone screen",
+ "thumb_query": "annoyed indian man looking at phone screen close up",
+ "publish_long": "2026-12-20T18:00:00+05:30",
+ "publish_short": "2026-12-20T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "Home Screen पर अचानक Ad? पहले ये बटन दबाइए #shorts",
+   "description": "Phone में अचानक पूरे screen पर ad आए, तो बंद करने से पहले Recent apps बटन दबाइए (या नीचे से ऊपर swipe करके रुकिए); कई बार वहीं उस app का नाम या icon दिख जाता है। फिर उस app के icon पर उँगली दबाकर App info > Uninstall। Samsung Support के मुताबिक़ Play Store में installed apps को \"last used\" से देखकर, हाल के बेकार apps एक-एक करके हटाइए।\n(Menu के नाम brand के हिसाब से अलग हो सकते हैं।)\n\nSource: Samsung Support, \"How to remove ads from a Galaxy smartphone\".\n\n#shorts #PopupAds #PhoneMeAds #AndroidTips #AIHindi",
+   "publish": "2026-12-20T22:30:00+05:30"
+  }
+ ],
+ "title": "Phone में बार बार Ads आते हैं? Pop-up Ads बंद करने के 8 तरीके (2026)",
+ "short_title": "नक़ली इनाम वाले Notifications? ये Setting देखिए #shorts",
+ "thumb": [
+  "ADS बंद करो",
+  "8 आसान तरीके"
+ ],
+ "description": "Phone में बार-बार ads आते हैं? सबसे पहले Chrome में ⋮ > Settings > Site settings में Pop-ups and redirects और Ads को block कीजिए, और Site settings > Notifications में अनजान websites को Block कीजिए।\nपूरे screen पर ads आते हैं तो Recent apps और Play Store की \"last used\" list से हाल का शक वाला app पहचानिए और एक-एक करके uninstall कीजिए; फिर \"Appear on top\" की इजाज़त वापस लीजिए और Play Protect चालू रखिए।\n\nइस video में: ads आने के 3 रास्ते, 8 तरीके आसान से मुश्किल तक, notification पर long-press से app पकड़ना, device admin वाले app हटाना, Samsung में Customisation service, क्या बिल्कुल न करें (virus वाले pop-up, APK files, अनजान cleaner apps), और कब service centre या 1930।\n(Menu के नाम brand और Android version के हिसाब से अलग हो सकते हैं; Settings में search कीजिए।)\n\nChapters:\n{chapters}\n\nSources: Samsung Support, \"How to remove ads from a Galaxy smartphone\"; Google Chrome Help, \"Block or allow pop-ups in Chrome\" और \"Use notifications to get alerts\"; Google Android Help, \"Use Google Play Protect to help keep your apps safe\".\n\nComment में बताइए: आपके phone में ads किस तरीके से बंद हुए?\n\n#PopupAds #PhoneMeAdsKaiseBandKare #AndroidTips #ChromeTips #AIHindi",
+ "short_description": "रोज़ नक़ली इनाम या \"virus\" वाले notifications? अक्सर ये उस website से आते हैं जिसे आपने कभी notification की इजाज़त (Allow) दी थी। Chrome में ⋮ > Settings > Site settings > Notifications खोलिए और अनजान sites को Block कीजिए। बाकी 7 तरीके आज शाम 6 बजे की video में।\n\nSource: Google Chrome Help; Samsung Support.\n\n#shorts #PopupAds #ChromeNotifications #AndroidTips #AIHindi",
+ "tags": [
+  "phone me ads kaise band kare",
+  "mobile me ads kaise band kare",
+  "pop up ads kaise band kare",
+  "pop up ads android",
+  "home screen ads remove",
+  "chrome notifications band kaise kare",
+  "chrome pop up block",
+  "phone me bar bar ads aate hai",
+  "full screen ads on android",
+  "appear on top permission",
+  "play protect",
+  "ads blocker android",
+  "AI Hindi"
+ ]
+}

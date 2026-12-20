@@ -1,0 +1,116 @@
+# Phone में बार बार ads? आज बंद करते हैं
+@ man annoyed phone screen
+Phone खोला, और बीच में पूरा screen ad से भर गया? या notification में, रोज़ अजीब offers और "आपका phone ख़तरे में है" वाले messages आते हैं?
+@ phone screen popup close
+आज आप जानेंगे, phone में ads कहाँ से आते हैं, और उन्हें बंद करने के आठ तरीके, सबसे आसान से शुरू। ज़्यादातर बार, problem कोई एक website या एक app होता है, और उसे पकड़ते ही ads रुक जाते हैं।
+@ phone settings menu screen
+एक बात पहले। Menu के रास्ते मैं Samsung और Google के support pages से बता रहा हूँ। दूसरे brands में नाम थोड़े अलग हो सकते हैं। अगर ठीक वही नाम न दिखे, तो Settings के ऊपर वाले search में लिखकर ढूँढ लीजिए।
+
+# पहले समझिए, ad आ कहाँ से रहा है
+@ phone browser website scrolling
+Ads तीन तरह से आते हैं। पहला, browser में। कोई website खोली, और नए tab खुलने लगे, या पूरे page पर ad चढ़ गया।
+@ phone notification bar close
+दूसरा, notification बनकर। Chrome की किसी website से, या किसी app से, बार बार offers वाले notifications।
+@ phone full screen advertisement
+तीसरा, पूरे screen पर, अचानक, जब आप कोई और काम कर रहे हों। ये सबसे परेशान करने वाला है, और अक्सर किसी install किए हुए app की वजह से होता है।
+@ man thinking phone
+आगे के तरीके इसी क्रम में हैं। पहले browser, फिर notifications, फिर apps।
+@ phone app game ads
+और एक सच भी जान लीजिए। बहुत से free apps और games, अपने अंदर ads दिखाकर ही कमाते हैं। App के अंदर ads आना normal है। Problem तब है, जब app बंद होने के बाद भी, home screen पर या दूसरे apps के ऊपर ads आएँ।
+
+# तरीका एक: Chrome में Pop-ups बंद कीजिए
+@ phone browser chrome menu
+अगर ads website खोलते ही आते हैं, तो Chrome की setting देखिए। Chrome खोलिए, ऊपर दाईं तरफ़ तीन बिंदु दबाइए, फिर Settings।
+@ finger tapping phone screen
+नीचे जाकर Site settings खोलिए। यहाँ Pop-ups and redirects को बंद कीजिए, यानी block।
+@ phone settings menu screen
+उसी Site settings में, Ads वाला option भी देखिए, और उसे भी block पर रखिए। Samsung का support page, यही दोनों settings बताता है।
+@ phone browser website scrolling
+Samsung Internet browser इस्तेमाल करते हैं, तो उसके menu में Settings, फिर Sites and downloads में, Block pop-ups चालू कीजिए।
+
+# तरीका दो: Website के notifications बंद कीजिए
+@ phone notification bar close
+ये सबसे आम वजह है। कभी किसी website ने पूछा था, notifications allow करें? और आपने जल्दी में Allow दबा दिया।
+@ man lying bed phone night
+एक आम example। कोई video या गाना download करने वाली site पर, बार बार Allow दबाया। उसके बाद रोज़, प्रोमो और नक़ली इनाम वाले notifications आने लगे, जो phone की warning जैसे दिखते हैं।
+@ finger tapping phone screen
+इसे बंद करने के लिए, Chrome में तीन बिंदु, फिर Settings, फिर Site settings, फिर Notifications खोलिए।
+@ phone settings list screen
+यहाँ उन websites की list दिखती है, जिन्हें आपने notification की इजाज़त दी है। जो site आप नहीं पहचानते, उसे दबाइए, और Block कर दीजिए।
+@ phone browser chrome menu
+आगे से, जब कोई अनजान website notification की इजाज़त माँगे, तो Allow नहीं, Don't allow या Block दबाइए।
+
+# तरीका तीन: App के notification ads रोकिए
+@ phone notification bar close
+अगर offers वाले notifications किसी app से आ रहे हैं, तो पहले देखिए, वो app है कौन।
+@ finger long press phone
+सबसे आसान तरीका। जब ऐसा notification आए, उस पर उँगली दबाकर रखिए। App का नाम दिखेगा, और वहीं से उसके notifications बंद कर सकते हैं।
+@ phone settings menu screen
+या Settings, फिर Notifications में जाइए। Samsung में यहाँ Recently sent, यानी हाल में notification भेजने वाले apps दिखते हैं। जिस app से ads आ रहे हों, उसका switch बंद कर दीजिए।
+
+# तरीका चार: पूरा screen ad किस app से आ रहा है?
+@ phone full screen advertisement
+अब सबसे बड़ी problem। Home screen पर, या दूसरे app के ऊपर, अचानक पूरा ad। इसके पीछे अक्सर कोई ऐसा app होता है, जो आपने हाल में install किया।
+@ phone recent apps screen
+पहला सुराग। जैसे ही ad आए, उसे बंद करने से पहले, recent apps वाला बटन दबाइए, या नीचे से ऊपर swipe करके रुकिए। कई बार वहीं, ad के ऊपर उस app का नाम या icon दिख जाता है।
+@ phone app store screen
+दूसरा सुराग, Play Store। Samsung के मुताबिक़, Play Store में installed apps को last used, यानी हाल में इस्तेमाल के हिसाब से देखिए। Play Store में profile icon, फिर Manage apps and device में ये list मिलती है।
+@ man thinking phone
+सोचिए, ads कब से शुरू हुए। उसी के आस पास कौन सा app install किया था? Torch, cleaner, booster, wallpaper, या कोई free game?
+
+# तरीका पाँच: शक वाले apps एक एक करके हटाइए
+@ finger long press app icon
+जिस app पर शक है, उसके icon पर उँगली दबाकर रखिए, App info खोलिए, और Uninstall कीजिए।
+@ phone uninstall app screen
+Samsung का सुझाव है, हाल में इस्तेमाल हुए, बेकार apps को एक एक करके हटाइए, जब तक ads बंद न हो जाएँ। एक साथ सब नहीं, ताकि पता चले कि असली वजह कौन था।
+@ phone settings search bar
+अगर Uninstall का बटन दबता ही नहीं, तो हो सकता है उस app ने device admin की इजाज़त ले रखी हो। Settings के search में लिखिए, device admin। वहाँ उस app का switch बंद कीजिए, फिर uninstall कीजिए।
+
+# तरीका छह: दूसरे apps के ऊपर दिखने की इजाज़त वापस लीजिए
+@ phone settings menu screen
+Android में एक ख़ास इजाज़त होती है, दूसरे apps के ऊपर दिखने की। कुछ apps इसी का ग़लत इस्तेमाल करके, ऊपर ads दिखाते हैं।
+@ phone settings search bar
+Settings के search में लिखिए, appear on top, या display over other apps। Brand के हिसाब से नाम अलग होता है।
+@ finger tapping phone screen
+यहाँ list में जो app आप नहीं पहचानते, या जिसे इसकी ज़रूरत नहीं, जैसे कोई torch या wallpaper app, उसका switch बंद कर दीजिए।
+
+# तरीका सात: Play Protect चालू रखिए
+@ phone security shield screen
+Google का एक मुफ़्त सुरक्षा system है, Play Protect। Google के help page के मुताबिक़, ये apps को install करते वक़्त जाँचता है, और समय समय पर phone को scan करता है।
+@ phone app store screen
+देखने के लिए, Play Store खोलिए, ऊपर profile icon दबाइए, फिर Play Protect, फिर Settings। यहाँ Scan apps with Play Protect चालू होना चाहिए।
+@ phone browser website scrolling
+Google Chrome के help page में भी लिखा है, कि pop-ups बंद करने के बाद भी आते रहें, तो phone में malware हो सकता है। Samsung phones में, Device care से भी phone की जाँच की जा सकती है।
+
+# तरीका आठ: Personalised ads और brand के अपने ads
+@ phone settings menu screen
+आख़िरी तरीका ads को पूरी तरह नहीं रोकता, पर उन्हें कम निजी बनाता है। Samsung में, Settings, फिर Samsung account, फिर Privacy में Customisation service बंद कर सकते हैं। Samsung का support page यही रास्ता बताता है।
+@ phone home screen apps
+कुछ brands के phones में, उनके अपने apps, जैसे theme या file manager, में भी ads या recommendations आते हैं। ऐसे में उसी app की Settings खोलिए, और recommendations या ads वाला switch ढूँढिए।
+
+# ये ग़लती बिल्कुल मत कीजिए
+@ phone virus warning screen
+पहली ग़लती। Screen पर आए, आपके phone में virus है, अभी clean कीजिए, जैसे pop-up पर कभी click मत कीजिए। ये अक्सर किसी नक़ली app को install करवाने की चाल होती है।
+@ phone download apk file
+दूसरी। WhatsApp या किसी website से आई APK file, यानी Play Store के बाहर वाले app, install मत कीजिए।
+@ phone app store screen
+तीसरी। Ads हटाने के नाम पर, अनजान ad blocker या cleaner apps मत भरिए। कई बार ads की जड़ यही apps होते हैं।
+@ phone reset screen settings
+और चौथी। Factory reset सबसे आख़िरी रास्ता है। उससे पहले अपनी photos और contacts का backup ज़रूर लीजिए।
+
+# कब service centre, कब cyber helpline, और recap
+@ service center counter phone
+अगर सारे apps हटाने के बाद भी ads आते रहें, तो brand के service centre जाइए। हो सकता है phone में कोई गहरी गड़बड़ हो।
+@ man calling phone worried
+और अगर किसी ad या app के ज़रिए, आपसे OTP माँगा गया, या पैसे कट गए, तो देर मत कीजिए। एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत दर्ज कीजिए।
+
+@ notebook checklist writing
+तो याद रखिए। Chrome में pop-ups और ads block कीजिए। अनजान websites के notifications बंद कीजिए। Notification पर उँगली दबाकर, app पकड़िए।
+@ phone recent apps screen
+पूरे screen ad के लिए, recent apps और Play Store की list से, शक वाला app पहचानिए, और एक एक करके हटाइए।
+@ phone security shield screen
+दूसरे apps के ऊपर दिखने की इजाज़त वापस लीजिए, Play Protect चालू रखिए, और virus वाले pop-ups पर कभी click मत कीजिए।
+@ people watching phone comment
+Comment में बताइए, आपके phone में ads किस तरीके से बंद हुए। और ऐसी ही काम की phone tips के लिए, channel subscribe कीजिए।
+@ young man smiling phone
+अगली video में, एक और ऐसी problem का हल, जो हर दूसरे phone में आती है। कल शाम छह बजे मिलते हैं।
