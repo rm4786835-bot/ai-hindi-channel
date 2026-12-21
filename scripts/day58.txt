@@ -1,0 +1,125 @@
+# Pattern भूल गए? पहले सच सुन लीजिए
+@ man worried phone locked screen
+Phone का pattern, PIN या password भूल गए, और screen खुल ही नहीं रही?
+@ phone lock screen pattern
+आज आप जानेंगे, phone खोलने के कौन से तरीके सच में काम करते हैं, किस हालत में data बच सकता है, और किन जालों से बचना है।
+@ man listening serious
+पर पहले एक सच। नए Android phones में, कोई छुपा हुआ पीछे का दरवाज़ा नहीं होता। ये security इसीलिए है, कि चोर भी phone न खोल सके।
+@ phone settings menu screen
+इसलिए ज़्यादातर हालात में, आख़िरी रास्ता phone को reset करना होता है, और उसमें phone का data मिट जाता है। पर reset से पहले, कुछ कदम ज़रूर उठाइए, जो आज हम एक एक करके देखेंगे।
+@ phone support website laptop
+सारे तरीके Google और Samsung के official support pages से हैं। दूसरे brands में menu के नाम थोड़े अलग हो सकते हैं, इसलिए अपने brand का support page भी देख लीजिए।
+
+# पहला कदम: घबराइए मत, अंदाज़े से मत दबाइए
+@ man calm breathing phone
+सबसे आम गलती है, घबराकर लगातार ग़लत pattern डालते जाना।
+@ phone lock screen countdown
+ज़्यादातर phones में, कुछ ग़लत कोशिशों के बाद, थोड़ी देर इंतज़ार करना पड़ता है, और हर बार ये इंतज़ार बढ़ सकता है।
+@ man writing notebook pen
+इसलिए रुकिए। एक कागज़ पर लिखिए, आपने पिछले कुछ महीनों में कौन से pattern या PIN रखे थे। कौन सा अक्षर, कौन सा कोना, कहाँ से शुरू करते थे।
+@ fingers drawing pattern screen
+फिर आराम से, एक एक करके, सिर्फ़ सबसे पक्के अंदाज़े आज़माइए। कई बार हाथ की आदत, दिमाग़ से पहले याद कर लेती है।
+@ woman holding phone thinking
+एक उदाहरण लीजिए। मान लीजिए किसी ने रात को नींद में नया pattern रखा, और सुबह भूल गया। वो बीस बार जल्दी जल्दी कोशिश करने के बजाय, पहले पुराने तीन pattern लिखे, फिर शांति से एक एक आज़माए, तो कई बार दूसरी या तीसरी कोशिश में ही बात बन जाती है।
+@ child playing phone
+और अगर घर में बच्चों ने खेल खेल में lock बदल दिया हो, तो उनसे प्यार से पूछिए। डाँटने से वो और भूल जाते हैं।
+
+# दूसरा: Samsung में पुराना PIN, बहत्तर घंटे का रास्ता
+@ phone screen samsung lock
+अगर आपके पास Samsung Galaxy phone है, और आपने हाल ही में PIN, pattern या password बदला था, तो एक official रास्ता है।
+@ phone lock screen pattern
+Samsung के मुताबिक़, One UI छह दशमलव एक या उसके बाद वाले phones में, पाँच या ज़्यादा बार ग़लत कोशिश करने पर, lock screen पर Forgot PIN, या Forgot pattern का link दिखता है।
+@ finger tapping phone screen
+उसे दबाइए, और अपना पिछला PIN या pattern डालिए। फिर नया lock चुनिए, उसे दो बार डालिए, और phone खुल जाएगा।
+@ clock alarm time
+पर शर्तें ध्यान से सुनिए। ये तभी चलता है, जब lock बदले बहत्तर घंटे से कम हुए हों। उसके बाद पुराना lock मिटा दिया जाता है।
+@ man thinking phone
+और अगर पुराना lock भी तीन बार ग़लत डाला, तो आगे कोशिश नहीं हो पाएगी। इसलिए जल्दबाज़ी नहीं।
+
+# तीसरा: पुराने Android में Forgot pattern
+@ old smartphone table
+बहुत पुराने phones में, यानी Android चार दशमलव चार या उससे पुराने version में, कुछ ग़लत कोशिशों के बाद Forgot pattern का button आता था।
+@ phone google sign in screen
+उसमें phone से जुड़ा Google account का email और password डालकर, नया lock बनाया जा सकता था।
+@ man smiling phone
+Google का support page साफ़ कहता है, ये सिर्फ़ उन्हीं पुराने versions के लिए है। आज के ज़्यादातर phones में, ये button नहीं मिलेगा।
+
+# Reset से पहले: देखिए क्या बच सकता है
+@ laptop google photos screen
+अब बात data की। Reset से पहले, किसी दूसरे phone या computer से देखिए, आपका कितना सामान पहले से online save है।
+@ laptop browser photos gallery
+Google Photos की website पर, अपने उसी Google account से login करके देखिए, क्या आपकी photos वहाँ backup हैं।
+@ laptop contacts list screen
+Google Contacts की website पर देखिए, क्या आपके नंबर वहाँ हैं। अगर हैं, तो reset के बाद वही account डालते ही, ये लौट आएँगे।
+@ phone chat backup cloud
+WhatsApp में अगर chat backup पहले से चालू था, तो नए setup में उसी नंबर से, backup restore करने का option आता है।
+@ man worried laptop
+और एक ज़रूरी बात। Google के मुताबिक़, अगर आपको वो PIN या pattern याद है, जो backup के समय लगा था, तो backup से data वापस लाया जा सकता है।
+
+# सबसे ज़रूरी: Google account का password पक्का कीजिए
+@ phone google account login
+Reset से पहले, ये कदम सबसे ज़रूरी है। Google इसे factory reset protection कहता है।
+@ phone setup screen hand
+Reset के बाद, phone setup करते समय, या तो पुराना screen lock माँगता है, या उस phone पर पहले से जुड़े Google account का email और password।
+@ man reading phone serious
+Google साफ़ लिखता है, कि अगर ये जानकारी नहीं दे पाए, तो reset के बाद phone इस्तेमाल ही नहीं हो पाएगा।
+@ laptop password reset page
+इसलिए पहले किसी दूसरे phone या computer पर, अपने Google account में login करके देख लीजिए। Password भूल गए हैं, तो Google के account recovery page से, पहले उसे ठीक कीजिए।
+
+# चौथा: Find Hub से दूर से reset
+@ laptop map phone location
+अब reset के तरीके। पहला, Google का Find Hub, जो पहले Find My Device कहलाता था।
+@ laptop browser login screen
+किसी दूसरे phone या computer पर, Find Hub की website खोलिए, और वही Google account डालिए, जो locked phone में है।
+@ laptop screen device list
+List में अपना phone चुनिए, और erase वाला option दबाइए। ये phone को factory reset कर देगा।
+@ phone wifi signal icon
+शर्तें ये हैं। Phone चालू हो, mobile data या Wi-Fi से जुड़ा हो, उसमें Google account हो, और Find Hub चालू हो।
+@ phone setup screen hand
+Reset के बाद, वही Google account डालिए, नया screen lock बनाइए, और backup से अपना सामान वापस लाइए।
+
+# पाँचवाँ: Samsung का SmartThings Find
+@ laptop samsung account login
+Samsung phone में अगर Samsung account से login था, तो Samsung की SmartThings Find website से भी, दूर से data मिटाया जा सकता है।
+@ laptop screen device list
+Login कीजिए, My devices में अपना phone चुनिए, और Erase data दबाइए।
+@ phone offline icon
+Samsung के मुताबिक़, अगर phone उस वक़्त offline है, तो ये काम तब होगा, जब phone अगली बार internet से जुड़ेगा। और याद रखिए, मिटाया हुआ data वापस नहीं आता।
+
+# छठा: buttons से reset
+@ hand pressing phone buttons
+अगर phone internet से नहीं जुड़ा, तो phone के power और volume buttons से भी reset हो सकता है। इसे recovery mode कहते हैं।
+@ phone recovery menu screen
+पर हर brand में buttons का तरीका अलग होता है। इसलिए अंदाज़े से मत दबाइए। अपने phone के brand की official support website पर, अपना model लिखकर ठीक तरीका देखिए।
+@ phone setup screen hand
+यहाँ भी reset के बाद, वही पुराना screen lock या पुराना Google account माँगा जाएगा। इसलिए account वाला कदम, पहले ही पूरा कर लीजिए।
+
+# क्या बिल्कुल न करें
+@ warning sign phone
+अब वो बातें, जिनसे और बड़ा नुकसान होता है।
+@ laptop download warning
+पहली। Internet पर मिलने वाले, unlock software या bypass tools download मत कीजिए। इनमें virus हो सकता है, और ये आपके computer और accounts तक पहुँच सकते हैं।
+@ phone repair shop counter
+दूसरी। किसी अनजान दुकान पर, phone छोड़कर मत आइए। Phone के साथ आपकी photos, bank apps और messages भी जाते हैं।
+@ phone screen video lock
+तीसरी। Video में दिखाए जाने वाले, बिना data मिटाए phone खोलने वाले दावों पर भरोसा मत कीजिए। नए phones में ऐसा कोई आम रास्ता, official तौर पर नहीं है।
+@ man buying phone shop
+और चौथी। Second hand phone ख़रीदें, तो देखिए कि पुराना Google account हटाया गया है, वरना reset के बाद, वो phone आपके किसी काम का नहीं रहेगा।
+
+# कब service centre, कब साइबर हेल्पलाइन
+@ service center counter customer
+अगर reset नहीं हो रहा, या Google account भी नहीं खुल रहा, तो phone का bill और अपनी ID लेकर, brand के authorised service centre जाइए।
+@ man thinking phone
+और अगर शक है कि किसी ने आपका lock जानबूझकर बदला है, या phone के साथ आपके bank apps में भी कुछ हुआ है, तो फ़ौरन अपने bank को बताइए, और एक नौ तीन शून्य पर, या cybercrime dot gov dot in पर शिकायत कीजिए।
+
+# Recap, और आगे से ये आदत
+@ notebook recap list
+तो recap। पहला, घबराकर ग़लत pattern मत डालिए, शांति से याद कीजिए। दूसरा, Samsung में lock बदले बहत्तर घंटे नहीं हुए, तो पुराना PIN काम आ सकता है।
+@ laptop google photos screen
+तीसरा, reset से पहले Photos, Contacts और Google account का password पक्का कीजिए। चौथा, Find Hub, SmartThings Find, या buttons से reset।
+@ man smiling phone
+और आगे के लिए, एक आदत। नया lock रखें, तो उसे किसी सुरक्षित जगह लिख लीजिए, और Google backup चालू रखिए।
+@ people watching phone comment
+Comment में बताइए, आपका phone किस तरीके से खुला।
+@ young man smiling subscribe
+ऐसी ही काम की जानकारी के लिए channel subscribe कीजिए। अगली video में, एक और रोज़ की phone problem का पक्का हल।

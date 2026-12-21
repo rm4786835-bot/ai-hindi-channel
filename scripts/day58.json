@@ -1,0 +1,38 @@
+{
+ "day": "day58",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "man worried phone locked screen",
+ "thumb_query": "worried indian man looking at locked phone screen close up",
+ "publish_long": "2026-12-21T18:00:00+05:30",
+ "publish_short": "2026-12-21T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "Lock भूलने से पहले ये 2 मिनट का Test कीजिए #shorts",
+   "description": "Phone का lock भूलकर reset करना पड़े, तो setup में या तो पुराना screen lock माँगा जाता है, या उस phone में पहले से जुड़ा Google account (Google इसे factory reset protection कहता है)। दोनों न हों तो phone इस्तेमाल नहीं हो पाता। इसलिए आज ही किसी दूसरे device पर उस Google account में login करके देखिए, और Google Photos backup चालू रखिए।\n\nSource: Google Android Help, \"Help prevent others from using your device without permission\" और \"Can't unlock your Android device\".\n\n#shorts #PhoneLock #PatternBhulGaye #AndroidTips #AIHindi",
+   "publish": "2026-12-21T22:30:00+05:30"
+  }
+ ],
+ "title": "Phone का Pattern या Password भूल गए? Unlock के सही तरीके (2026)",
+ "short_title": "Samsung में PIN भूल गए? 72 घंटे वाला रास्ता #shorts",
+ "thumb": [
+  "LOCK भूल गए?",
+  "सही तरीका"
+ ],
+ "description": "Phone का pattern, PIN या password भूल गए? नए Android phones में data बचाकर lock खोलने का कोई आम official रास्ता नहीं है; Samsung (One UI 6.1+) में lock बदले 72 घंटे से कम हुए हों तो 5 ग़लत कोशिशों के बाद \"Forgot PIN/Pattern\" में पुराना lock डालकर नया बना सकते हैं।\nबाकी हालात में reset ही रास्ता है: Find Hub (पहले Find My Device), Samsung SmartThings Find या recovery mode से; पर उससे पहले Google Photos/Contacts का backup देखिए और phone में जुड़े Google account का password पक्का कीजिए, वरना reset के बाद phone नहीं चलेगा।\n\nइस video में: घबराकर ग़लत pattern न डालें, Samsung का पुराना PIN वाला तरीका, Android 4.4 वाला Forgot pattern, reset से पहले data जाँचना, factory reset protection, 3 reset तरीके, क्या बिल्कुल न करें (unlock software, अनजान दुकान, second hand phone), और कब service centre या 1930।\n(Menu के नाम brand और Android version के हिसाब से अलग हो सकते हैं; अपने brand का support page भी देखिए।)\n\nChapters:\n{chapters}\n\nSources: Google Android Help, \"Can't unlock your Android device\" और \"Help prevent others from using your device without permission\"; Samsung India Support, \"How to unlock your Galaxy device if forgot the security PIN, Pattern or Password\"; Samsung Support, \"Unlock your Samsung Galaxy with a previous screen lock method\".\n\nComment में बताइए: आपका phone किस तरीके से खुला?\n\n#PatternLockBhulGaye #PhoneUnlock #ForgotPassword #AndroidTips #AIHindi",
+ "short_description": "Samsung phone में हाल ही में PIN, pattern या password बदला और भूल गए? Samsung Support के मुताबिक़ One UI 6.1 या नए phones में 5 या ज़्यादा ग़लत कोशिशों के बाद lock screen पर \"Forgot PIN\" आता है; वहाँ पिछला PIN डालकर नया lock बनाइए। शर्त: lock बदले 72 घंटे से कम हुए हों, और पुराना lock 3 बार से ज़्यादा ग़लत न जाए। पूरा तरीका आज शाम 6 बजे की video में।\n\nSource: Samsung Support, \"Unlock your Samsung Galaxy with a previous screen lock method\".\n\n#shorts #SamsungTips #PhoneLock #ForgotPIN #AIHindi",
+ "tags": [
+  "phone ka pattern bhul gaye to kya kare",
+  "pattern lock bhul gaye",
+  "phone ka password bhul gaye",
+  "mobile lock kaise tode",
+  "forgot pattern lock android",
+  "how to unlock phone if forgot password",
+  "samsung forgot pin",
+  "find hub erase phone",
+  "factory reset protection",
+  "phone reset kaise kare",
+  "google account after reset",
+  "AI Hindi"
+ ]
+}

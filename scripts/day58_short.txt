@@ -1,0 +1,11 @@
+# PIN बदला, और भूल गए?
+@ man worried phone locked screen
+Samsung phone में PIN बदला, और अगली सुबह याद नहीं? Phone reset करने से पहले, ये सुन लीजिए।
+# पुराना PIN काम आएगा
+@ phone lock screen pattern
+Samsung के मुताबिक़, One UI छह दशमलव एक या नए phones में, पाँच बार ग़लत कोशिश के बाद, Forgot PIN का link आता है। वहाँ अपना पुराना PIN डालिए, और नया lock बनाइए।
+# शर्त
+@ clock alarm time
+बस lock बदले, बहत्तर घंटे से कम हुए हों, और पुराना PIN भी तीन बार से ज़्यादा ग़लत न जाए।
+@ man smiling phone
+बाकी तरीके, और data कैसे बचाएँ, पूरा तरीका आज शाम छह बजे की video में।

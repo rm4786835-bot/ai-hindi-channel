@@ -1,0 +1,11 @@
+# आज ही दो मिनट का test
+@ phone lock screen pattern
+अगर कल आपका phone lock भूल गया, तो phone दोबारा चलेगा या नहीं, ये आज एक password तय करेगा।
+# कौन सा password
+@ laptop google account login
+आपके phone में जुड़े Google account का। Google के मुताबिक़, reset के बाद phone, या तो पुराना screen lock माँगता है, या यही account। दोनों न हों, तो phone इस्तेमाल ही नहीं होगा।
+# अभी कीजिए
+@ man typing laptop
+किसी दूसरे device पर, उस account में login करके देखिए। Password याद नहीं, तो अभी ठीक कीजिए। और Photos का backup भी चालू रखिए।
+@ man smiling phone
+Lock भूलना छोटी बात है। Account भूलना, बड़ी।
