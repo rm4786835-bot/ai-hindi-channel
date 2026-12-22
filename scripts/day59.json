@@ -1,0 +1,38 @@
+{
+ "day": "day59",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "man shocked looking phone",
+ "thumb_query": "shocked indian man looking at phone payment screen close up",
+ "publish_long": "2026-12-22T18:00:00+05:30",
+ "publish_short": "2026-12-22T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "'ग़लती से ₹30,000 भेज दिए, लौटा दो' Call? रुकिए #shorts",
+   "description": "कोई अनजान call करके कहे कि उसने ग़लती से आपको पैसे भेज दिए और आप लौटा दें, तो पहले अपने बैंक app या passbook में balance देखिए। The Quint (15 अप्रैल 2025) के मुताबिक़ जनवरी 2025 में Ankush Sachan को ऐसा ही call आया: \"पापा का दोस्त\" बनकर ₹3,000 की जगह ₹30,000 भेजने का दावा, और एक आम mobile number से नक़ली credit SMS। पिता से पूछने पर ठगी पकड़ी गई। बैंक के message बैंक के अपने sender नाम से आते हैं। ठगी हो तो 1930 पर call करें या cybercrime.gov.in पर शिकायत करें; ऐसे fraud calls/SMS Sanchar Saathi के Chakshu में report कर सकते हैं।\n\nSource: The Quint WebQoof, \"Scammers Target Victims With 'Accidental' Bank Transfer, Demand Money Back\" (15 April 2025).\n\n#shorts #UPIFraud #ScamAlert #CyberSafety #AIHindi",
+   "publish": "2026-12-22T22:30:00+05:30"
+  }
+ ],
+ "title": "ग़लत UPI पर पैसे चले गए? वापस पाने के 6 Steps (2026)",
+ "short_title": "ग़लत UPI पर पैसे गए? पहला काम ये #shorts",
+ "thumb": [
+  "ग़लत UPI?",
+  "पैसे वापस"
+ ],
+ "description": "ग़लत UPI ID या ग़लत mobile number पर पैसे चले गए? Successful UPI payment अपने आप वापस नहीं होता; ज़्यादातर मामलों में बैंक पाने वाले की सहमति से ही पैसा लौटा पाता है, इसलिए उसी दिन शिकायत कीजिए।\nक्रम: screenshot और 12 अंकों का reference number सँभालिए → उसी UPI app में Help/Report/Raise dispute → अपने बैंक में लिखित शिकायत (complaint number लें) → NPCI website पर UPI Dispute Redressal Mechanism का complaint form → 30 दिन में हल न हो तो RBI Integrated Ombudsman (cms.rbi.org.in)। धोखा हुआ हो तो तुरंत 1930 या cybercrime.gov.in।\n\nइस video में: ग़लत transfer और failed payment का फ़र्क़, सबूत, पाने वाले से विनम्र बात, app, बैंक, NPCI और Ombudsman में शिकायत, cyber fraud में 1930, क्या बिल्कुल न करें (recovery agent, refund के नाम पर PIN, screen share), \"ग़लती से पैसे भेज दिए\" वाला call, और अगली बार की सावधानी।\n(Menu के नाम हर app में अलग हो सकते हैं।)\n\nChapters:\n{chapters}\n\nSources: NPCI, \"UPI Dispute Redressal Mechanism\" (npci.org.in); RBI Integrated Ombudsman Scheme (cms.rbi.org.in); ClearTax, \"How to Reverse Wrong UPI Transactions\"; The420.in, \"NPCI Dispute Rules Govern Recovery of Mistaken UPI Transfers\"; The Quint WebQoof (15 April 2025).\n\nComment में बताइए: क्या आपके साथ कभी ग़लत UPI payment हुआ? पैसे वापस मिले?\n\n#GalatUPIPayment #UPIComplaint #WrongUPITransfer #UPI #AIHindi",
+ "short_description": "ग़लत UPI number या ID पर पैसे चले गए? सबसे पहले उस payment का screenshot लीजिए: उसमें 12 अंकों का UPI reference number (UTR), रकम, तारीख़-समय और पाने वाले की UPI ID होती है। App, बैंक और NPCI की हर शिकायत में यही माँगा जाता है, और जितनी जल्दी शिकायत उतनी ज़्यादा उम्मीद। पूरा तरीका आज शाम 6 बजे की video में।\n\nSource: NPCI, \"UPI Dispute Redressal Mechanism\".\n\n#shorts #UPI #WrongUPIPayment #UPIComplaint #AIHindi",
+ "tags": [
+  "galat upi par paise chale gaye",
+  "wrong upi transaction",
+  "galat number par paise chale gaye",
+  "upi wrong transfer money back",
+  "upi par galat payment ho gaya",
+  "how to get money back from wrong upi id",
+  "upi complaint kaise kare",
+  "npci complaint",
+  "upi dispute",
+  "rbi ombudsman complaint",
+  "1930 cyber helpline",
+  "AI Hindi"
+ ]
+}

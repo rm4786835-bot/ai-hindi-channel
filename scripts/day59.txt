@@ -1,0 +1,123 @@
+# ग़लत UPI पर पैसे चले गए? पहले ये सुनिए
+@ man shocked looking phone
+Number का एक अंक ग़लत दबा, और पैसे किसी अनजान के खाते में चले गए? घबराइए मत, पर देर भी मत कीजिए।
+@ phone payment app screen
+आज आप जानेंगे, ग़लत UPI ID या ग़लत number पर गए पैसे वापस पाने के सही कदम, किस क्रम में, और किससे शिकायत करनी है।
+@ man listening serious
+पर पहले एक सच। UPI payment एक बार successful हो गया, तो वो अपने आप वापस नहीं होता। पैसा अब पाने वाले के खाते में है, और ज़्यादातर मामलों में, बैंक उसकी सहमति से ही पैसा लौटा पाता है।
+@ clock ticking time
+इसलिए जितनी जल्दी शिकायत, उतनी ज़्यादा उम्मीद। क्योंकि सामने वाला पैसा ख़र्च भी कर सकता है।
+@ laptop official website reading
+आज के सारे कदम, NPCI की official UPI शिकायत वाली जानकारी, और भरोसेमंद रिपोर्टों पर आधारित हैं। हर app में menu के नाम थोड़े अलग होते हैं, इसलिए अपने app में मिलते जुलते नाम ढूँढिए।
+
+# पहले पहचानिए: ग़लत transfer या failed payment?
+@ phone screen notification bank
+सबसे पहले, ये पक्का कीजिए कि हुआ क्या है। दो अलग हालात हैं।
+@ phone payment failed screen
+पहला, payment failed या pending दिखा, पर खाते से पैसा कट गया। ये तकनीकी गड़बड़ी है। इसमें RBI के नियम से पैसा अपने आप वापस आता है, और देर होने पर बैंक को हर दिन का मुआवज़ा देना पड़ता है। उस पर हमारी पूरी video channel पर है।
+@ phone payment success screen
+दूसरा, payment successful हुआ, पर ग़लत इंसान को। आज की video इसी दूसरे हालात के बारे में है।
+@ man thinking phone hand
+एक छोटा सा उदाहरण। रमेश जी को अपने दूध वाले को आठ सौ रुपये भेजने थे। Number में आख़िरी अंक सात की जगह एक दब गया, और पैसे किसी और को चले गए। अब देखते हैं, उन्हें क्या करना चाहिए।
+
+# Step एक: सबूत सँभालिए
+@ phone screenshot taking hand
+सबसे पहले, उस payment का screenshot लीजिए। ये आपका सबसे ज़रूरी सबूत है।
+@ notebook writing details pen
+चार चीज़ें लिख लीजिए। पहली, UPI transaction ID, या reference number, जो बारह अंकों का होता है। कई जगह इसे UTR भी कहते हैं।
+@ phone transaction history list
+दूसरी, कितने रुपये गए। तीसरी, तारीख़ और समय। और चौथी, जिसे पैसे गए, उसकी UPI ID या number, और app में दिखा उसका नाम।
+@ bank sms message phone
+बैंक का SMS भी delete मत कीजिए। उसमें भी reference number होता है।
+
+# Step दो: अगर number पता है, तो विनम्रता से बात कीजिए
+@ man calling phone polite
+अगर पैसे किसी mobile number पर गए हैं, तो कई बार सबसे तेज़ रास्ता, सीधी बात होती है। बहुत से लोग ईमानदारी से पैसे लौटा देते हैं।
+@ man typing message phone
+विनम्रता से message कीजिए। अपना नाम, रकम, तारीख़, और screenshot भेजिए। और कहिए, कृपया इसी UPI ID पर पैसे लौटा दीजिए।
+@ man worried warning phone
+पर तीन बातें याद रखिए। कभी अपना UPI PIN या OTP मत बताइए। किसी को link या screen share की अनुमति मत दीजिए। और अकेले किसी अनजान से पैसे लेने मिलने मत जाइए।
+@ man angry phone call
+धमकी या गाली भी मत दीजिए। इससे बात बिगड़ती है, और मामला आपके ख़िलाफ़ भी जा सकता है।
+@ woman ignoring phone call
+अगर वो जवाब न दे, या मना कर दे, तो अगले step पर जाइए। ये step छोड़ भी सकते हैं, शिकायत करने के लिए पहले बात करना ज़रूरी नहीं।
+
+# Step तीन: उसी app में शिकायत कीजिए
+@ phone payment app screen
+NPCI के मुताबिक़, शिकायत का पहला दरवाज़ा वही app है, जिससे आपने payment किया था।
+@ phone transaction history list
+App खोलिए। Transaction history में वो payment ढूँढिए, और उस पर tap कीजिए।
+@ phone help button screen
+वहाँ Help, Report a problem, Get help, या Raise dispute जैसा कोई option मिलेगा। उसमें ग़लत व्यक्ति को पैसे भेजे, जैसा कारण चुनिए।
+@ man typing message phone
+पूरी बात छोटे शब्दों में लिखिए, और शिकायत भेजिए। जो complaint number मिले, उसका screenshot ले लीजिए। NPCI के नियम के मुताबिक़, app को शिकायत का status, app के अंदर ही दिखाते रहना होता है।
+
+# Step चार: अपने बैंक को लिखित शिकायत
+@ bank customer service desk
+अब अपने बैंक को बताइए, जिसके खाते से पैसे कटे। Customer care पर call कीजिए, या branch जाकर लिखित शिकायत दीजिए।
+@ bank official website laptop
+Customer care का number, सिर्फ़ बैंक की official website, app, या passbook से लीजिए। Google पर दिखा कोई भी number, बिना जाँचे मत मिलाइए।
+@ bank form filling pen
+शिकायत में reference number, रकम, तारीख़, और पाने वाले की UPI ID लिखिए, और complaint number ज़रूर लीजिए।
+@ bank officer computer desk
+आपका बैंक, पाने वाले के बैंक से संपर्क करता है। फिर वो बैंक, अपने ग्राहक से पैसे लौटाने की सहमति माँगता है। सहमति मिली, तो पैसा वापस आता है।
+
+# Step पाँच: NPCI की website पर शिकायत
+@ laptop official website reading
+अगर app और बैंक से हल न निकले, तो NPCI की website पर शिकायत कर सकते हैं। NPCI ने क्रम ऐसा बताया है: पहले app, फिर उस app का बैंक, फिर आपका अपना बैंक, और फिर NPCI।
+@ laptop form typing hands
+Website पर UPI वाले हिस्से में, Dispute Redressal Mechanism वाला page खोलिए। वहाँ complaint form है।
+@ laptop form typing hands
+उसमें समस्या का प्रकार, छोटा सा विवरण, transaction reference number, रकम, तारीख़, email, आपकी UPI ID, और दस अंकों का mobile number भरना होता है।
+@ phone calling helpline
+कई भरोसेमंद रिपोर्टों में, NPCI की UPI helpline, एक आठ शून्य शून्य, एक दो शून्य, एक सात चार शून्य, भी दी गई है। इसे भी NPCI की website पर एक बार मिला लीजिए।
+
+# Step छह: तीस दिन बाद RBI Ombudsman
+@ government office documents desk
+अगर शिकायत के तीस दिन बाद भी हल न मिले, या जवाब से आप संतुष्ट न हों, तो RBI की Integrated Ombudsman Scheme में मुफ़्त शिकायत कर सकते हैं।
+@ laptop official website reading
+इसके लिए RBI की website cms dot rbi dot org dot in पर जाइए। बैंक की शिकायत का number और सारे screenshots साथ रखिए।
+@ man thinking serious
+पर सच ये भी है। अगर पाने वाला सहमति न दे, तो Ombudsman भी, सही तरह हुए transfer को ज़बरदस्ती नहीं पलट सकता। तब आख़िरी रास्ता पुलिस शिकायत या क़ानूनी कार्रवाई है।
+
+# अगर ये धोखा था, तो तुरंत एक नौ तीन शून्य
+@ police cyber crime office
+अगर आपने ग़लती से नहीं, बल्कि किसी के झाँसे में आकर पैसे भेजे, जैसे नक़ली इनाम, नक़ली नौकरी, या नक़ली customer care, तो ये cyber fraud है।
+@ phone calling helpline
+तब देर मत कीजिए। तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए। जल्दी शिकायत से, पैसा रोके जाने की संभावना बढ़ती है।
+
+# क्या बिल्कुल न करें
+@ man warning hand stop
+अब वो ग़लतियाँ, जो नुक़सान दोगुना कर देती हैं।
+@ phone fake ad screen
+पहली। Social media पर, पैसे वापस दिलाने वाले agent या recovery expert के पीछे मत जाइए। ये ख़ुद ठगी का जाल होता है।
+@ phone pin entry screen
+दूसरी। पैसा पाने के लिए, कभी UPI PIN नहीं डालना पड़ता। कोई refund के नाम पर PIN माँगे, या collect request भेजे, तो समझिए ठगी है।
+@ man worried phone locked screen
+तीसरी। किसी के कहने पर, screen share या remote access वाला app मत डालिए।
+@ calendar days passing
+और चौथी। हफ़्तों तक इंतज़ार मत कीजिए। उसी दिन शिकायत कीजिए।
+@ man receiving call confused
+और अब उल्टी हालत। अगर कोई अनजान call करके कहे, कि उसने ग़लती से आपको पैसे भेज दिए, और आप लौटा दें, तो रुकिए।
+@ bank sms message phone
+पहले अपने बैंक app या passbook में देखिए, कि पैसा सच में आया है या नहीं। किसी आम mobile number से आया SMS, सबूत नहीं होता। बैंक के message, बैंक के अपने sender नाम से आते हैं।
+@ bank customer service desk
+अगर पैसा सच में आया है, तब भी उसके बताए किसी दूसरे number पर मत भेजिए। अपने बैंक को बताइए, और बैंक के ज़रिए ही उसी खाते में लौटाइए, जहाँ से आया था। किसी का पैसा रख लेना भी ठीक नहीं, और जल्दबाज़ी में लौटाना भी ठगी का रास्ता बन सकता है।
+
+# अगली बार ये ग़लती न हो
+@ phone payment app screen
+UPI app, Pay करने से पहले पाने वाले का नाम दिखाता है। एक सेकंड रुककर वो नाम पढ़िए।
+@ hand scanning qr code
+दुकान पर number टाइप करने की बजाय, QR code scan कीजिए।
+@ coins small amount hand
+किसी नए व्यक्ति को बड़ी रकम भेजनी हो, तो पहले एक रुपया भेजकर पक्का कीजिए, कि सही इंसान तक पहुँचा।
+@ man smiling phone
+और जिन्हें बार बार पैसे भेजते हैं, उनका नाम app में सेव रखिए।
+
+# Recap, और अगली video
+@ notebook writing details pen
+तो याद रखिए। Screenshot और reference number सँभालिए। हो सके तो विनम्रता से बात कीजिए। उसी app में शिकायत कीजिए। फिर अपने बैंक में। फिर NPCI की website पर। और तीस दिन बाद RBI Ombudsman। धोखा हो, तो तुरंत एक नौ तीन शून्य।
+@ people watching phone comment
+क्या आपके साथ कभी ग़लत UPI payment हुआ है? पैसे वापस मिले? Comment में बताइए, आपकी बात किसी और के काम आएगी।
+@ young man smiling subscribe
+ऐसी ही काम की जानकारी के लिए channel subscribe कीजिए। अगली video में, एक और ऐसी समस्या, जिसे बहुत से लोग search करते हैं। कल शाम छह बजे मिलते हैं।

@@ -1,0 +1,11 @@
+# Battery ख़त्म होने वाली है
+@ phone low battery screen
+Call पर बात चल रही है, और phone की battery ख़त्म होने वाली है। सामने वाले को English में क्या बोलेंगे?
+# ये बोलिए
+@ young woman talking phone worried
+EN: Sorry, my phone is about to die. I'll call you back.
+# क्यों काम करती है
+@ phone charging cable
+About to die यानी बस बंद होने वाला है। और I'll call you back में back का मतलब ही वापस है, इसलिए again मत जोड़िए।
+@ young woman smiling phone
+एक line, और बात अधूरी नहीं लगेगी।
