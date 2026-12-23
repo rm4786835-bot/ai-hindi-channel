@@ -1,0 +1,109 @@
+# Phone पानी में गिर गया? पहले ये सुनिए
+@ phone falling into water
+Phone पानी में गिर गया, बाल्टी में, toilet में, या बारिश में भीग गया? सबसे पहले, उसे चावल के डिब्बे में मत डालिए।
+@ man worried holding wet phone
+आज आप जानेंगे, पहले पाँच मिनट में क्या करना है, phone को सही तरीके से कैसे सुखाना है, और कौन सी आम गलतियाँ phone को हमेशा के लिए ख़राब कर देती हैं।
+@ laptop official website reading
+आज के सारे कदम, Apple और Samsung की official support guide पर आधारित हैं। हर phone में button और menu थोड़े अलग होते हैं, इसलिए अपने phone के हिसाब से देख लीजिए।
+
+# सबसे पहले एक सच
+@ phone screen water drops
+पानी phone को दो तरह से नुकसान पहुँचाता है। पहला, charging port और अंदर के हिस्सों में बिजली का short circuit, जब phone चालू हो या charge हो रहा हो।
+@ electronic circuit board close
+दूसरा, धीरे धीरे जंग। ख़ासकर समुद्र का खारा पानी, chai, cold drink, या साबुन वाला पानी, अंदर दाग़ और जंग छोड़ जाता है।
+@ man thinking phone hand
+इसलिए आपका पूरा काम, दो बातों पर टिका है। बिजली से बचाना, और पानी को बिना गर्मी के, आराम से बाहर निकालना।
+@ woman holding phone kitchen
+एक छोटा सा उदाहरण। सुनीता जी का phone, बर्तन धोते समय, पानी भरे टब में गिर गया। उन्होंने तुरंत क्या किया, और क्या नहीं, ये आगे देखेंगे।
+
+# पहला मिनट: बाहर निकालिए, charger से दूर
+@ hand picking phone from water
+पहला काम, phone को तुरंत पानी से बाहर निकालिए। हर सेकंड मायने रखता है।
+@ phone charger cable unplug
+अगर phone charge पर था, तो पहले socket का switch बंद कीजिए, फिर cable निकालिए। गीले हाथों से चालू socket मत छुइए।
+@ phone cover removing hands
+फिर cover, earphone, और कोई भी लगी हुई चीज़ निकाल दीजिए। Cover के अंदर पानी छुपा रह जाता है।
+
+# दूसरा कदम: Phone बंद कीजिए
+@ man pressing phone button
+Samsung की guide कहती है, पानी में गिरे phone को तुरंत बंद कीजिए। Samsung phones में, volume down और side button को कुछ सेकंड दबाकर power का menu आता है।
+@ phone power off screen
+बाकी Android phones में भी, power button लंबा दबाकर power off चुनिए।
+@ phone screen water drops
+अगर phone पहले से बंद हो गया है, तो उसे चालू करके check मत कीजिए, कि चल रहा है या नहीं। यही सबसे बड़ी गलती है। अंदर पानी हो, तो चालू करते ही short circuit हो सकता है।
+
+# तीसरा कदम: SIM tray और बाहर का पानी
+@ sim tray ejector pin phone
+SIM tray निकाल दीजिए, और memory card भी, अगर लगा है। Samsung की guide यही कहती है। इससे अंदर हवा जाने का एक और रास्ता खुलता है।
+@ cloth wiping phone dry
+अब एक साफ़, सूखा, मुलायम कपड़ा लीजिए, और phone को बाहर से पोंछिए। Charging port, speaker, और earphone jack के पास ख़ास ध्यान दीजिए।
+@ hand tapping phone palm
+Apple की guide कहती है, phone के charging port को नीचे की तरफ़ रखकर, उसे अपनी हथेली पर हल्के हल्के थपथपाइए। इससे port का पानी बाहर आता है। ज़ोर से मत झटकिए, और ज़मीन पर मत पटकिए।
+@ sea beach waves
+अगर phone समुद्र के खारे पानी में, swimming pool में, या chai, cold drink, साबुन वाले पानी में गिरा है, तो एक बात अलग है।
+@ tap water rinsing hand
+Apple की guide कहती है, पानी के अलावा कोई और liquid गिरा हो, तो उस हिस्से को सादे नल के पानी से हल्का धो दीजिए। Samsung भी खारे या pool के पानी के बाद, साफ़ पानी से एक से तीन मिनट धोने की बात कहती है।
+@ phone instruction manual reading
+ये अजीब लगता है, पर वजह साफ़ है। नमक और चीनी, सूखने के बाद अंदर रह जाते हैं, और जंग बढ़ाते हैं। ये काम सिर्फ़ तभी कीजिए, जब phone बंद हो। और अगर phone पुराना है, या उसकी पानी से बचाव वाली rating नहीं है, तो सीधे service centre जाना बेहतर है।
+
+# चौथा कदम: हवा में सुखाइए, गर्मी से नहीं
+@ table fan blowing air
+अब phone को ऐसी जगह रखिए, जहाँ सूखी हवा चलती हो। Apple के मुताबिक़, charging port की तरफ़ ठंडी हवा वाला पंखा मदद कर सकता है।
+@ phone drying shade table
+Samsung कहती है, छाँव में, हवादार जगह पर, या पंखे की ठंडी हवा में सुखाइए। सीधी धूप में मत रखिए।
+@ clock ticking time
+जल्दबाज़ी मत कीजिए। Apple कहती है, port में पानी की चेतावनी आए, तो पूरी तरह सूखने में चौबीस घंटे तक लग सकते हैं।
+
+# ये गलतियाँ बिल्कुल मत कीजिए
+@ rice bowl kitchen
+पहली गलती, चावल। Apple ने साफ़ लिखा है, phone को चावल के थैले में मत रखिए। चावल के छोटे कण और धूल, phone के port में जाकर नुकसान कर सकते हैं। और चावल पानी को तेज़ी से खींचता भी नहीं।
+@ hair dryer hot air
+दूसरी गलती, hair dryer या गर्म हवा। Samsung की guide कहती है, hair dryer या गर्म हवा से जल्दी सुखाने की कोशिश, phone को ख़राब कर सकती है। धूप, गैस, या microwave के पास भी मत रखिए।
+@ cotton swab close
+तीसरी गलती, port में कुछ घुसाना। Apple कहती है, charging port में cotton bud या कागज़ मत डालिए।
+@ phone charging cable
+चौथी गलती, गीले phone को charge करना। पूरी तरह सूखने से पहले charger मत लगाइए। iPhone में अगर पानी की चेतावनी आती है, तो charge न करें, और सूखने का समय दीजिए। कुछ Android phones भी port में नमी होने पर, charging रोककर चेतावनी दिखाते हैं।
+@ man shaking phone hard
+और पाँचवीं गलती, phone को बार बार चालू करके देखना, या ज़ोर से हिलाना। इससे पानी अंदर और फैलता है।
+
+# Waterproof phone है, तो भी सावधान
+@ phone underwater pool
+आजकल बहुत से phones पर IP sixty seven या IP sixty eight जैसी rating लिखी होती है। इसका मतलब waterproof नहीं, बल्कि पानी से कुछ हद तक बचाव है।
+@ phone specifications screen
+Samsung के मुताबिक़, उसके ज़्यादातर Galaxy phones IP sixty eight वाले हैं, यानी लगभग डेढ़ meter साफ़ पानी में, तीस मिनट तक का बचाव। इससे गहरा, ज़्यादा देर, या तेज़ दबाव वाला पानी, जैसे shower की धार, नुकसान कर सकता है।
+@ old phone scratches
+और ये बचाव हमेशा नहीं रहता। Apple भी कहती है, समय के साथ ये कम हो सकता है। गिरने से लगी चोट, या पुरानी repair के बाद, ये और कम हो जाता है। इसलिए rating होने पर भी, ऊपर वाले सारे कदम अपनाइए।
+
+# Phone चल गया? तो ये दो काम कीजिए
+@ phone backup cloud screen
+चौबीस घंटे बाद phone चालू कीजिए। अगर ठीक चल रहा है, तो सबसे पहले अपनी photos, contacts, और WhatsApp chats का backup ले लीजिए। पानी का असर कई बार कुछ दिन बाद दिखता है।
+@ phone speaker sound test
+फिर call करके देखिए। Speaker, microphone, camera, touch, और charging, सब check कीजिए। Samsung कहती है, speaker या mic पूरे सूखे न हों, तो आवाज़ धीमी या साफ़ नहीं आती।
+
+# Service centre कब जाएँ
+@ phone repair shop counter
+अगर phone चालू नहीं हो रहा, screen के अंदर धुंध या पानी की बूंदें दिख रही हैं, phone गर्म हो रहा है, या charging नहीं हो रही, तो खुद खोलने की कोशिश मत कीजिए। सीधे company के authorised service centre जाइए।
+@ technician repairing phone
+Samsung की guide तो कहती है, phone ठीक भी लगे, तब भी एक बार service centre में check करवा लीजिए, क्योंकि अंदर नमी रह सकती है।
+@ warranty card document
+एक बात पहले से जान लीजिए। ज़्यादातर companies की warranty में, पानी से हुआ नुकसान शामिल नहीं होता। अपनी warranty और insurance की शर्तें ज़रूर पढ़िए।
+@ woman smiling phone kitchen
+और सुनीता जी? उन्होंने phone निकाला, बंद किया, SIM tray निकाली, पोंछा, और पंखे के सामने रख दिया। चावल नहीं, charger नहीं। अगले दिन phone ठीक चल रहा था। हर बार ऐसा होगा, ये ज़रूरी नहीं, पर सही कदम, आपकी उम्मीद बढ़ा देते हैं।
+
+# अगली बार के लिए तैयारी
+@ phone settings backup screen
+सबसे अच्छा बचाव, पहले से तैयारी है। आज ही अपने phone में backup चालू कीजिए। Android में ये आम तौर पर Settings में Google या Backup वाले हिस्से में मिलता है, और iPhone में Settings में अपने नाम पर tap करके iCloud में।
+@ waterproof pouch phone beach
+बारिश, नदी, या समुद्र के किनारे जा रहे हैं, तो phone को एक साधारण zip वाली plastic थैली या waterproof pouch में रखिए।
+@ bathroom sink phone
+और phone को bathroom, बाल्टी, या रसोई के sink के पास रखने की आदत छोड़िए। ज़्यादातर phones यहीं गिरते हैं।
+
+# Recap, और अगली video
+@ notebook checklist pen
+Recap। एक, बाहर निकालिए और charger से दूर। दो, phone बंद कीजिए, चालू करके मत देखिए। तीन, SIM tray निकालिए, पोंछिए, port नीचे करके हल्का थपथपाइए। चार, पंखे की ठंडी हवा में, चौबीस घंटे तक सुखाइए।
+@ rice bowl kitchen
+और कभी नहीं। चावल, hair dryer, port में cotton bud, और गीले phone की charging।
+@ people watching phone comment
+Comment में बताइए, आपका phone कभी पानी में गिरा है? आपने क्या किया था?
+@ young man smiling subscribe
+ऐसी काम की जानकारी के लिए channel subscribe कीजिए। अगली video में, phone की ऐसी ही एक आम परेशानी का पूरा हल। कल शाम छह बजे मिलते हैं।
