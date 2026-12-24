@@ -1,0 +1,12 @@
+# ये line ग़लत है
+@ young man asking stranger street
+Could you tell me, where is the station? सुनने में ठीक लगती है ना? पर इसमें एक गलती है।
+# सही line
+@ teacher writing board correct
+EN: Could you tell me where the station is?
+# नियम
+@ young woman confident smiling
+जब सवाल, Could you tell me जैसे वाक्य के अंदर आता है, तो is पीछे चला जाता है। Where the station is।
+@ man pointing direction street
+एक बार फिर सुनिए, और साथ बोलिए।
+EN: Could you tell me where the station is?

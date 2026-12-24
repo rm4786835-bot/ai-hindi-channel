@@ -1,0 +1,109 @@
+# PAN Aadhaar से link है या नहीं? दो मिनट में पता कीजिए
+@ man holding pan card close
+आपका PAN card, Aadhaar से link है या नहीं? इसका जवाब, Income Tax की official website पर, बिना login किए, सिर्फ़ PAN और Aadhaar number डालकर, एक दो मिनट में मिल जाता है।
+@ laptop income tax website
+आज आप जानेंगे, status कैसे check करना है, link नहीं है तो एक हज़ार रुपये की fee कैसे भरनी है, link कैसे करना है, और name mismatch जैसे error कैसे ठीक होते हैं।
+@ man reading laptop official website
+आज के सारे कदम, Income Tax Department की official e-filing guide पर आधारित हैं। Website पर buttons के नाम समय के साथ थोड़े बदल सकते हैं, इसलिए screen ध्यान से पढ़िए।
+
+# ये link ज़रूरी क्यों है
+@ income tax documents table
+सरकार के नियम के मुताबिक़, जिनका PAN एक जुलाई, दो हज़ार सत्रह या उससे पहले बना था, और जो Aadhaar ले सकते हैं, उन्हें PAN को Aadhaar से link करना था।
+@ calendar december page
+और जिनका PAN, Aadhaar number की जगह, Aadhaar के enrolment ID से बना था, उनके लिए आख़िरी तारीख़, इकतीस दिसंबर, दो हज़ार पच्चीस थी।
+@ man worried looking documents
+जिनका link समय पर नहीं हुआ, उनका PAN inoperative, यानी बेकार माना जा सकता है।
+@ newspaper reading man
+एक और सवाल लोग पूछते हैं। अप्रैल दो हज़ार छब्बीस से नया Income Tax Act लागू हुआ है, तो क्या पुराना PAN बदलना होगा? नहीं। Business Today के मुताबिक़, CBDT ने जून में साफ़ किया, कि पुराने PAN नए कानून में भी मान्य रहेंगे। इसलिए नया PAN बनवाने के नाम पर आए messages से सावधान रहिए।
+
+# PAN inoperative हुआ, तो क्या होगा
+@ bank passbook calculator
+Business Today की रिपोर्ट के मुताबिक़, inoperative PAN पर, income tax का refund नहीं मिलता, जब तक PAN दोबारा चालू न हो। और देरी वाले refund पर ब्याज भी नहीं मिलता।
+@ salary slip tax deduction
+आपकी कमाई पर TDS और TCS, यानी पहले से कटने वाला tax, ज़्यादा rate से कट सकता है।
+@ bank counter customer
+Business Standard के मुताबिक़, bank, loan, या निवेश वाले KYC में भी दिक्कत आ सकती है। इसलिए, अगर पक्का नहीं पता, तो आज ही status देख लीजिए।
+
+# किसे link करने की ज़रूरत नहीं
+@ elderly man reading glasses
+कुछ लोगों को छूट है। Assam, Jammu and Kashmir, और Meghalaya के निवासी। Income Tax कानून के हिसाब से non-resident लोग। और जिनकी उम्र, उस साल अस्सी साल या उससे ज़्यादा है।
+@ family elderly parents home
+तो अगर आपके दादा जी अस्सी के ऊपर हैं, तो उनके लिए घबराने की बात नहीं। फिर भी, किसी नियम पर शक हो, तो official website ही देखिए।
+
+# Status check करने का तरीका, बिना login
+@ man typing laptop website
+अब सबसे ज़रूरी काम। Phone या laptop के browser में, Income Tax की official e-filing website खोलिए। उसका पता है, incometax dot gov dot in।
+@ laptop screen menu links
+Homepage पर Quick Links वाले हिस्से में, Link Aadhaar Status, या Link Aadhaar, View Status, जैसा option दिखेगा। उस पर click कीजिए।
+@ hand typing numbers keyboard
+अब अपना दस अक्षर वाला PAN, और बारह अंकों वाला Aadhaar number डालिए। फिर View Link Aadhaar Status पर click कीजिए।
+@ man reading laptop screen
+बस। Screen पर आपका जवाब आ जाएगा। अगर आपका e-filing account है, तो login करके, Dashboard पर, या My Profile में भी, Link Aadhaar Status दिख जाता है।
+
+# Screen पर आए message का मतलब
+@ laptop screen message close
+अगर link हो चुका है, तो message बताएगा, कि आपका PAN, Aadhaar से जुड़ा है। अब कुछ नहीं करना।
+@ clock waiting time
+अगर लिखा आए, कि request, UIDAI के पास validation के लिए pending है, तो इसका मतलब, आपकी request पहुँच गई है। कुछ दिन बाद फिर check कीजिए।
+@ man thinking laptop
+अगर validation fail हुआ है, तो उसी page पर Link Aadhaar पर click करके, steps दोबारा कीजिए। और अगर link नहीं है, तो अगला कदम है fee।
+
+# Link नहीं है? पहले एक हज़ार रुपये की fee
+@ online payment laptop card
+देर से link करने पर, एक हज़ार रुपये की fee लगती है। Fee भरने के बाद ही link की request जाती है।
+@ laptop website form
+Official guide के मुताबिक़, Quick Links में Link Aadhaar पर click कीजिए। PAN और Aadhaar डालकर, Validate कीजिए। फिर, Continue to Pay Through e-Pay Tax चुनिए।
+@ phone otp message
+अब PAN दोबारा डालिए, और अपना mobile number। उस पर आया OTP डालकर verify कीजिए।
+@ laptop payment page
+फिर Income Tax वाले box में Proceed कीजिए। सही tax year चुनिए, payment का प्रकार, Other Receipts, यानी पाँच सौ नंबर वाला, और उसके अंदर, PAN को Aadhaar से देर से link करने की fee वाला option।
+@ bank app payment phone
+रकम अपने आप भर जाती है। Challan बनता है, और आप net banking, UPI, या card जैसे दिए गए तरीके से, bank की site पर pay करते हैं।
+@ phone screenshot receipt
+Payment के बाद, challan की receipt download करके, या उसका screenshot लेकर, संभालकर रखिए। अगर बाद में कोई दिक्कत आए, तो यही आपका सबूत है। और एक बात, fee भरना और link करना, दो अलग काम हैं। सिर्फ़ fee भरकर मत रुकिए।
+
+# Fee के बाद, असली link
+@ calendar days marking
+Official guide कहती है, fee भरने के बाद, link की request भेजने से पहले, चार से पाँच working days रुकिए। तब तक payment की जानकारी system में आती है।
+@ laptop website form
+फिर Quick Links में Link Aadhaar पर जाइए। PAN और Aadhaar डालकर Validate कीजिए। Payment verify होने का message आए, तो Continue कीजिए।
+@ phone otp message
+Aadhaar वाली जानकारी भरिए, Link Aadhaar पर click कीजिए, और mobile पर आया छह अंकों वाला OTP डालकर Validate कीजिए।
+@ man smiling laptop
+Request submit होने का message आएगा। कुछ दिन बाद, ऊपर वाले तरीके से status फिर देख लीजिए।
+
+# सबसे आम error, और उनका हल
+@ two id cards table
+सबसे आम दिक्कत है, PAN और Aadhaar में नाम की spelling, जन्म तारीख़, या gender का अलग होना। Business Standard के मुताबिक़, कई बार बस बीच का नाम न होने से भी request fail हो जाती है।
+@ aadhaar enrolment centre queue
+अगर ग़लती Aadhaar में है, तो UIDAI के ज़रिए, Aadhaar में सुधार करवाइए। अगर ग़लती PAN में है, तो Protean, यानी पुराना NSDL, या UTIITSL के ज़रिए PAN में सुधार की request डालिए।
+@ man reading letter office
+और अगर message आए, कि आपका PAN किसी और Aadhaar से, या आपका Aadhaar किसी और PAN से जुड़ा है, तो official guide कहती है, अपने इलाके के Income Tax officer, यानी Jurisdictional Assessing Officer से संपर्क कीजिए। उसकी जानकारी भी इसी website पर मिलती है।
+@ woman checking documents home
+एक छोटा सा उदाहरण। Meena जी की request बार बार fail हो रही थी, क्योंकि Aadhaar में उनके नाम के साथ पति का नाम भी था, PAN में नहीं। सही दस्तावेज़ से नाम एक जैसा करवाया, तो link हो गया।
+
+# ये गलतियाँ बिल्कुल मत कीजिए
+@ phone sms message close
+पहली, SMS या WhatsApp पर आए link पर click करना। आपका PAN block हो जाएगा, अभी update कीजिए, ऐसे messages से ठगी होती है। काम सिर्फ़ incometax dot gov dot in पर कीजिए।
+@ phone app install warning
+दूसरी, PAN update या KYC के नाम पर भेजी गई कोई app, यानी APK file install करना। ये आपके phone और bank पर कब्ज़ा कर सकती है।
+@ man hand phone otp
+तीसरी, अपना OTP किसी को बताना। चाहे वो ख़ुद को bank या Income Tax का अफ़सर बताए।
+@ cash notes hand counting
+और चौथी, जल्दी काम के नाम पर, किसी अनजान agent को सरकारी fee से ज़्यादा पैसे देना। Fee सरकार की तरफ़ से तय है, और challan पर साफ़ लिखी होती है।
+
+# कहाँ मदद लें
+@ income tax office building
+Website पर अटक गए, तो official e-filing portal पर दिए helpdesk के नंबर देखिए। PAN में सुधार के लिए, Protean या UTIITSL के PAN centre पर, असली दस्तावेज़ लेकर जा सकते हैं।
+@ police cyber cell helpline
+और अगर PAN या KYC के नाम पर किसी ने पैसे ठग लिए हैं, तो तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए। जितनी जल्दी, पैसे रुकने की उम्मीद उतनी ज़्यादा।
+
+# Recap, और अगली video
+@ notebook checklist pen
+Recap। एक, incometax dot gov dot in पर Quick Links में, Link Aadhaar Status देखिए। दो, link नहीं है, तो e-Pay Tax से एक हज़ार रुपये की fee भरिए। तीन, चार पाँच working days बाद, Link Aadhaar में OTP से request भेजिए। चार, error आए, तो नाम और जन्म तारीख़ एक जैसी करवाइए।
+@ phone sms message close
+और कभी नहीं। SMS वाले link, APK file, और OTP किसी को बताना।
+@ people watching phone comment
+Comment में बताइए, आपका PAN link निकला या नहीं? और कोई error आया हो, तो वो भी लिखिए।
+@ young man smiling subscribe
+ऐसी काम की जानकारी के लिए channel subscribe कीजिए। अगली video में, रोज़ की एक और digital परेशानी का पूरा हल। कल शाम छह बजे मिलते हैं।
