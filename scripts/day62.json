@@ -1,0 +1,39 @@
+{
+ "day": "day62",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "phone settings screen hand",
+ "thumb_query": "worried indian man looking at smartphone screen close up",
+ "publish_long": "2026-12-25T18:00:00+05:30",
+ "publish_short": "2026-12-25T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "1 घंटे में 18 बार पैसे कटे, वजह Call Forwarding #shorts",
+   "description": "Siasat (21 दिसंबर 2026) की रिपोर्ट के मुताबिक़ Hyderabad के एक 64 साल के retired व्यक्ति के number पर उनकी जानकारी के बिना call forwarding चालू कर दी गई, फिर 30 नवंबर को एक घंटे के अंदर उनके bank खाते से 18 unauthorised transactions में करीब ₹10.71 लाख निकल गए; 15 दिसंबर को FIR दर्ज हुई।\nबचाव: Phone app → Settings → Supplementary services / Calling accounts → Call forwarding में देखें कि कोई अनजान number तो नहीं (menu के नाम phone के हिसाब से बदलते हैं)। किसी के कहने पर कोई code dial न करें; DoT ने जनवरी 2024 में *401# call forwarding scam पर चेतावनी दी थी। ठगी हो तो तुरंत 1930 या cybercrime.gov.in।\n\nSource: Siasat.com, \"Call forwarding trick drains Rs 10.7 lakh from Telangana retiree\" (21 Dec 2026); DoT advisory (Jan 2024).\n\n#shorts #CallForwardingScam #CyberSafety #PhoneHack #AIHindi",
+   "publish": "2026-12-25T22:30:00+05:30"
+  }
+ ],
+ "title": "Phone Hack हुआ है कैसे पता करें? 8 जाँच और बचाव (2026)",
+ "short_title": "आपकी Calls कहीं और तो नहीं जा रहीं? ये देखिए #shorts",
+ "thumb": [
+  "Phone Hack?",
+  "8 जाँच"
+ ],
+ "description": "Phone hack हुआ है या नहीं, ये settings में 8 चीज़ें देखकर पता चलता है: Play Store → profile → Play Protect चालू है या नहीं, अनजान apps और उनकी SMS/Camera permissions, Accessibility और Device admin apps में अनजान app, और call forwarding में अनजान number।\nफिर myaccount.google.com → Security → Your devices, WhatsApp → Linked devices, और Sanchar Saathi पर अपने नाम के SIM देखिए; गड़बड़ मिले तो bank को call, password बदलें, और पैसे गए हों तो 1930।\n\nइस video में: hack के असली संकेत (और कब ये hack नहीं होते), 8 जाँच step-by-step, iPhone के लिए Safety Check, गड़बड़ मिलने पर सही क्रम, और वो 3 गलतियाँ जो सबसे ज़्यादा नुकसान करती हैं।\n(अलग-अलग phone brand में menu के नाम अलग होते हैं; न मिले तो Settings के search में ढूँढिए।)\n\nChapters:\n{chapters}\n\nSources: Google Play Help, \"Use Google Play Protect to help keep your apps safe\"; Department of Telecommunications advisory on *401# call forwarding scam (Jan 2024) और USSD call forwarding बंद करने का आदेश (28 Mar 2024); Sanchar Saathi (sancharsaathi.gov.in).\n\nComment में बताइए: इन 8 में से कौन सी जाँच आपने आज पहली बार की?\n\n#PhoneHack #MobileSecurity #CyberSafety #AndroidTips #AIHindi",
+ "short_description": "Calls चुपचाप forward तो नहीं हो रहीं? Phone app → Settings → Supplementary services / Calling accounts → Call forwarding में देखें; अनजान number हो तो Disable करें (menu के नाम brand के हिसाब से अलग)। Phone hack की पूरी 8 जाँच आज शाम 6 बजे की video में।\n\n#shorts #PhoneHack #CallForwarding #AIHindi",
+ "tags": [
+  "phone hack hua hai kaise pata kare",
+  "phone hack kaise pata kare",
+  "mobile hack hai ya nahi kaise check kare",
+  "how to know if my phone is hacked",
+  "phone hack check",
+  "call forwarding kaise check kare",
+  "call forwarding band kaise kare",
+  "play protect kaise on kare",
+  "device admin apps",
+  "whatsapp linked devices check",
+  "sanchar saathi sim check",
+  "phone hack 2026",
+  "AI Hindi"
+ ]
+}

@@ -1,0 +1,10 @@
+# Hotel जल्दी पहुँच गए?
+@ hotel reception desk lobby
+Hotel सुबह दस बजे पहुँच गए, और check-in बारह बजे है। Reception पर English में क्या बोलेंगे? Give me room early? नहीं।
+# ये बोलिए
+@ young man asking politely
+EN2: Would it be possible to check in early?
+# क्यों ये सबसे अच्छा है
+@ young woman confident smiling
+Would it be possible, सबसे polite तरीका है, जब आप नियम से थोड़ा अलग कुछ माँगते हैं। और room तैयार न हो, तो पूछिए।
+EN: Could we leave our bags here?

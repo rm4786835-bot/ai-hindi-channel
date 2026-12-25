@@ -1,0 +1,11 @@
+# Calls कहीं और तो नहीं जा रहीं?
+@ phone dialer screen calls
+आपकी calls, चुपचाप किसी और के phone पर तो नहीं जा रहीं? अगर हाँ, तो bank का OTP वाला call भी उसी के पास जाएगा।
+# ये देखिए
+@ phone call settings menu
+Dialer app खोलिए। तीन dots, फिर Settings। वहाँ Supplementary services, या Calling accounts में, Call forwarding।
+@ man reading phone screen
+Always forward में कोई अनजान number दिखे, तो उसे तुरंत बंद कीजिए।
+# और सात जाँचें
+@ worried man looking phone close
+Phone hack हुआ है या नहीं, ये पता करने का पूरा तरीका, आज शाम छह बजे की video में।

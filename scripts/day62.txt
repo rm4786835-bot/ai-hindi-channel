@@ -1,0 +1,117 @@
+# Phone hack हुआ है या नहीं? दस मिनट में ख़ुद जाँचिए
+@ worried man looking phone close
+क्या आपका phone hack हुआ है? इसका पक्का पता, किसी app या मंत्र से नहीं, बल्कि phone की settings में, आठ चीज़ें देखकर चलता है। और ये सब, आप ख़ुद, दस मिनट में कर सकते हैं।
+@ phone settings screen hand
+आज आप जानेंगे, hack के असली संकेत क्या हैं, कौन सी settings देखनी हैं, call forwarding कैसे जाँचें, और अगर गड़बड़ मिली, तो सबसे पहले क्या करना है।
+@ man reading phone carefully
+एक बात पहले ही। अलग अलग company के phone में, menu के नाम थोड़े अलग होते हैं। अगर कोई option न मिले, तो Settings के ऊपर वाले search box में, उसका नाम लिखकर ढूँढिए।
+
+# ये संकेत दिखें, तो सावधान हो जाइए
+@ phone battery low warning
+पहला संकेत। Battery अचानक बहुत जल्दी ख़त्म होने लगे, और phone बिना वजह गरम रहे।
+@ mobile data usage chart
+दूसरा। Mobile data का ख़र्च अचानक बढ़ जाए, जबकि आपने कुछ ख़ास इस्तेमाल नहीं किया।
+@ phone apps home screen
+तीसरा। कोई ऐसी app दिखे, जो आपने install ही नहीं की। या screen पर अजीब pop-up आने लगें।
+@ phone otp message close
+चौथा। ऐसे OTP आएँ, जो आपने माँगे ही नहीं। या दोस्त बताएँ, कि आपके WhatsApp से अजीब messages जा रहे हैं।
+@ man thinking phone
+पर याद रखिए। सिर्फ़ battery का जल्दी ख़त्म होना, hack का सबूत नहीं है। पुरानी battery या भारी app से भी ऐसा होता है। इसलिए अब, असली जाँच करते हैं।
+
+# जाँच एक: Play Protect
+@ phone play store app
+Android phone में, Google Play Store खोलिए। ऊपर दाईं तरफ़ अपनी profile photo पर tap कीजिए, और Play Protect चुनिए।
+@ phone security scan screen
+Google के help page के मुताबिक़, Play Protect, install होने वाली apps को जाँचता है, और समय समय पर phone को scan करता है। यहाँ scan का button दिखे, तो दबाइए।
+@ phone settings toggle switch
+फिर इसी page की Settings में देखिए, कि Scan apps with Play Protect, चालू है। ये default में चालू रहता है। अगर बंद मिले, और आपने बंद नहीं किया, तो ये ख़तरे की घंटी है।
+
+# जाँच दो: Apps की list और permissions
+@ phone app list scrolling
+अब Settings में जाकर Apps खोलिए, और पूरी list ऊपर से नीचे तक देखिए। कोई अनजान नाम, या बिना icon वाली app मिले, तो उस पर tap कीजिए।
+@ phone permissions screen
+Settings में Privacy, या Permission manager जैसा option होता है। वहाँ SMS, Camera, Microphone, और Location वाली permissions खोलिए।
+@ man pointing phone screen
+किसी torch, game, या wallpaper वाली app को, आपके SMS पढ़ने की permission क्यों चाहिए? ऐसी permission तुरंत बंद कीजिए। और app की ज़रूरत न हो, तो उसे uninstall कर दीजिए।
+
+# जाँच तीन: दो छुपी हुई settings
+@ phone accessibility settings
+ठग की app अक्सर दो जगह छुपती है। पहली, Accessibility। Settings में Accessibility खोलिए, और Installed apps, या Downloaded apps वाला हिस्सा देखिए।
+@ phone screen warning
+Accessibility की इजाज़त मिलने पर, app आपकी screen पढ़ सकती है, और आपकी जगह buttons दबा सकती है। यहाँ कोई अनजान app चालू हो, तो उसे तुरंत बंद कीजिए।
+@ phone security settings menu
+दूसरी जगह, Device admin apps। ये अक्सर Security, या Security and privacy के अंदर, Other security settings में मिलता है।
+@ phone uninstall app hand
+यहाँ Find My Device जैसी जानी पहचानी चीज़ ठीक है। कोई अनजान app हो, तो पहले उसका admin वाला switch बंद कीजिए, तभी वो uninstall होगी।
+
+# जाँच चार: Call forwarding
+@ phone dialer screen calls
+ये जाँच बहुत लोग भूल जाते हैं। अगर ठग ने आपकी calls अपने number पर forward करवा लीं, तो bank का OTP वाला call भी, उसके पास पहुँच सकता है।
+@ phone call settings menu
+Phone की dialer app खोलिए। ऊपर तीन dots पर tap करके Settings में जाइए। वहाँ Calling accounts, Supplementary services, या More settings में, Call forwarding मिलेगा।
+@ man reading phone screen
+देखिए, कि Always forward, When busy, या When unanswered में, कोई अनजान number तो नहीं लिखा। मिले, तो उसे Disable, यानी बंद कर दीजिए।
+@ man refusing phone call
+और कभी भी, किसी courier या customer care वाले के कहने पर, कोई code dial मत कीजिए। Department of Telecommunications ने जनवरी, दो हज़ार चौबीस में, star चार शून्य एक hash वाले ऐसे scam पर चेतावनी दी थी।
+
+# जाँच पाँच: Google और WhatsApp में कौन login है
+@ laptop google account security
+अब अपना Google account देखिए। Browser में myaccount dot google dot com खोलिए, Security में जाइए, और Your devices वाली list देखिए।
+@ phone list devices screen
+कोई अनजान phone या computer दिखे, तो उसे वहीं से Sign out कीजिए, और तुरंत password बदलिए। Google का Security Checkup भी इसी जगह से चलता है।
+@ phone whatsapp settings
+WhatsApp में, Settings में Linked devices खोलिए। अगर कोई computer या browser दिखे, जो आपका नहीं है, तो उस पर tap करके Log out कीजिए।
+@ phone lock security pin
+फिर WhatsApp की Settings में Account, और Two-step verification चालू कीजिए। उसका छह अंकों वाला PIN, किसी को मत बताइए।
+
+# जाँच छह: आपके नाम पर SIM, और iPhone
+@ sim card hand close
+एक और ज़रूरी जाँच। कहीं आपके नाम पर, कोई और SIM तो नहीं चल रहा? ये सरकार के Sanchar Saathi portal पर, या उसकी app में देखा जा सकता है।
+@ laptop government website
+sancharsaathi dot gov dot in पर, अपने नाम पर लिए गए mobile connections देखने वाला option चुनिए, और OTP से login कीजिए।
+@ man surprised looking phone
+कोई number आपका नहीं है, तो उसी जगह, Not my number चुनकर report कर सकते हैं।
+@ iphone settings screen hand
+और iPhone वालों के लिए। Settings में Privacy and Security खोलिए, और Safety Check देखिए। यहाँ पता चलता है, कि किस app या व्यक्ति के पास आपकी जानकारी की इजाज़त है।
+@ iphone apple id devices
+और Settings में सबसे ऊपर अपने नाम पर tap करके, नीचे devices की list देखिए। कोई अनजान device हो, तो उसे हटाइए, और Apple account का password बदलिए।
+
+# गड़बड़ मिली? ये करिए, इसी क्रम में
+@ man calling bank phone
+पहला। अगर bank या UPI से अनजान पैसे कटे हैं, तो तुरंत अपने bank के customer care पर call करके, card और UPI block करवाइए।
+@ laptop password change screen
+दूसरा। किसी दूसरे, साफ़ phone या computer से, Gmail, bank, और social media के password बदलिए।
+@ phone factory reset screen
+तीसरा। अगर अनजान app हट ही नहीं रही, तो ज़रूरी photos और contacts का backup लेकर, phone को factory reset कीजिए। ये आख़िरी रास्ता है, क्योंकि phone का सारा data मिट जाता है।
+@ police cyber cell helpline
+और अगर पैसे गए हैं, तो बिना देर किए, एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए। जितनी जल्दी शिकायत, पैसे रुकने की उम्मीद उतनी ज़्यादा।
+
+# ये गलतियाँ मत कीजिए
+@ phone app install warning
+पहली। WhatsApp पर आई कोई APK file install करना, चाहे उसका नाम bank, शादी का card, या bill जैसा हो।
+@ man hand phone otp
+दूसरी। फ़ोन पर किसी को OTP, या screen share करने की इजाज़त देना। Bank कभी ऐसा नहीं माँगता।
+@ phone app store search
+तीसरी। Phone hack की जाँच के नाम पर, किसी अनजान app को download करना। कई बार वही app, असली ख़तरा होती है।
+
+# आगे से phone को ऐसे बचाइए
+@ phone software update screen
+पहला। Phone और apps को update रखिए। Settings में Software update, या System update देखिए। Update में अक्सर security की कमियाँ ठीक की जाती हैं।
+@ phone lock screen pin
+दूसरा। Screen lock ज़रूर लगाइए, PIN, pattern, या fingerprint। और ये PIN, अपनी जन्म तारीख़ जैसा आसान मत रखिए।
+@ phone play store app
+तीसरा। Apps सिर्फ़ Play Store, या iPhone में App Store से डालिए। Settings में Install unknown apps वाला option, किसी app के लिए चालू मत छोड़िए।
+@ laptop google account security
+चौथा। Gmail और बाक़ी ज़रूरी accounts पर, two-step verification चालू कीजिए। तब password चोरी हो जाए, फिर भी दूसरा कदम, आपके phone पर ही रुक जाता है।
+@ family elderly parents home
+और पाँचवाँ। घर के बड़ों के phone की भी, महीने में एक बार ये जाँच कर दीजिए। ठग अक्सर उन्हीं को निशाना बनाते हैं।
+@ woman checking phone home
+एक छोटा सा उदाहरण। Sunita जी के phone में, एक wallpaper वाली app को, Accessibility की इजाज़त मिली हुई थी। उनके बेटे ने ये दस मिनट वाली जाँच की, और वो app वहीं पकड़ी गई।
+
+# Recap, और अगली video
+@ notebook checklist pen
+Recap। Play Protect चालू रखिए। अनजान apps और उनकी permissions हटाइए। Accessibility और Device admin में झाँकिए। Call forwarding बंद है, ये पक्का कीजिए। Google और WhatsApp के linked devices देखिए। और Sanchar Saathi पर, अपने नाम के SIM।
+@ people watching phone comment
+Comment में बताइए, इन आठ में से कौन सी जाँच, आपने आज पहली बार की? और कुछ अजीब मिला, तो वो भी लिखिए।
+@ young man smiling subscribe
+ऐसी काम की जानकारी के लिए channel subscribe कीजिए। अगली video में, रोज़ की एक और digital परेशानी का पूरा हल। कल शाम छह बजे मिलते हैं।
