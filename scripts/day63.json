@@ -1,0 +1,40 @@
+{
+ "day": "day63",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "phone login screen hand",
+ "thumb_query": "worried indian man looking at laptop login screen close up",
+ "publish_long": "2026-12-26T18:00:00+05:30",
+ "publish_short": "2026-12-26T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "1 OTP बताया, ₹9.6 लाख गए: SIM वाला Call #shorts",
+   "description": "PTI (12 दिसंबर 2026, ThePrint पर प्रकाशित) की ख़बर के मुताबिक़ Delhi के एक व्यक्ति को mobile और SIM service में मदद के बहाने call आया; उन्होंने OTP बताया, जिससे SIM swap / e-SIM activation करके उनकी banking तक पहुँच बनाई गई और करीब ₹9.6 लाख के fraudulent transactions हुए। South District के Cyber Police Station ने तीन लोगों को गिरफ़्तार किया है।\nबचाव: OTP किसी को न बताएँ, चाहे call telecom company या bank के नाम से हो। Phone में अचानक network/SIM बंद हो जाए तो तुरंत अपनी SIM company और bank को बताएँ। ठगी हो तो तुरंत 1930 या cybercrime.gov.in।\n\nSource: ThePrint / PTI, \"3 held in Rs 9.6 lakh cyber fraud case involving e-SIM activation in Delhi\" (12 Dec 2026).\n\n#shorts #SIMSwap #eSIMFraud #CyberSafety #AIHindi",
+   "publish": "2026-12-26T22:30:00+05:30"
+  }
+ ],
+ "title": "Gmail Password भूल गए? Account वापस पाने के 7 तरीके (2026)",
+ "short_title": "Gmail Password भूल गए? पुराना Phone मत फेंकिए #shorts",
+ "thumb": [
+  "Password भूल गए?",
+  "Gmail वापस"
+ ],
+ "description": "Gmail का password भूल गए हैं तो accounts.google.com/signin/recovery (या sign in page पर Forgot password?) से शुरू करें: recovery number या email पर code लें, number बंद हो तो Try another way चुनें, और कोई सवाल skip न करें — Google के मुताबिक़ ग़लत अंदाज़े से recovery ख़त्म नहीं होती।\nसबसे ज़रूरी: recovery उसी phone/computer, उसी browser और घर/office जैसी जानी-पहचानी जगह से करें जहाँ आप अक्सर sign in करते थे; email ही भूल गए हों तो Forgot email? चुनें। Google phone पर sign in में मदद नहीं करता, इसलिए किसी 'Gmail customer care number' पर call न करें।\n\nइस video में: account क्यों अटकता है, Forgot password और Try another way, सही device और जगह वाली trick, Find my email, security hold वाली देरी (कुछ घंटे से कई दिन), password बदलने के बाद sign out क्यों होते हैं, hack होने पर क्या करें, और Recovery phone, Recovery email और Recovery contacts आज ही कैसे जोड़ें।\n(अलग-अलग phone में menu के नाम अलग होते हैं; न मिले तो Settings के search में ढूँढिए।)\n\nChapters:\n{chapters}\n\nSources: Google Account Help — \"Tips to complete account recovery steps\", \"How to recover your Google Account or Gmail\", \"Why your account recovery request is delayed\", \"Change or reset your password\", \"Set up recovery options\", \"Add, manage & use recovery contacts\" (support.google.com, दिसंबर 2026 में देखे गए)।\n\nComment में बताइए: आपके Google account में recovery number चालू है या नहीं?\n\n#GmailPassword #GoogleAccountRecovery #GmailRecovery #AndroidTips #AIHindi",
+ "short_description": "Gmail password भूल गए? Google की tips के मुताबिक़ recovery उसी phone/computer से करें जिस पर आप अक्सर sign in करते थे, वही browser और घर/office जैसी जानी-पहचानी जगह से; और कोई सवाल skip न करें। पूरा तरीका आज शाम 6 बजे की video में।\n\nSource: Google Account Help, \"Tips to complete account recovery steps\".\n\n#shorts #GmailPassword #GoogleAccount #AIHindi",
+ "tags": [
+  "gmail ka password bhul gaye to kya kare",
+  "gmail password bhul gaye",
+  "gmail password recovery",
+  "google account recovery",
+  "forgot gmail password",
+  "gmail account recover kaise kare",
+  "gmail id bhul gaye",
+  "forgot email google",
+  "google account recovery without phone number",
+  "try another way google",
+  "recovery email kaise add kare",
+  "google recovery contacts",
+  "gmail password reset 2026",
+  "AI Hindi"
+ ]
+}

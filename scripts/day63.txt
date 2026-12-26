@@ -1,0 +1,120 @@
+# Gmail का password भूल गए? Account वापस ऐसे मिलेगा
+@ worried man phone login screen
+Gmail का password भूल गए हैं? घबराइए मत। Google का अपना account recovery page है, और ज़्यादातर लोग, सही तरीके से, उसी से अपना account वापस पा लेते हैं।
+@ laptop login page hands
+आज आप जानेंगे, recovery page पर हर सवाल का सही जवाब कैसे दें, कौन से phone और कौन सी जगह से कोशिश करें, email ही भूल गए हों तो क्या करें, और वो एक गलती, जिससे account हमेशा के लिए जा सकता है।
+@ man reading phone carefully
+एक बात पहले ही। अलग अलग phone में, menu के नाम थोड़े अलग होते हैं। और Google भी समय समय पर नाम बदलता है। अगर कोई option न मिले, तो settings के search box में, उसका नाम लिखकर ढूँढिए।
+
+# Account अटकता क्यों है?
+@ man thinking confused laptop
+पहले समझिए, कि Google आपको सीधे अंदर क्यों नहीं आने देता। Google को पक्का करना होता है, कि account माँगने वाले आप ही हैं, कोई चोर नहीं।
+@ phone sim card tray
+सबसे ज़्यादा परेशानी तब होती है, जब account के साथ जुड़ा पुराना mobile number बंद हो चुका हो, या recovery email कभी डाला ही न गया हो।
+@ new phone box unboxing
+दूसरी आम वजह। नया phone, नया शहर, और नया browser। Google के लिए ये सब अनजान है, इसलिए वो ज़्यादा सवाल पूछता है।
+@ man typing password fast
+और तीसरी वजह। बार बार ग़लत password डालकर घबरा जाना, और recovery के सवाल आधे अधूरे छोड़ देना।
+
+# पहला तरीका: Forgot password
+@ phone login screen close
+Gmail या Google के sign in page पर अपना email डालिए। फिर password वाली जगह के नीचे, Forgot password पर tap कीजिए।
+@ phone otp message close
+अब Google आपसे पहचान पूछेगा। हो सकता है, वो आपके recovery mobile number पर code भेजे, या recovery email पर।
+@ two phones table notification
+अगर यही account आपके किसी दूसरे phone या tablet में पहले से चालू है, तो Google उस device पर भी पूछ सकता है, कि क्या आप ही sign in कर रहे हैं।
+@ man smiling phone relief
+Code डालिए, और नया password बनाइए। Google की सलाह है, ऐसा password चुनिए, जो आपने इस account में पहले कभी इस्तेमाल न किया हो।
+
+# Number बंद हो गया? Try another way
+@ old phone number sim
+अगर code वाला number अब आपके पास नहीं है, तो हार मत मानिए। उसी screen पर, Try another way का option देखिए।
+@ man answering questions laptop
+Google दूसरे सवाल पूछेगा। जैसे, आपको याद आख़िरी password कौन सा था। Google की help page कहती है, सबसे हाल का याद हो तो वही, नहीं तो कोई पुराना, और कुछ भी याद न हो, तो अपना सबसे अच्छा अंदाज़ा लिखिए।
+@ man typing carefully keyboard
+सबसे ज़रूरी बात। कोई सवाल skip मत कीजिए। Google के मुताबिक़, ग़लत अंदाज़े से recovery ख़त्म नहीं होती। और कोशिशों की कोई सीमा भी नहीं है।
+@ email inbox spam folder
+अगर Google कोई email भेजे, और वो inbox में न दिखे, तो spam या junk folder ज़रूर देखिए।
+
+# सही phone, सही जगह से कोशिश कीजिए
+@ man home sofa phone
+ये वो trick है, जो सबसे ज़्यादा काम आती है। Google की अपनी tips कहती हैं, recovery उसी phone, tablet या computer से कीजिए, जिस पर आप अक्सर उस account में sign in करते थे।
+@ laptop browser screen home
+Browser भी वही, जो आप रोज़ इस्तेमाल करते थे। और जगह भी जानी पहचानी, जैसे घर या office।
+@ young man cyber cafe computer
+यानी किसी दोस्त के phone से, या cyber cafe से कोशिश करने की बजाय, अपने पुराने phone को charge कीजिए, घर के Wi-Fi से जोड़िए, और वहीं से recovery शुरू कीजिए।
+@ keyboard caps lock key
+और जवाब लिखते समय, spelling और छोटे बड़े अक्षरों का ध्यान रखिए।
+
+# Email address ही भूल गए?
+@ man scratching head phone
+कई लोगों को password नहीं, अपना Gmail address ही याद नहीं रहता। इसके लिए Google का अलग रास्ता है, Find my email, यानी username recovery।
+@ phone contacts list number
+Sign in page पर, Forgot email पर tap कीजिए। Google आपसे वो mobile number या recovery email माँगेगा, जो account से जुड़ा था, और account पर लिखा पूरा नाम।
+@ phone screen list accounts
+पहचान पक्की होने पर, Google उन usernames की list दिखाता है, जो आपकी जानकारी से मेल खाते हैं।
+@ old phone gallery screenshot
+एक छोटा सा तरीका और। पुराने phone की Settings में, Google या Accounts वाले हिस्से में, अक्सर आपका email लिखा मिल जाता है।
+
+# Recovery में देर क्यों लगती है?
+@ clock waiting man sofa
+कभी कभी Google तुरंत account नहीं खोलता, और कहता है, इंतज़ार कीजिए। ये कोई गड़बड़ नहीं, बल्कि security hold है।
+@ security lock screen phone
+Google के मुताबिक़, ये देरी कुछ घंटों से लेकर कई दिनों तक हो सकती है। अगर request में कुछ अलग दिखे, या 2-Step Verification चालू हो, तो देर और लंबी हो सकती है।
+@ man calm reading phone
+इस बीच, अगर किसी ऐसे device पर आप अभी भी signed in हैं, तो वहीं से recovery फिर से कीजिए। Google कहता है, इससे account जल्दी मिल सकता है।
+@ message notification phone screen
+और अगर Google कहे, कि वो पक्का नहीं कर पाया कि account आपका है, तो कुछ दिन बाद फिर कोशिश कीजिए।
+
+# ये गलतियाँ बिल्कुल मत कीजिए
+@ phone call unknown number
+सबसे बड़ी गलती। Internet पर Gmail customer care number ढूँढकर call करना। Google की help page साफ़ कहती है, Google phone पर sign in में मदद नहीं करता।
+@ man shocked phone call
+ऐसे नक़ली numbers पर बैठे लोग, आपसे OTP माँगेंगे, या कोई app download करवाएँगे, और फिर आपका account और bank दोनों ख़तरे में होंगे।
+@ phone otp warning screen
+Google ये भी कहता है, कि वो कभी email, call या message पर, आपका password या verification code नहीं माँगता। ये सिर्फ़ accounts dot google dot com पर ही डालिए।
+@ man deleting app phone
+दूसरी गलती। Password तोड़ने का दावा करने वाली apps या websites। इनसे account नहीं, उल्टा आपकी बची जानकारी भी चली जाती है।
+
+# नया password बनाने के बाद क्या होगा?
+@ man changing password phone
+नया password बनाते ही, एक बात चौंका सकती है। Google की help page के मुताबिक़, password बदलने पर आप लगभग हर device से sign out हो जाते हैं।
+@ tablet tv laptop home
+सिर्फ़ वो device बचते हैं, जिनसे आपने अभी पहचान पक्की की, कुछ apps जिन्हें आपने पहले से इजाज़त दी है, और घर के कुछ जुड़े हुए devices।
+@ phone youtube app open
+इसलिए घबराइए मत, अगर दूसरे phone पर YouTube, Gmail या Play Store, फिर से password माँगें। ये security के लिए है।
+@ notebook password hidden
+नया password ऐसा रखिए, जो लंबा हो, और आपका नाम, जन्मदिन या mobile number न हो। और उसे किसी के साथ share मत कीजिए, घर वालों के साथ भी नहीं।
+@ phone keyboard typing slowly
+एक छोटा सा उदाहरण। Ramesh जी ने नया password बनाया, और उसी दिन अपने बेटे के phone पर भी login कर दिया। अगले हफ़्ते वो phone बिक गया, और account उसमें खुला रह गया। इसलिए दूसरे के phone पर login करें, तो बाद में sign out ज़रूर कीजिए।
+
+# Account hack हुआ हो तो?
+@ hacker hoodie laptop dark
+अगर password आपने नहीं भूला, बल्कि किसी ने बदल दिया है, तो भी रास्ता वही recovery page है। Google के पास hacked account के लिए अलग steps हैं।
+@ phone security settings screen
+अंदर पहुँचते ही, Security वाले हिस्से में, recent security activity और Your devices देखिए। जो device आपका नहीं है, उसे sign out कीजिए।
+@ bank building entrance
+अगर उस email से bank, UPI या दूसरी जगह पैसों का नुकसान हुआ है, तो तुरंत bank को बताइए, और एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए।
+
+# आज ही ये तीन काम कर लीजिए
+@ phone settings google account
+Account वापस मिल गया, तो अगली बार के लिए तैयारी कीजिए। Phone की Settings में Google, फिर Manage your Google Account, फिर Security and sign-in।
+@ phone number typing screen
+पहला। Recovery phone में अपना चालू number डालिए। दूसरा। Recovery email में, अपना कोई दूसरा email डालिए, जो आप सच में खोलते हैं।
+@ family members phones together
+तीसरा, नया option। Recovery contacts। यहाँ आप घर के किसी भरोसेमंद सदस्य का Google account जोड़ सकते हैं। Account अटकने पर, Google एक number दिखाता है, और वो सदस्य अपने phone पर वही number चुनकर, आपकी पहचान पक्की करता है।
+@ man reading phone calm
+ये option हर account में अभी न दिखे, तो चिंता मत कीजिए। और याद रखिए, recovery info बदलने के बाद, उसे पूरी तरह लागू होने में सात दिन तक लग सकते हैं।
+
+# Recap, और आपकी बारी
+@ notebook checklist pen
+तो याद रखिए। Forgot password से शुरू कीजिए। Number न हो, तो Try another way। कोई सवाल skip मत कीजिए।
+@ man home laptop smiling
+पुराने phone, घर के Wi-Fi और रोज़ वाले browser से कोशिश कीजिए। Email भूले हों, तो Forgot email।
+@ phone call blocked warning
+और किसी Gmail customer care number पर, कभी call मत कीजिए।
+
+@ people watching phone comment
+Comment में बताइए, आपके Google account में recovery number चालू है या नहीं? आज ही check कीजिए।
+@ young man smiling subscribe
+ऐसी काम की videos के लिए AI Hindi subscribe कीजिए। अगली video में बताएँगे, WhatsApp chat backup Google Drive पर कैसे रखें, ताकि phone बदलने पर कुछ न खोए।

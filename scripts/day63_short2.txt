@@ -1,0 +1,9 @@
+# SIM की मदद वाला call
+@ man phone call worried
+एक call आया, SIM और mobile service में मदद के नाम पर। बस एक OTP बताया, और करीब साढ़े नौ लाख रुपये चले गए।
+# असली मामला
+@ police station cyber office
+PTI की बारह दिसंबर की ख़बर के मुताबिक़, Delhi के एक व्यक्ति के साथ यही हुआ। Police के अनुसार, उस OTP से SIM swap या e-SIM चालू करके, उनकी banking तक पहुँच बनाई गई। तीन लोग गिरफ़्तार हुए हैं।
+# बचाव
+@ phone no signal screen
+OTP किसी को मत बताइए, चाहे call कंपनी के नाम से हो। और phone में अचानक network चला जाए, तो तुरंत अपनी SIM company और bank को बताइए। ठगी हो, तो एक नौ तीन शून्य।
