@@ -15,6 +15,22 @@
 ## Weekly reviews
 (add newest at the top: date, top 3 videos by engaged views and watch time, what to repeat, what to stop)
 
+### 27 Dec 2026 (Sunday) — first analytics since quality mode (vidIQ free credits: 150, 10 used for the 2 reports, 140 left)
+- Tech channel (UCHPMy7nkBRjsxoboR8I2L9Q): 2 subscribers (unchanged), 1,644 views, 206 videos (20 Dec: 1,415 views, 185 videos) → about 230 views in 7 days.
+- top_videos, 29 Nov – 26 Dec (views / engaged views / watch minutes / avg view % / subs gained):
+  1. day56 Short "Fast Charger है, फिर भी Slow Charging? ये Switch देखिए": 146 / 47 / 14 min / 47% / 0
+  2. long video SkphzKBOOxw (not in our release lists, title unknown): 43 / 33 / 173 min / 48% / 0 — the only video with real watch time
+  3. day61 Short "PAN Aadhaar link है या नहीं? बिना Login 1 मिनट में": 41 / 12 / 4 min / 69% / 0
+  Also long videos day31 (AI mock interview, 15 min watched) and day51 (Google Storage Full, 14 min watched).
+- shorts_vs_longform_split, 27 Dec 2025 – 26 Dec 2026: Shorts 1,449 views, 332 engaged, 112 watch minutes, avg 16 s;
+  long-form 169 views, 115 engaged, 418 watch minutes (about 7 hours of the 4,000 needed), avg 3 min 36 s.
+- Repeat: Shorts that answer ONE searched problem with a check you can do right now (charging switch, PAN-Aadhaar status in 1 minute) —
+  they get the views and the best hold (47–69%). Government-document how-tos (PAN, Aadhaar) and charging/storage problems work; keep them.
+- Repeat: long videos keep about half the viewers who start them (48%), so search-first long videos are the way to watch hours; keep 10–12 min.
+- Stop: Shorts that only tell a news case without a check the viewer can do themselves (scam-news Shorts are not in the top list); every
+  scam Short must end with one concrete step to try now. Still 0 subscribers gained: end every Short and long video with one clear reason to subscribe.
+- Next review: 3 Jan 2027 (140 credits left, renews 25 Jan 2027).
+
 ### 20 Dec 2026 (Sunday) — no analytics this week
 - vidIQ free credits: 0 of 150 (refill on 25 Dec 2026), so top_videos and shorts_vs_longform_split were NOT pulled (never buy credits).
 - Free channel list only: tech channel (UCHPMy7nkBRjsxoboR8I2L9Q) 2 subscribers, 1,415 views, 185 videos (13 Dec: 2 subscribers, about 1,300 views, 164 videos).

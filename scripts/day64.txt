@@ -1,0 +1,107 @@
+# Aadhaar में mobile number बदलना है? घर से भी हो सकता है
+@ man holding phone worried
+आपका पुराना mobile number बंद हो गया, और Aadhaar का OTP अब भी उसी पुराने number पर जाता है? तो ये video आपके लिए है।
+@ phone app screen hand
+अच्छी ख़बर ये है, कि अब कई लोग Aadhaar में अपना mobile number घर बैठे, UIDAI के नए Aadhaar app से बदल सकते हैं। और जिनके लिए app से नहीं होगा, उनके लिए Aadhaar centre का पक्का रास्ता है।
+@ man reading phone carefully
+आज आप जानेंगे, पहले ये कैसे पता करें कि कौन सा number जुड़ा है, app से number कैसे बदलें, fee कितनी है, कितने दिन लगते हैं, और वो गलतियाँ, जिनसे पैसे और समय दोनों जा सकते हैं।
+@ phone settings menu scroll
+एक बात पहले ही। App और website के menu के नाम, समय के साथ थोड़े बदल सकते हैं। और अलग अलग phone में screen भी थोड़ी अलग दिखती है। अगर कोई option न मिले, तो app के Services वाले हिस्से में ध्यान से देखिए।
+
+# पहले जाँचिए, कौन सा number जुड़ा है
+@ laptop website form typing
+बहुत से लोगों को याद ही नहीं होता, कि Aadhaar में कौन सा number दिया था। इसके लिए UIDAI की website, myaadhaar dot uidai dot gov dot in पर, Verify Email या Mobile Number का option है।
+@ phone otp message close
+वहाँ अपना Aadhaar number और जो mobile number आपको लगता है, वो डालिए। UIDAI के मुताबिक़, अगर वही number जुड़ा है, तो screen पर लिखा आता है, कि ये number पहले से verified है। इस जाँच की कोई fee नहीं है।
+@ man thinking confused laptop
+और अगर number याद ही नहीं, तो उसी portal पर Verify Aadhaar वाला option, जुड़े हुए number के आख़िरी तीन अंक दिखा देता है। इससे अंदाज़ा लग जाता है, कि कौन सी SIM ढूँढनी है।
+
+# कब घर से होगा, और कब centre जाना पड़ेगा
+@ two sim cards hand
+अब सबसे ज़रूरी सवाल। App से number तभी बदलेगा, जब आपका पुराना जुड़ा हुआ number, अभी भी आपके पास हो, या कम से कम वो number, जिससे आप app में login कर सकें।
+@ old phone drawer hand
+अगर पुराना number पूरी तरह बंद हो चुका है, और उस पर OTP आ ही नहीं सकता, तो app से काम नहीं होगा। तब Aadhaar centre जाना पड़ेगा।
+@ village man phone call
+और अगर आपके Aadhaar में आज तक कोई mobile number जुड़ा ही नहीं, तो पहली बार number जोड़ने के लिए भी, centre ही रास्ता है।
+@ woman phone selfie camera
+एक बात और। App में आपकी पहचान, face authentication से होती है। यानी phone का camera, आपका चेहरा देखकर, पक्का करता है कि Aadhaar आपका ही है।
+
+# तरीका एक: Aadhaar app तैयार कीजिए
+@ phone app store download
+सबसे पहले, Play Store या App Store से, UIDAI का Aadhaar app download कीजिए। ध्यान रखिए, app UIDAI का ही हो। नाम मिलते जुलते नक़ली apps से दूर रहिए।
+@ phone typing numbers screen
+App खोलिए, बारह अंकों का अपना Aadhaar number डालिए, और शर्तें पढ़कर आगे बढ़िए।
+@ man face phone camera light
+अब face authentication होगा। अच्छी रोशनी में बैठिए, चश्मा या mask हटा दीजिए, और phone को चेहरे के सामने सीधा रखिए।
+@ phone pin code screen
+इसके बाद app आपसे छह अंकों का एक PIN बनवाता है। ये PIN किसी को मत बताइए, क्योंकि इसी से app खुलता है।
+
+# तरीका एक: Mobile Number Update
+@ phone app menu tap
+अब app में PIN से login कीजिए, और Services वाले हिस्से में, Mobile Number Update चुनिए।
+@ phone typing new number
+अपना नया mobile number डालिए। उस नए number पर एक OTP आएगा, उसे डालिए।
+@ two phones table notification
+अगर आपने app में उसी number से registration किया है, जो Aadhaar में पहले से जुड़ा है, तो रिपोर्ट्स के मुताबिक़, सिर्फ़ नए number का OTP काफ़ी है। पर अगर app किसी दूसरे number से चालू किया था, तो पुराने और नए, दोनों numbers के OTP देने पड़ते हैं।
+@ man face phone camera light
+आख़िर में, एक बार फिर face authentication कीजिए, और fee online भर दीजिए। कोई काग़ज़ upload नहीं करना होता।
+
+# Fee, समय, और status
+@ rupee coins counting table
+अब fee। UIDAI ने एक अक्टूबर दो हज़ार पच्चीस से, demographic update की fee बढ़ाई थी। Mobile number बदलना भी demographic update है, और इसकी fee अब पचहत्तर रुपये है।
+@ phone payment success screen
+कई रिपोर्ट्स के मुताबिक़, अगर आप centre पर biometric update, यानी उँगलियों के निशान या photo, साथ में करवा रहे हैं, तो mobile update उसी के साथ हो जाता है, अलग पैसे नहीं लगते।
+@ calendar dates wall
+Payment के बाद, आपको एक request number मिलता है। App की FAQ के हवाले से छपी रिपोर्ट्स कहती हैं, कि update होने में तीस दिन तक लग सकते हैं।
+@ phone screen list status
+App में Track My Request जैसे option से, आप status देखते रहिए। Update पूरा होने के बाद, Aadhaar के सारे OTP नए number पर आने लगेंगे।
+
+# तरीका दो: Aadhaar centre
+@ government office queue people
+जिनका पुराना number बंद है, या जिनके Aadhaar में number जुड़ा ही नहीं, वो नज़दीकी Aadhaar Seva Kendra, या Aadhaar का काम करने वाले बैंक या डाकघर के centre पर जाइए।
+@ laptop website form typing
+भीड़ से बचना हो, तो UIDAI की website पर, appointment book करने का option भी देखिए।
+@ fingerprint scanner hand office
+Centre पर कोई document नहीं चाहिए, क्योंकि आपकी पहचान उँगलियों के निशान से होती है। बस Aadhaar number और वो नया mobile number साथ ले जाइए, जो आपके पास चालू हो।
+@ receipt paper hand
+Fee वही पचहत्तर रुपये है। ज़्यादा पैसे माँगे जाएँ, तो रसीद ज़रूर माँगिए। और रसीद पर लिखा request number, यानी URN, संभालकर रखिए। उसी से status पता चलेगा।
+
+# Update के बाद ये दो काम ज़रूर कीजिए
+@ laptop website form typing
+जब app या centre से update पूरा हो जाए, तो एक बार फिर, Verify Email या Mobile Number वाले option से जाँच लीजिए, कि नया number सच में जुड़ गया है।
+@ bank counter customer talking
+दूसरा काम। Aadhaar में number बदलने से, आपके bank account का number अपने आप नहीं बदलता। Bank, UPI और बाकी services में registered mobile number अलग से रखा जाता है।
+@ man phone banking app
+इसलिए अगर bank के message भी पुराने number पर आते हैं, तो bank की branch, net banking या bank के अपने app से, वहाँ भी number अलग से update करवाइए।
+@ elderly couple phone help
+एक उदाहरण लीजिए। मान लीजिए, किसी के पापा ने दस साल पहले जो SIM ली थी, वो अब बंद है, और किसी सरकारी काम में Aadhaar का OTP माँगा जा रहा है। ऐसे में app काम नहीं आएगा, सीधे centre जाइए, और नया number उनके अपने नाम की SIM का ही दीजिए।
+
+# ये गलतियाँ मत कीजिए
+@ man phone call suspicious
+पहली गलती। Aadhaar update के नाम पर आए किसी call या message पर, अपना OTP या app का PIN मत बताइए। UIDAI का असली app आपसे ये कभी किसी और को बताने को नहीं कहता।
+@ phone link message warning
+दूसरी। WhatsApp या SMS पर आया कोई APK file, या Aadhaar update वाला link, मत खोलिए। App सिर्फ़ Play Store या App Store से लीजिए।
+@ rupee notes hand giving
+तीसरी। घर से update करवाने के नाम पर, किसी agent को ज़्यादा पैसे मत दीजिए। App में ये काम आप ख़ुद, पचहत्तर रुपये में कर सकते हैं।
+@ sim card shop counter
+और चौथी। नई SIM अपने नाम पर ही लीजिए। किसी और के नाम की SIM को Aadhaar से जोड़ेंगे, तो कल वो SIM बंद हुई, तो फिर वही परेशानी।
+
+# कब मदद लें
+@ customer support call headset
+अगर तीस दिन बाद भी number नहीं बदला, या request बार बार reject हो रही है, तो UIDAI के helpline नंबर, एक नौ चार सात, पर बात कीजिए, या नज़दीकी Aadhaar centre जाइए।
+@ police station cyber office
+और अगर Aadhaar update के नाम पर किसी ने आपके पैसे ठग लिए, तो देर मत कीजिए। तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए।
+
+# Recap
+@ notebook checklist pen
+तो याद रखिए। पहले Verify Email या Mobile से देखिए, कौन सा number जुड़ा है।
+@ phone app screen hand
+पुराना number पास है, तो UIDAI के Aadhaar app में, Services, फिर Mobile Number Update, OTP, face authentication, और पचहत्तर रुपये।
+@ government office queue people
+पुराना number बंद है, या number जुड़ा ही नहीं, तो Aadhaar centre। और OTP या PIN, किसी को कभी नहीं। Update के बाद, bank में भी number अलग से बदलवाइए।
+
+# अगली video
+@ people watching phone comment
+Comment में बताइए, आपके Aadhaar में आपका अभी वाला number जुड़ा है, या पुराना?
+@ young man smiling subscribe
+ऐसी काम की जानकारी के लिए AI Hindi subscribe कीजिए। अगली video में देखेंगे, phone में DigiLocker कैसे चलाएँ, ताकि Aadhaar, PAN और marksheet हमेशा आपके phone में रहें।
