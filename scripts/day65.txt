@@ -1,0 +1,112 @@
+# DigiLocker कैसे use करें? Aadhaar, PAN और marksheet phone में
+@ man searching documents drawer
+Bank में, college में, या traffic police के सामने, Aadhaar या PAN की कॉपी नहीं मिल रही? तो ये video आपके लिए है।
+@ phone app screen hand
+आज आप सीखेंगे, DigiLocker app में account कैसे बनाएँ, Aadhaar कैसे जोड़ें, और Aadhaar, PAN, driving licence और marksheet, कुछ ही मिनट में phone में कैसे लाएँ। ये सब free है।
+@ man reading phone carefully
+साथ में ये भी, कि कौन सा document original जितना मान्य है, और कौन सा नहीं। और वो गलतियाँ, जिनसे ठग आपका फ़ायदा उठा सकते हैं।
+@ phone settings menu scroll
+एक बात पहले ही। App के buttons के नाम, समय के साथ थोड़े बदल सकते हैं, और अलग अलग phone में screen भी थोड़ी अलग दिखती है। Option न मिले, तो app में Search वाला हिस्सा देखिए।
+
+# DigiLocker है क्या?
+@ government building india flag
+DigiLocker, भारत सरकार के Electronics और IT मंत्रालय की सेवा है। ये एक जुलाई दो हज़ार पंद्रह को, Digital India के तहत शुरू हुई थी। National e-Governance Division के एक लेख के मुताबिक़, अगस्त दो हज़ार पच्चीस तक, इस पर सत्तावन करोड़ से ज़्यादा लोग registered थे।
+@ documents folder digital tablet
+इसमें दो तरह के documents होते हैं। पहले, Issued Documents। ये वो काग़ज़ हैं, जो सीधे सरकारी विभाग या board भेजता है, जैसे UIDAI से Aadhaar, या Income Tax Department से PAN।
+@ scanner paper office
+दूसरे, Uploaded Documents। ये वो कॉपी हैं, जो आप ख़ुद scan करके डालते हैं। Wikipedia के मुताबिक़, इनके लिए हर account को एक GB जगह मिलती है, और एक file दस MB तक की हो सकती है।
+@ judge gavel documents
+अब सबसे ज़रूरी बात। IT कानून के तहत, दो हज़ार सत्रह में आए नियम, Rule nine A के मुताबिक़, Issued Documents, असली काग़ज़ के बराबर माने जाते हैं। पर जो कॉपी आपने ख़ुद upload की है, वो original के बराबर नहीं मानी जाती।
+
+# Step एक: सही app download कीजिए
+@ phone app store download
+Play Store या App Store में DigiLocker लिखिए। ध्यान से देखिए, कि app सरकार का ही हो, यानी developer में Digital India या National e-Governance Division जैसा नाम हो।
+@ phone link message warning
+मिलते जुलते नाम वाले apps, या WhatsApp पर आई कोई APK file, बिल्कुल मत खोलिए। चाहें तो app की जगह, digilocker dot gov dot in website भी चला सकते हैं।
+
+# Step दो: Account बनाइए
+@ phone typing numbers screen
+App खोलिए, और Sign up, यानी नया account बनाने वाला option चुनिए।
+@ man typing phone form
+अपना पूरा नाम, वैसा ही लिखिए, जैसा Aadhaar में है। फिर gender, mobile number, और चाहें तो email डालिए।
+@ phone pin code screen
+अब छह अंकों का एक security PIN बनाइए। यही PIN आपका password है। इसे किसी को मत बताइए, और अपनी जन्म तारीख़ जैसा आसान PIN मत रखिए।
+@ phone otp message close
+आपके mobile पर एक OTP आएगा। उसे डालिए, और submit कीजिए। आपका account बन गया।
+
+# Step तीन: Aadhaar जोड़िए
+@ man holding aadhaar card
+अभी account अधूरा है। Issued Documents पाने के लिए, Aadhaar जोड़ना ज़रूरी है।
+@ phone app menu tap
+App में Aadhaar link करने वाला option दिखेगा। उसमें अपना बारह अंकों का Aadhaar number डालिए।
+@ two phones table notification
+अब OTP उस number पर आएगा, जो आपके Aadhaar से जुड़ा है। ये आपके DigiLocker वाले number से अलग भी हो सकता है। इसलिए पहले पक्का कर लीजिए, कि Aadhaar वाली SIM आपके पास है।
+@ man thinking confused laptop
+एक बात याद रखिए। DigiLocker में आपका नाम, जन्म तारीख़ और gender, Aadhaar से मेल खाने चाहिए। मेल नहीं खाएँगे, तो verification अटक सकता है। और अगर Aadhaar वाला number ही बंद है, तो पहले Aadhaar में number update कीजिए। उसका पूरा तरीका, हमारी पिछली video में है।
+
+# Step चार: Aadhaar और PAN phone में लाइए
+@ phone search bar typing
+अब असली काम। App में नीचे की तरफ़, Search वाला icon दबाइए।
+@ phone screen list status
+Aadhaar के लिए, UIDAI, यानी Unique Identification Authority of India खोजिए, और Aadhaar चुनिए। सहमति वाले box पर tick कीजिए, Aadhaar से जुड़े number पर आया OTP डालिए, और आगे बढ़िए।
+@ man reading phone carefully
+PAN के लिए, Income Tax Department खोजिए, और PAN Verification Record चुनिए। अपना PAN number और gender डालिए, सहमति पर tick कीजिए, और Get Document दबाइए।
+@ phone documents folder screen
+कुछ ही सेकंड में, दोनों documents, Issued Documents वाले हिस्से में आ जाएँगे। वहाँ से आप उन्हें देख भी सकते हैं, और download भी कर सकते हैं।
+@ phone refresh screen finger
+अगर बाद में Aadhaar में पता या photo बदले, तो Issued Documents में उस document के पास, Refresh जैसा option दबाइए, ताकि नई जानकारी आ जाए।
+
+# Step पाँच: Driving licence और RC
+@ car dashboard driving licence
+इसी तरह Search में, अपने राज्य का transport department, या driving licence लिखिए। Licence number और जन्म तारीख़ डालिए, और Get Document दबाइए।
+@ traffic police checking driver
+गाड़ी के RC के लिए भी, registration number डालकर यही तरीका है।
+@ highway road traffic india
+दो हज़ार अठारह की ख़बरों के मुताबिक़, उस साल सड़क परिवहन मंत्रालय ने कहा था, कि DigiLocker या mParivahan app में रखे ये electronic documents, transport विभाग के certificate के बराबर माने जाएँ। फिर भी, RC या licence की photo ख़ुद upload करके मत दिखाइए। Issued वाला document ही दिखाइए।
+
+# Step छह: Marksheet और certificate
+@ student holding marksheet
+दसवीं या बारहवीं की marksheet के लिए, Search में अपने board का नाम लिखिए, जैसे CBSE, या अपने राज्य का board।
+@ student laptop typing form
+Board के हिसाब से, roll number, साल, और कभी कभी school से मिला access code माँगा जाता है। सब डालिए, और document आ जाएगा।
+@ college admission office desk
+एक उदाहरण लीजिए। मान लीजिए, किसी student की बारहवीं की marksheet, घर बदलते समय कहीं खो गई, और कल college में admission है। अगर उसका board DigiLocker पर marksheet देता है, तो वो उसी रात phone पर marksheet ला सकता है, और college को दिखा सकता है।
+@ old documents papers desk
+पर याद रखिए, हर board या university, हर साल की marksheet DigiLocker पर नहीं डालता। बहुत पुरानी marksheet न मिले, तो board या school से पूछिए।
+
+@ phone camera document scan
+जो document DigiLocker में issued रूप में नहीं है, जैसे किराए का agreement, उसकी साफ़ scan कॉपी, upload वाले हिस्से में रख सकते हैं। ये आपके काम की कॉपी है, original नहीं।
+@ phone share button screen
+और जब किसी को document भेजना हो, तो app में share वाला option इस्तेमाल कीजिए, या document download करके भेजिए। ऐसे लोगों से ही share कीजिए, जिन्हें सच में ज़रूरत है।
+
+# ये गलतियाँ मत कीजिए
+@ man phone call suspicious
+पहली गलती। DigiLocker update या KYC के नाम पर आए किसी call पर, अपना OTP या छह अंकों का PIN मत बताइए। असली सेवा आपसे फ़ोन पर PIN नहीं माँगती।
+@ rupee notes hand giving
+दूसरी। DigiLocker free है। Account बनाने या Aadhaar लाने के लिए, किसी agent को पैसे देने की ज़रूरत नहीं।
+@ phone lock screen hand
+तीसरी। Phone में screen lock ज़रूर रखिए। आपके phone में अब, आपके सबसे ज़रूरी काग़ज़ हैं।
+@ man worried phone screen
+और चौथी। किसी अनजान website पर, DigiLocker से login करने को कहा जाए, तो पहले जाँचिए, कि वो किस काम के लिए है, और कौन सी कंपनी है।
+@ cyber cafe computer public
+पाँचवीं। Cyber cafe या किसी और के computer पर DigiLocker खोला, तो काम के बाद logout ज़रूर कीजिए, और download की हुई files वहाँ से delete कीजिए।
+
+# कब मदद लें
+@ customer support call headset
+अगर document नहीं आ रहा, या नाम मेल न खाने की गड़बड़ है, तो उस document को जारी करने वाले विभाग से बात कीजिए। जैसे PAN में नाम ग़लत है, तो Income Tax के PAN सुधार वाले रास्ते से, और marksheet में गड़बड़ है, तो अपने board से। DigiLocker ख़ुद आपके document की जानकारी नहीं बदलता, वो बस विभाग से document लाता है। Aadhaar की गड़बड़ के लिए UIDAI helpline, एक नौ चार सात।
+@ police station cyber office
+और अगर DigiLocker या Aadhaar के नाम पर किसी ने पैसे ठग लिए, तो तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए।
+
+# Recap
+@ notebook checklist pen
+तो याद रखिए। सरकारी DigiLocker app, Sign up, Aadhaar जैसा नाम, छह अंकों का PIN, और फिर Aadhaar link।
+@ phone search bar typing
+फिर Search से, UIDAI से Aadhaar, Income Tax Department से PAN, transport department से licence और RC, और board से marksheet।
+@ phone documents folder screen
+Issued Documents, original के बराबर। ख़ुद upload की कॉपी, original नहीं। और PIN या OTP, किसी को कभी नहीं।
+
+# अगली video
+@ people watching phone comment
+Comment में बताइए, आपके DigiLocker में कौन कौन से documents आ गए?
+@ young man smiling subscribe
+ऐसी काम की जानकारी के लिए AI Hindi subscribe कीजिए। अगली video में देखेंगे, UPI PIN भूल जाएँ, तो नया PIN सुरक्षित तरीके से कैसे बनाएँ।

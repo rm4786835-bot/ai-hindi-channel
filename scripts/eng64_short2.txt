@@ -1,0 +1,14 @@
+# बिना चीनी की चाय
+@ tea vendor train coach
+Train में चाय वाला आया, और आपको बिना चीनी की चाय चाहिए। Tea without sugar is there? ऐसे नहीं।
+# ये एक line
+@ young man asking vendor
+दुकान हो, vendor हो, या restaurant, कुछ माँगना हो, तो Do you have से शुरू कीजिए।
+EN2: Bhaiya, do you have tea without sugar?
+# जवाब सुनिए
+@ tea vendor pouring cup
+हाँ है, तो जवाब आएगा।
+EN2: Yes, I do.
+# और याद रखिए
+@ notebook writing english phrases
+Have you tea? गलत है। हमेशा, Do you have। पूरी बातचीत आज के episode में।
