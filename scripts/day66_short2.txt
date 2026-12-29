@@ -1,0 +1,12 @@
+# WiFi password भूल गए?
+@ friends sitting phone home
+दोस्त घर आया, WiFi का password पूछ रहा है, और आपको याद नहीं? Phone ख़ुद बता देगा।
+# Android में
+@ phone wifi list screen
+Settings में WiFi खोलिए, जिस network से जुड़े हैं, उसके gear icon को दबाइए, और Share या QR code चुनिए। अपना PIN या fingerprint डालिए।
+# QR code
+@ phone qr code scan
+अब दोस्त अपने phone के camera से ये QR code scan करे, और WiFi जुड़ जाएगा। Pixel जैसे phones में, password भी नीचे लिखा दिखता है।
+# बस एक बात
+@ man holding phone thinking
+ये QR सिर्फ़ भरोसे वाले लोगों को दिखाइए, क्योंकि इसमें आपका पूरा password छिपा है।

@@ -1,0 +1,109 @@
+# WiFi connected है, पर internet नहीं चल रहा?
+@ phone wifi icon screen
+Phone में WiFi का निशान दिख रहा है, नाम के नीचे लिखा है connected, पर YouTube घूमता रहता है, और WhatsApp पर message नहीं जाता। ये video आपके लिए है।
+@ man frustrated phone sofa
+आज आप सीखेंगे, पहले दस सेकंड में कैसे पता करें कि गड़बड़ phone में है या router में, और फिर आठ तरीके, सबसे आसान से शुरू करके, जिनसे ज़्यादातर बार internet वापस आ जाता है।
+@ phone settings menu scroll
+एक बात पहले ही। Settings के नाम, हर company के phone में थोड़े अलग होते हैं। Samsung में Connections लिखा होता है, कई phones में Network and internet, या WLAN। Option न मिले, तो Settings के search में WiFi लिखिए।
+
+# पहला दस सेकंड का test: गड़बड़ कहाँ है?
+@ family phones table home
+घर में किसी और का phone, या laptop, उसी WiFi पर चलाकर देखिए।
+@ router lights blinking table
+Google की Pixel help page भी यही कहती है। अगर connected है पर internet नहीं, तो अक्सर गड़बड़ phone में नहीं, internet connection में होती है। यानी अगर बाकी सबका internet भी बंद है, तो phone की settings मत छेड़िए, सीधे router वाले step पर जाइए।
+@ man holding phone thinking
+और अगर बाकी सबका चल रहा है, सिर्फ़ आपका नहीं, तो गड़बड़ आपके phone में है। तब नीचे के तरीके एक एक करके आज़माइए।
+
+# ऐसा होता क्यों है? पाँच आम वजहें
+@ router lights blinking table
+पहली वजह, router तक तो phone जुड़ा है, पर router तक internet ही नहीं आ रहा। मसलन recharge ख़त्म, तार ढीली, या company की तरफ़ से line बंद।
+@ railway station waiting hall
+दूसरी, public WiFi, जिसमें login किए बिना internet नहीं चलता।
+@ man typing password phone
+तीसरी, phone में पुरानी network settings अटक जाना, ख़ासकर password बदलने के बाद।
+@ phone clock date screen
+चौथी, phone की तारीख़ या समय ग़लत होना।
+@ phone app icons screen
+और पाँचवीं, कोई VPN, ad blocker या नया app, जो internet का रास्ता रोक रहा हो। अब इन्हीं का इलाज, एक एक करके।
+
+# तरीका एक: Phone restart, और Airplane mode
+@ phone restart power button
+सबसे आसान काम पहले। Phone को एक बार restart कीजिए। Google की Android help page में भी, पहला सुझाव यही है।
+@ phone airplane mode icon
+फिर Airplane mode चालू कीजिए, दस सेकंड रुकिए, और बंद कर दीजिए। इससे phone का WiFi और network, दोनों नए सिरे से जुड़ते हैं। Google की page एक और जाँच बताती है। WiFi बंद करके mobile data से चलाइए। Data पर internet चल गया, तो phone ठीक है, और मुश्किल WiFi या router में है।
+
+# तरीका दो: Router को सही तरीके से restart कीजिए
+@ router power plug wall
+अगर घर में किसी का internet नहीं चल रहा, तो router का plug निकालिए। Google कहता है, router की सारी lights बंद होने दीजिए, और तीस सेकंड रुकिए।
+@ router lights blinking table
+फिर plug लगाइए, और lights वापस आने तक इंतज़ार कीजिए। Samsung की support page भी यही सलाह देती है। कई बार इसमें कुछ मिनट लगते हैं। सिर्फ़ switch दबाकर तुरंत चालू करने से, कई बार फ़र्क़ नहीं पड़ता।
+@ router cable connection back
+साथ में देखिए, कि router के पीछे वाली तार ठीक से लगी है। अगर router में internet वाली light लाल है, या बिल्कुल नहीं जल रही, तो गड़बड़ आपकी internet company की तरफ़ से हो सकती है।
+
+# तरीका तीन: Hotel, station या cafe का WiFi? Login page खोलिए
+@ railway station waiting hall
+Station, hotel, airport या cafe का free WiFi, connect होने के बाद भी तब तक नहीं चलता, जब तक आप उसका login page न खोलें।
+@ phone notification tap finger
+Google के मुताबिक़, ऐसे network पर एक sign-in वाली notification आती है। उसे दबाइए, और शर्तें मानिए। Notification न दिखे, तो browser में कोई नई website खोलकर देखिए, login page अपने आप आ सकता है।
+@ phone warning message screen
+ध्यान रहे। ऐसे public WiFi पर bank का काम, या UPI payment, मत कीजिए, और login page पर कोई ऐसी जानकारी मत डालिए, जो ज़रूरी न हो।
+
+# तरीका चार: Network भूलिए, और फिर से जोड़िए
+@ phone wifi list screen
+कई बार phone में पुराना password, या पुरानी settings अटकी रहती हैं, ख़ासकर तब, जब घर में किसी ने router का password बदला हो।
+@ finger pressing phone screen
+WiFi वाली list में अपने network को दबाकर रखिए, या उसके पास वाले gear icon को दबाइए, और Forget, यानी भूल जाओ, चुनिए। Samsung में ये Settings, Connections, WiFi में मिलता है।
+@ man typing password phone
+अब उसी network को फिर से चुनिए, और सही password डालिए। Password पक्का पता हो, तभी ये step कीजिए। Password याद नहीं, तो router के नीचे लगे sticker पर, या जिस phone में WiFi अभी चल रहा है, उसकी WiFi settings में Share या QR code वाला option देखिए।
+
+# तरीका पाँच: तारीख़ और समय automatic कीजिए
+@ phone clock date screen
+ये बात कम लोग जानते हैं। अगर phone में तारीख़ या समय ग़लत है, तो कई websites और apps, सुरक्षित connection नहीं बना पाते।
+@ phone settings menu scroll
+Google की help page के मुताबिक़, Settings, System, Date and time में जाइए, और Set time automatically चालू कीजिए। हर phone में नाम थोड़ा अलग हो सकता है।
+
+# तरीका छह: Private DNS और VPN देखिए
+@ phone settings privacy screen
+अगर आपने कभी कोई ad blocker, या VPN app डाला था, तो उसकी वजह से भी, connected पर no internet आ सकता है।
+@ phone screen list status
+Pixel जैसे phones में, Settings, Network and internet, Private DNS देखिए। Samsung में, Settings, Connections, More connection settings, Private DNS। अगर वहाँ किसी अनजान का नाम लिखा है, तो उसे Automatic, या Off कर दीजिए।
+@ phone app icons screen
+और कोई VPN app चालू है, तो उसे बंद करके देखिए। Internet आ जाए, तो समझिए, गड़बड़ उसी में थी। फिर उस app की settings देखिए, या उसे हटा दीजिए। अनजान लोगों के बताए DNS नाम, कभी ख़ुद से मत डालिए।
+
+# तरीका सात और आठ: Safe mode, और आख़िरी उपाय Network reset
+@ phone restart power button
+अगर अभी अभी कोई नया app डाला, और तब से WiFi गड़बड़ है, तो Samsung की support page Safe mode में जाँचने को कहती है।
+@ finger pressing phone screen
+Samsung में, power off वाले button को दबाकर रखिए, Safe mode लिखा आएगा, उसे दबाइए। Safe mode में बाहर से डाले apps बंद रहते हैं।
+@ man reading phone carefully
+अगर Safe mode में internet चल गया, तो हाल में डाले apps, एक एक करके हटाइए। Safe mode से निकलने के लिए phone को restart कीजिए।
+
+@ phone settings reset screen
+तरीका आठ, आख़िरी उपाय। जब कुछ काम न करे, तब ये कीजिए। Samsung में, Settings, General management, Reset, फिर Reset WiFi and Bluetooth settings। Pixel में, Settings, System, Reset options।
+@ iphone settings screen
+iPhone में, Settings, General, Transfer or Reset iPhone, Reset, फिर Reset Network Settings।
+@ man worried phone notebook
+पर ध्यान रहे। इससे सारे saved WiFi passwords मिट जाते हैं, और Bluetooth की जोड़ी हुई चीज़ें भी। Apple के मुताबिक़, iPhone में VPN और APN settings भी reset होती हैं। इसलिए पहले अपने घर का WiFi password कहीं लिख लीजिए। Photos और files पर इसका असर नहीं पड़ता।
+
+# क्या नहीं करना है, और मदद कब लें
+@ phone link message warning
+पहली गलती। Internet न चलने पर, किसी अनजान WiFi booster app, या speed बढ़ाने वाले app को download मत कीजिए।
+@ man phone call warning
+दूसरी। Internet company का customer care number, Google search में आए किसी अनजान number से मत लीजिए। Number हमेशा company के अपने app, या bill पर देखिए। ठग अक्सर नक़ली customer care बनकर, remote access वाला app डलवाते हैं।
+@ phone factory reset warning
+तीसरी। सीधे पूरा phone factory reset मत कीजिए। इससे data जाता है, और ज़्यादातर बार इसकी ज़रूरत भी नहीं होती।
+
+@ customer service desk office
+अब मदद कब लें। अगर दूसरे सारे phones एक ही WiFi पर चल रहे हैं, सारे तरीके आज़मा लिए, और सिर्फ़ आपका phone किसी भी WiFi पर internet नहीं चलाता, तो phone की company के authorised service centre जाइए।
+@ router lights blinking table
+और अगर घर के सारे devices बंद हैं, router restart से भी फ़र्क़ नहीं पड़ा, तो अपनी internet company से उनके app से complaint कीजिए।
+@ police cyber crime helpline
+और अगर ठीक कराने के नाम पर किसी ने आपसे पैसे ठग लिए, तो तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए।
+
+# Recap, और अगली video
+@ notebook checklist pen
+एक बार फिर। पहले दूसरे phone से जाँचिए। फिर phone restart और Airplane mode। Router को तीस सेकंड बंद रखिए। Public WiFi पर login page। Network forget करके फिर जोड़िए। Date and time automatic। Private DNS और VPN। Safe mode। और आख़िर में network reset।
+@ people watching phone comment
+Comment में बताइए, आपका internet किस तरीके से वापस आया? दूसरों को भी मदद मिलेगी।
+@ young man smiling subscribe
+AI Hindi subscribe कीजिए, यहाँ हर शाम phone की एक असली problem का पक्का हल मिलता है। अगली video में, Mobile data on है पर internet नहीं चल रहा, उसका पूरा इलाज।

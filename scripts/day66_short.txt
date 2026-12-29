@@ -1,0 +1,12 @@
+# WiFi connected, पर internet नहीं?
+@ phone wifi icon screen
+WiFi connected है, बाकी सबका internet चल रहा है, पर आपका नहीं? Router को मत कोसिए, पहले ये एक setting देखिए।
+# Private DNS
+@ phone settings menu scroll
+Settings में Private DNS खोजिए। Samsung में ये Connections, More connection settings में मिलती है।
+# अनजान नाम?
+@ phone screen list status
+अगर वहाँ किसी ad blocker या VPN app का अनजान नाम लिखा है, तो उसे Automatic कर दीजिए।
+# फिर देखिए
+@ man smiling phone relief
+कई बार internet उसी पल लौट आता है। बाकी सात तरीके आज शाम छह बजे की video में।

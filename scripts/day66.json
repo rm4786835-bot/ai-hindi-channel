@@ -1,0 +1,38 @@
+{
+ "day": "day66",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "phone wifi icon screen",
+ "thumb_query": "frustrated young indian man looking at phone close up",
+ "publish_long": "2026-12-29T18:00:00+05:30",
+ "publish_short": "2026-12-29T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "WiFi Password भूल गए? Phone ख़ुद बता देगा #shorts",
+   "description": "Android में: Settings → WiFi (Samsung: Connections → Wi-Fi) → जुड़े हुए network के पास gear icon → Share / QR code → PIN या fingerprint। दूसरा phone camera से QR scan करे और WiFi जुड़ जाएगा। Pixel जैसे phones में password भी साथ में दिखता है; Samsung में सिर्फ़ QR code दिखता है। ये QR सिर्फ़ भरोसे वाले लोगों को दिखाइए।\n(Menu के नाम phone की company के हिसाब से अलग हो सकते हैं।)\n\nSources: Samsung Support, \"Share your Wi-Fi password without typing it\"; Android Authority, \"How to see your Wi-Fi password on Android\".\n\n#shorts #WiFi #WiFiPassword #AndroidTips #AIHindi",
+   "publish": "2026-12-29T22:30:00+05:30"
+  }
+ ],
+ "title": "WiFi Connected पर Internet नहीं चल रहा? 8 आसान तरीके (2026)",
+ "short_title": "WiFi Connected पर Internet नहीं? ये 1 Setting देखिए #shorts",
+ "thumb": [
+  "No Internet?",
+  "8 पक्के तरीके"
+ ],
+ "description": "WiFi connected है पर internet नहीं चल रहा? पहले उसी WiFi पर दूसरा phone चलाकर देखिए: सबका बंद है तो router को plug से निकालें, lights बंद होने दें, 30 सेकंड बाद लगाएँ; सिर्फ़ आपका बंद है तो phone restart, Airplane mode 10 सेकंड, network Forget करके फिर जोड़ें।\nफिर Date and time automatic, Private DNS को Automatic/Off, VPN बंद, Safe mode जाँच, और आख़िर में Reset Wi-Fi and Bluetooth settings (Samsung: Settings → General management → Reset; iPhone: Settings → General → Transfer or Reset iPhone → Reset → Reset Network Settings)।\n\nइस video में: गड़बड़ phone में है या router में (10 सेकंड का test), पाँच आम वजहें, station/hotel WiFi का login page, Private DNS और VPN, network reset से क्या मिटता है, क्या नहीं करना (booster apps, नक़ली customer care), और मदद कब लें (ठगी हो तो 1930 / cybercrime.gov.in)।\n(Settings के नाम phone की company के हिसाब से अलग हो सकते हैं।)\n\nChapters:\n{chapters}\n\nSources: Google Android Help, \"Fix internet connection problems on Android devices\"; Google Pixel Phone Help, \"Fix Wi-Fi connection problems\"; Samsung India Support, \"What to do when Wi-Fi appears to be not connecting on your Samsung Galaxy device\"; Apple Support, \"If your iPhone or iPad won't connect to a Wi-Fi network\" (111786)।\n\nComment में बताइए: आपका internet किस तरीके से वापस आया?\n\n#WiFi #NoInternet #WiFiProblem #AndroidTips #AIHindi",
+ "short_description": "WiFi connected है, बाकी सबका internet चल रहा है, पर आपका नहीं? Settings में Private DNS खोजिए (Samsung: Settings → Connections → More connection settings → Private DNS)। वहाँ किसी अनजान ad blocker/VPN का नाम लिखा हो तो Automatic कर दीजिए। बाकी 7 तरीके आज शाम 6 बजे की video में।\n\nSources: Google Pixel Phone Help, \"Fix Wi-Fi connection problems\"; AirDroid, \"What is Private DNS on Android\" (Samsung path).\n\n#shorts #WiFi #NoInternet #PrivateDNS #AIHindi",
+ "tags": [
+  "wifi connected but no internet",
+  "wifi connected hai par internet nahi chal raha",
+  "wifi no internet problem",
+  "wifi connected no internet android",
+  "wifi chal nahi raha kya kare",
+  "wifi problem solution hindi",
+  "connected without internet",
+  "wifi internet not working",
+  "private dns setting",
+  "reset network settings",
+  "wifi problem 2026",
+  "AI Hindi"
+ ]
+}
