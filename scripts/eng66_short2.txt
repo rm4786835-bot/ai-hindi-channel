@@ -1,0 +1,14 @@
+# Spot the mistake
+@ office canteen lunch people
+Did you ate lunch? इस छोटे से सवाल में एक ग़लती है। पकड़िए।
+# जवाब
+@ notebook writing english phrases
+सवाल में did आ गया, तो verb वापस पहले रूप में। Ate नहीं, eat।
+EN: Did you eat lunch?
+# ना में भी यही
+@ young man shaking head smiling
+ना बोलना हो, तो भी यही नियम। I didn't went नहीं, I didn't go।
+EN2: No, I didn't go.
+# याद रखने का तरीका
+@ young woman smiling cafe
+एक sentence में past एक ही बार। Did ने past ले लिया, तो verb आराम करेगा।

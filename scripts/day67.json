@@ -1,0 +1,38 @@
+{
+ "day": "day67",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "phone gallery photos scroll",
+ "thumb_query": "worried young indian woman looking at phone close up",
+ "publish_long": "2026-12-30T18:00:00+05:30",
+ "publish_short": "2026-12-30T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "Backup है तो Photo Delete कर दूँ? रुकिए #shorts",
+   "description": "Google Photos में backup चालू हो और आप वहाँ photo delete करें, तो वो उसी account वाले हर synced device से भी हट जाती है। सिर्फ़ phone की जगह खाली करनी है तो Free up space इस्तेमाल करें, या photo चुनकर More → Delete from device दबाएँ: phone वाली copy हटेगी, backup बचा रहेगा।\n(Menu के नाम app version के हिसाब से थोड़े अलग हो सकते हैं।)\n\nSource: Google Photos Help, \"Delete photos & videos\".\n\n#shorts #GooglePhotos #PhoneStorage #AndroidTips #AIHindi",
+   "publish": "2026-12-30T22:30:00+05:30"
+  }
+ ],
+ "title": "Delete हुई Photos वापस कैसे लाएँ? 7 तरीके, 30 दिन के अंदर (2026)",
+ "short_title": "Google Photos में अब सिर्फ़ 30 दिन! Trash यहाँ है #shorts",
+ "thumb": [
+  "Photo वापस",
+  "30 दिन के अंदर"
+ ],
+ "description": "Delete हुई photo वापस लाने के लिए सबसे पहले phone की Gallery का Trash देखें (Samsung: Gallery → Menu ☰ → Trash → photo दबाकर रखें → Restore), फिर Google Photos में Collections → Trash → Restore। iPhone में: Photos → Collections → Utilities → Recently Deleted → Face ID से खोलें → Select → More → Recover।\nज़्यादातर जगह photos सिर्फ़ 30 दिन तक वापस आती हैं: Google Photos ने सितंबर 2026 में Trash का समय 60 से घटाकर 30 दिन कर दिया है।\n\nइस video में: photo गुम होने की 4 वजहें, Gallery Trash, Google Photos Trash, Archive / Locked Folder / दूसरा Gmail account / On this device, iPhone Recently Deleted, OneDrive Recycle bin (Samsung Cloud sync), WhatsApp Images folder, Google Photos में delete बनाम Free up space / Delete from device, क्या नहीं करना (cleaner apps, 100% recovery वाले वादे, OTP माँगने वाले), और आगे के लिए Backup कैसे चालू रखें। ठगी हो तो 1930 / cybercrime.gov.in।\n(Menu के नाम phone की company और app version के हिसाब से अलग हो सकते हैं।)\n\nChapters:\n{chapters}\n\nSources: Google Photos Help, \"Restore recently deleted photos & videos\", \"Delete photos & videos\" और \"Find lost photos & videos\"; 9to5Google, \"Google Photos trash bin now deletes media after 30 days, down from 60 days\" (8 Sep 2026); Samsung Support, \"Use the Trash feature of the Gallery app on your Samsung Galaxy device\"; Apple Support, \"Delete photos on your iPhone or iPad\" (104967); Microsoft Support, \"Restore deleted files or folders in OneDrive\".\n\nComment में बताइए: आपकी photo किस तरीके से वापस आई?\n\n#DeletedPhotos #GooglePhotos #PhotoRecovery #AndroidTips #AIHindi",
+ "short_description": "Google Photos में delete की गई photo अब 30 दिन तक ही Trash में रहती है (सितंबर 2026 से पहले 60 दिन थी)। वापस लाने के लिए: Google Photos → Collections → Trash → photo दबाकर रखें → Restore। बाकी 6 तरीके आज शाम 6 बजे की video में।\n\nSources: Google Photos Help, \"Restore recently deleted photos & videos\"; 9to5Google (8 Sep 2026).\n\n#shorts #GooglePhotos #DeletedPhotos #PhotoRecovery #AIHindi",
+ "tags": [
+  "delete photo wapas kaise laye",
+  "deleted photos recovery",
+  "delete hui photo kaise wapas laye",
+  "google photos trash",
+  "recover deleted photos android",
+  "recently deleted photos iphone",
+  "samsung gallery trash",
+  "google photos 30 days trash",
+  "photo recovery hindi",
+  "deleted video wapas kaise laye",
+  "whatsapp photo wapas kaise laye",
+  "AI Hindi"
+ ]
+}

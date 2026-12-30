@@ -1,0 +1,12 @@
+# Backup है, तो delete कर दूँ?
+@ man holding phone thinking
+Phone में जगह कम है, तो Google Photos से photo delete कर दी? Backup भी साथ में गया।
+# Google क्या कहता है
+@ phone photos app library
+Google के मुताबिक़, backup चालू हो, तो Google Photos में delete की गई photo, उसी account वाले हर phone, computer, और backup से हट जाती है।
+# सही तरीका
+@ phone storage full warning
+जगह चाहिए, तो Free up space दबाइए, या photo चुनकर More, फिर Delete from device। इससे सिर्फ़ phone वाली copy हटती है, backup बचा रहता है।
+# फ़र्क़ याद रखिए
+@ phone backup cloud upload
+Delete मतलब हर जगह से। Free up space मतलब सिर्फ़ phone से। एक शब्द का फ़र्क़, और सारी यादें बच गईं।

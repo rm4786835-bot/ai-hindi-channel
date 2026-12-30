@@ -1,0 +1,120 @@
+# Delete हुई Photos वापस कैसे लाएँ?
+@ phone gallery photos scroll
+ग़लती से photo delete हो गई? घबराइए मत। ज़्यादातर phones में delete की हुई photo तुरंत नहीं मिटती, वो कुछ दिन एक छुपे हुए folder में रहती है।
+@ man worried looking phone
+आज आप सीखेंगे, वो folder कहाँ है, और सात तरीके, सबसे आसान से शुरू करके, जिनसे delete हुई photos और videos वापस आ सकती हैं। Android में भी, और iPhone में भी।
+@ phone settings menu scroll
+एक बात पहले ही। Menu के नाम हर company के phone में थोड़े अलग होते हैं। कहीं Trash लिखा होता है, कहीं Recycle bin, और कहीं Recently deleted। मतलब एक ही है।
+
+@ calendar pages turning
+और सबसे ज़रूरी बात, घड़ी चल रही है। ज़्यादातर जगह, delete की हुई photo सिर्फ़ तीस दिन तक वापस आ सकती है।
+@ phone app icons screen
+Google Photos में पहले ये समय साठ दिन था। पर सितंबर दो हज़ार छब्बीस में Google ने इसे घटाकर तीस दिन कर दिया। Google की अपनी help page पर अब यही लिखा है।
+@ man holding phone thinking
+यानी अगर आपने आज photo delete की है, तो आज ही ढूँढिए। देर करेंगे, तो वो हमेशा के लिए मिट सकती है।
+
+# Photo गई कहाँ? चार आम वजहें
+@ phone trash icon screen
+पहली वजह, photo सच में delete हुई, और Trash में पड़ी है।
+@ phone gallery albums screen
+दूसरी, photo delete नहीं हुई, बस छुप गई है। जैसे Archive या Locked Folder में।
+@ man typing email phone
+तीसरी, आप Google Photos में किसी दूसरे account से login हैं, इसलिए photos दिख ही नहीं रहीं।
+@ friends sharing photos phone
+और चौथी, photo WhatsApp से आई थी, और WhatsApp के folder में ही रह गई। अब इन चारों का इलाज, एक एक करके।
+
+# तरीका एक: Gallery का Trash देखिए
+@ phone gallery app open
+सबसे पहले अपने phone की Gallery खोलिए। Samsung में, Gallery खोलकर नीचे तीन लकीरों वाला Menu दबाइए, फिर Trash।
+@ phone photos grid select
+जो photo चाहिए, उसे दबाकर रखिए, और नीचे Restore दबा दीजिए। सब वापस चाहिए, तो ऊपर All चुनिए, फिर Restore all। Samsung की support page के मुताबिक़, यहाँ photos तीस दिन तक रहती हैं।
+@ phone gallery albums screen
+Redmi, Vivo, Oppo, Realme जैसे phones की Gallery में भी, Albums के अंदर, या सबसे नीचे, Recently deleted या Trash नाम का album होता है। उसे खोलिए, photo चुनिए, और Restore।
+@ man smiling phone relief
+ज़्यादातर लोगों की photo, पहले तरीके से ही मिल जाती है। अगर यहाँ Trash या Recently deleted का album ही न दिखे, तो Gallery की Settings खोलकर देखिए, कि Trash का option बंद तो नहीं है। आगे के लिए उसे चालू रखिए।
+
+# तरीका दो: Google Photos का Trash
+@ phone app icons screen
+अगर आपके phone में Google Photos है, और backup चालू था, तो दूसरी जगह यही है।
+@ phone photos app library
+Google Photos खोलिए। नीचे Collections दबाइए, फिर Trash। Photo को दबाकर रखिए, और नीचे Restore। Google कहता है, photo वापस आपकी library, albums, और phone की gallery में आ जाएगी।
+@ laptop browser photos website
+Computer पर भी देख सकते हैं। Browser में photos dot google dot com slash trash खोलिए, और उसी account से login कीजिए।
+@ calendar pages turning
+शर्त बस इतनी है, कि photo को Trash में गए तीस दिन न हुए हों, और आपने Trash खाली न किया हो।
+
+# तरीका तीन: Archive, Locked Folder, और दूसरा account
+@ phone gallery albums screen
+Trash में नहीं मिली? तो हो सकता है photo delete ही न हुई हो। Google की help page ऐसी कई जगहें बताती है।
+@ phone photos app library
+Google Photos में Collections के अंदर Archive खोलिए। कई बार हम ग़लती से photo archive कर देते हैं, और वो main screen से ग़ायब हो जाती है। Photo खोलकर, तीन बिंदु वाले menu से, उसे Unarchive कर दीजिए।
+@ phone lock screen fingerprint
+फिर Locked Folder देखिए। इसमें रखी photos, बाकी जगह नहीं दिखतीं।
+@ man typing email phone
+और ऊपर अपनी profile photo दबाकर देखिए, कि आप सही Gmail account में हैं। घर में दो तीन Gmail हों, तो photos अक्सर दूसरे account में निकलती हैं।
+@ phone screen list status
+एक और जगह। Collections में On this device। Instagram या दूसरे apps की photos, अक्सर यहीं अलग folder में रहती हैं।
+
+# तरीका चार: iPhone में Recently Deleted
+@ woman holding iphone close
+iPhone वालों के लिए। Photos app खोलिए, नीचे Collections, फिर थोड़ा नीचे Utilities में, Recently Deleted।
+@ phone lock screen fingerprint
+View Album दबाइए, और Face ID या Touch ID से खोलिए। फिर Select, photo चुनिए, तीन बिंदु वाला More button, और Recover।
+@ calendar pages turning
+Apple के मुताबिक़, यहाँ भी photos तीस दिन रहती हैं, उसके बाद हमेशा के लिए मिट जाती हैं।
+
+# तरीका पाँच: Cloud का Recycle bin
+@ cloud storage laptop screen
+अगर आपकी photos किसी cloud में sync होती थीं, तो वहाँ का recycle bin भी देखिए।
+@ phone gallery settings menu
+Samsung की Gallery अब photos को Microsoft OneDrive से sync करती है। ये Gallery की Settings में Cloud sync में दिखता है।
+@ laptop browser photos website
+OneDrive में delete हुई files, personal account में तीस दिन तक वापस आ सकती हैं। onedrive dot com खोलिए, Recycle bin, file चुनिए, और Restore। ये Microsoft की support page पर लिखा है।
+
+# तरीका छह: WhatsApp वाली photos
+@ friends sharing photos phone
+अगर photo WhatsApp पर आई थी, तो सबसे आसान रास्ता, भेजने वाले से दोबारा माँग लीजिए। उनके phone में वो अक्सर अब भी होती है।
+@ phone chat app screen
+या उस chat में ऊपर नाम दबाइए, और Media देखिए। अगर chat से delete नहीं की, तो photo वहाँ मिल सकती है।
+@ phone file manager folders
+Android में Files app खोलिए, और Android, फिर media, फिर com dot whatsapp, फिर WhatsApp, Media, WhatsApp Images folder देखिए। Gallery से हटाई गई photo, कई बार यहाँ बची रहती है।
+
+# एक भूल, जो बहुत लोग करते हैं
+@ man holding phone thinking
+बहुत लोग सोचते हैं, phone में जगह कम है, तो Google Photos से photo delete कर दो, backup में तो बची रहेगी। ये ग़लत है।
+@ phone photos app library
+Google की help page के मुताबिक़, backup चालू हो, और आप Google Photos में photo delete करें, तो वो हर उस phone और computer से भी हट जाती है, जो उसी account से जुड़ा है। Backup से भी।
+@ phone storage full warning
+अगर सिर्फ़ phone की जगह खाली करनी है, तो Google Photos में Free up space का option इस्तेमाल कीजिए। ये उन्हीं photos की phone वाली copy हटाता है, जिनका backup हो चुका है। Photo आपके account में बची रहती है। एक photo के लिए, उसे चुनकर More, फिर Delete from device भी दबा सकते हैं।
+@ phone lock screen fingerprint
+और Locked Folder से delete की गई photo, Trash में जाती ही नहीं, सीधे मिट जाती है। वहाँ सोच समझकर delete कीजिए।
+@ phone gallery app open
+और एक बात Google ख़ुद लिखता है। अगर backup होने से पहले ही, आपने किसी दूसरे gallery app से photo delete कर दी, तो Google Photos उसे बचा नहीं पाएगा। इसलिए नई photos का backup होने दीजिए, फिर सफ़ाई कीजिए।
+
+# क्या नहीं करना
+@ man shaking head no
+अब कुछ ग़लतियाँ, जिनसे बचना है।
+@ phone trash icon screen
+पहली। घबराकर Trash को Empty मत कीजिए, और phone की storage साफ़ करने वाले cleaner apps मत चलाइए। ये Trash भी ख़ाली कर सकते हैं।
+@ phone app download screen
+दूसरी। जो app या दुकान, सौ प्रतिशत recovery का पक्का वादा करे, उससे सावधान रहिए। Google की अपनी page साफ़ कहती है, कि हमेशा के लिए delete हुई photos वापस नहीं लाई जा सकतीं।
+@ phone otp message screen
+और तीसरी। Recovery के नाम पर कोई आपसे OTP, password, या screen share app माँगे, तो वो ठगी हो सकती है। ऐसा हो, तो तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए।
+@ repair shop phone technician
+और अगर photo बहुत ज़रूरी है, और ऊपर के सारे तरीके फ़ेल हो गए, तो phone की company के authorised service centre से पूछिए। पर उम्मीद कम रखिए।
+
+# तरीका सात: आगे से कभी न खोएँ
+@ phone backup cloud upload
+आख़िरी तरीका, आज से ही। Google Photos में ऊपर profile photo दबाइए, फिर Photos settings, फिर Back up, और देखिए कि Backup चालू है, और सही account चुना है।
+@ phone wifi icon screen
+Back up device folders में, WhatsApp Images को भी चालू कर दीजिए, ताकि WhatsApp की photos भी बच जाएँ।
+@ family photo album smiling
+मान लीजिए किसी की शादी की सारी photos, phone ख़राब होने से चली गईं। Backup चालू हो, तो नया phone लेते ही, सब वापस। यही सबसे पक्का तरीका है।
+
+# Recap, और अगला video
+@ notebook checklist pen
+तो याद रखिए। पहले Gallery का Trash। फिर Google Photos का Trash। फिर Archive, Locked Folder, और सही account। iPhone में Recently Deleted। फिर OneDrive, और WhatsApp का folder। और सबसे ज़रूरी, तीस दिन के अंदर।
+@ people watching phone comment
+Comment में बताइए, आपकी photo किस तरीके से वापस आई? इससे दूसरों को भी मदद मिलेगी।
+@ young man smiling subscribe
+AI Hindi subscribe कीजिए, यहाँ हर शाम छह बजे, phone की एक असली problem का पूरा हल आता है। अगले video में, mobile data जल्दी ख़त्म हो जाता है? दिन भर का data बचाने के आसान तरीके।
