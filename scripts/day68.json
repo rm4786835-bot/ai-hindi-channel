@@ -1,0 +1,39 @@
+{
+ "day": "day68",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "phone mobile data icon",
+ "thumb_query": "worried young indian man looking at phone close up",
+ "publish_long": "2026-12-31T18:00:00+05:30",
+ "publish_short": "2026-12-31T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "Phone का ये Switch पीछे से कटता Data रोकता है #shorts",
+   "description": "Android में: Settings → Network & internet → Data Saver → On। Google के मुताबिक़ इससे ज़्यादातर apps background में mobile data इस्तेमाल नहीं करते। WhatsApp जैसे ज़रूरी apps को Data Saver → Unrestricted data में चालू रखें। Samsung: Settings → Connections → Data usage → Data saver। iPhone: Settings → Mobile Data → Mobile Data Options → Low Data Mode।\n(Menu के नाम phone की company और Android version के हिसाब से अलग हो सकते हैं।)\n\nSource: Google Pixel Phone Help, \"Use less mobile data with Data Saver\"; Apple Support (Low Data Mode).\n\n#shorts #DataSaver #MobileData #AndroidTips #AIHindi",
+   "publish": "2026-12-31T22:30:00+05:30"
+  }
+ ],
+ "title": "Mobile Data जल्दी ख़त्म हो जाता है? Data बचाने के 8 तरीके (2026)",
+ "short_title": "Data जल्दी ख़त्म? WhatsApp की ये Setting बदलिए #shorts",
+ "thumb": [
+  "Data ख़त्म?",
+  "8 तरीके"
+ ],
+ "description": "Mobile data जल्दी ख़त्म होता है तो पहले देखें कौन सा app data खा रहा है: Android में Settings → Network & internet → SIMs → App data usage (Samsung: Settings → Connections → Data usage → Mobile data usage; iPhone: Settings → Mobile Data)।\nफिर Data Saver चालू करें (Settings → Network & internet → Data Saver; iPhone में Low Data Mode), YouTube में Settings → Video quality preferences → On mobile networks → Data saver, और WhatsApp में Settings → Storage and data → Media auto-download → When using mobile data से सब हटाएँ।\n\nइस video में: data कहाँ जाता है (4 वजहें), App data usage से जाँच, Data Saver / Low Data Mode, YouTube और Instagram की data saver setting, WhatsApp auto-download और Use less data for calls, Play Store auto-update सिर्फ़ Wi-Fi पर, Google Photos backup सिर्फ़ Wi-Fi पर, Background data बंद, Data warning & limit, Wi-Fi Assist बंद, और क्या नहीं करना (data double वाले apps, free recharge links, OTP)। ठगी हो तो 1930 / cybercrime.gov.in।\n(Menu के नाम phone की company और app version के हिसाब से अलग हो सकते हैं।)\n\nChapters:\n{chapters}\n\nSources: Google Pixel Phone Help, \"Use less mobile data with Data Saver\" और \"Reduce & manage mobile data usage\"; Android Authority, YouTube mobile data usage test (12 Dec 2026); WhatsApp Help Center (Media auto-download); Apple Support (Low Data Mode, Wi-Fi Assist).\n\nComment में बताइए: आपके phone में सबसे ज़्यादा data कौन सा app खाता है?\n\n#MobileData #DataSaver #AndroidTips #iPhoneTips #AIHindi",
+ "short_description": "WhatsApp groups की photos और videos अपने आप download होकर mobile data खाती हैं। बंद करने के लिए: WhatsApp → ⋮ → Settings → Storage and data → Media auto-download → When using mobile data → सब हटाएँ → OK। बाकी 7 तरीके आज शाम 6 बजे की video में।\n\nSource: WhatsApp Help Center (Media auto-download).\n\n#shorts #WhatsAppTips #MobileData #DataSaver #AIHindi",
+ "tags": [
+  "mobile data jaldi khatam ho jata hai",
+  "data kaise bachaye",
+  "mobile data save kaise kare",
+  "data saver android",
+  "data jaldi khatam kyu hota hai",
+  "whatsapp auto download off",
+  "youtube data saver",
+  "low data mode iphone",
+  "background data band kaise kare",
+  "data warning and limit",
+  "app data usage check",
+  "phone me data kaise bachaye",
+  "AI Hindi"
+ ]
+}

@@ -1,0 +1,12 @@
+# Phone में एक छुपा हुआ switch
+@ phone quick settings panel
+Android में एक switch है, जो apps को पीछे से mobile data खाने से रोकता है। ज़्यादातर लोगों ने इसे कभी चालू ही नहीं किया।
+# कहाँ है
+@ phone settings menu scroll
+Settings खोलिए, फिर Network and internet, फिर Data Saver, और चालू कर दीजिए। Samsung में ये Connections, फिर Data usage में मिलता है।
+# एक सावधानी
+@ phone messages chat screen
+ज़रूरी apps के message देर से न आएँ, इसलिए WhatsApp को Unrestricted data में चालू रखिए।
+# iPhone में
+@ iphone settings screen
+iPhone में इसका नाम है, Low Data Mode। Settings, Mobile Data, Mobile Data Options में। एक switch, और पीछे से कटने वाला data रुक जाएगा।

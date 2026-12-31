@@ -1,0 +1,12 @@
+# Group की videos आपका data खा रही हैं
+@ friends sharing photos phone
+दोपहर तक data ख़त्म? हो सकता है वजह, WhatsApp groups की वो videos हों, जो आपने खोली भी नहीं।
+# ये setting देखिए
+@ phone messages chat screen
+WhatsApp में तीन बिंदु, फिर Settings, फिर Storage and data, और Media auto-download।
+# बस एक बदलाव
+@ phone settings menu scroll
+When using mobile data पर दबाइए, और Photos, Audio, Videos, Documents, सबका निशान हटाकर OK।
+# नतीजा
+@ man smiling phone relief
+अब videos अपने आप नहीं उतरेंगी। जो देखनी हो, उसी पर दबाइए। बाकी सात तरीके आज शाम छह बजे की video में।
