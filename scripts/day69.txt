@@ -1,0 +1,108 @@
+# WhatsApp Notification नहीं आ रहे?
+@ phone notification bar icons
+WhatsApp खोला, तो दस messages एक साथ आ गए। पर phone ने एक बार भी आवाज़ नहीं की। ज़्यादातर बार ये phone की कुछ settings की वजह से होता है, और घर बैठे ठीक हो जाता है।
+@ man worried looking phone
+आज आप सीखेंगे, notification क्यों रुकते हैं, और आठ तरीके, सबसे आसान से शुरू करके, जिनसे WhatsApp के message और call, समय पर आने लगें। Android में भी, और iPhone में भी।
+@ phone settings menu scroll
+एक बात पहले ही। Menu के नाम हर company के phone में, और हर Android version में, थोड़े अलग होते हैं। सारे रास्ते, WhatsApp Help Center और phone companies की अपनी जानकारी से लिए गए हैं।
+
+# Notification रुकते क्यों हैं? चार आम वजहें
+@ phone battery saver icon
+पहली वजह, battery बचाने वाली settings। Phone, battery बचाने के लिए, पीछे चल रहे apps को सुला देता है। तब message आता तो है, पर तभी दिखता है, जब आप app खोलते हैं।
+@ phone settings toggle switch
+दूसरी, notification की permission। Phone की settings, WhatsApp की अपनी settings से ऊपर चलती हैं। Phone में बंद, तो WhatsApp में चालू होने से भी कुछ नहीं होगा।
+@ phone silent mode night
+तीसरी, Do Not Disturb, या Focus mode, जो कई बार रात के लिए schedule पर लगा रह जाता है।
+@ phone wifi icon screen
+और चौथी, internet या background data पर रोक। अब इन सबका इलाज, एक एक करके।
+
+# पहला काम: Internet और Do Not Disturb जाँचिए
+@ phone browser loading page
+सबसे पहले, phone में कोई भी website खोलकर देखिए। Website नहीं खुल रही, तो दिक्कत WhatsApp की नहीं, internet की है।
+@ phone quick settings panel
+फिर ऊपर से screen नीचे खींचिए, और देखिए कि Do Not Disturb, यानी DND, चालू तो नहीं। WhatsApp Help Center का रास्ता है, Settings, फिर Sound and vibration, फिर Do not disturb, और उसे बंद कीजिए।
+@ phone calendar schedule screen
+यहीं Schedule भी देखिए। कई लोगों ने कभी रात के लिए DND लगाया था, और वो रोज़ अपने आप चालू हो जाता है।
+@ iphone settings screen
+iPhone में Settings, फिर Focus। देखिए कि कोई Focus, जैसे Sleep, चालू तो नहीं, और उसमें WhatsApp को छूट मिली है या नहीं।
+
+# तरीका एक: Phone में WhatsApp की permission
+@ phone settings toggle switch
+Android में Settings खोलिए, फिर Notifications, फिर App notifications। यहाँ WhatsApp ढूँढिए, और उसका switch चालू कीजिए।
+@ phone apps list scroll
+WhatsApp पर दबाकर अंदर भी देखिए। वहाँ Messages, Groups और Calls जैसे अलग अलग हिस्से होते हैं। हो सकता है, आपने ग़लती से किसी एक को बंद कर दिया हो।
+@ iphone settings screen
+iPhone में Settings, फिर Apps, फिर WhatsApp, फिर Notifications, और Allow Notifications चालू कीजिए। पुराने iOS में, WhatsApp सीधे Settings की list में मिल जाता है।
+
+# तरीका दो: WhatsApp के अंदर की settings
+@ phone messages chat screen
+अब WhatsApp खोलिए। ऊपर तीन बिंदु, फिर Settings, फिर Notifications।
+@ phone settings menu scroll
+यहाँ Messages, Groups और Calls, तीनों की tone और notification देखिए। Notification tone पर None लिखा हो, तो message आएगा, पर आवाज़ नहीं होगी।
+@ friends group chat phone
+एक और जगह देखिए। किसी एक group या व्यक्ति के chat में, ऊपर उसके नाम पर दबाइए, और Notifications, या Mute देखिए। Mute लगा हो, तो सिर्फ़ उसी chat के notification नहीं आएँगे।
+
+# तरीका तीन: Battery saver से छूट
+@ phone battery saver icon
+ये सबसे असरदार तरीका है। WhatsApp के icon को दबाकर रखिए, और App info, यानी छोटे i वाले निशान पर दबाइए।
+@ phone settings menu scroll
+फिर Battery, या App battery usage पर जाइए। वहाँ Unrestricted चुनिए। कुछ नए Android phones में, इसकी जगह Allow background usage का switch होता है, उसे चालू कीजिए।
+@ phone apps list scroll
+Samsung में एक और जगह है। Settings, फिर Battery, फिर Background usage limits। वहाँ देखिए कि WhatsApp, Sleeping apps या Deep sleeping apps की list में तो नहीं। हो, तो हटाइए, और चाहें तो Never sleeping apps में डाल दीजिए।
+@ phone notification bar icons
+Xiaomi, Vivo, Oppo और Realme के phones में भी, battery की settings में, ऐसे ही options होते हैं। नाम अलग हो सकते हैं, जैसे No restrictions, या Allow background activity।
+@ man holding phone thinking
+और ऊपर status bar में, Battery saver चालू हो, तो उसे भी बंद करके देखिए। Battery saver में phone, पीछे के कामों पर ज़्यादा रोक लगाता है।
+
+# तरीका चार: Background data और Data Saver
+@ phone mobile data icon
+WhatsApp Help Center कहता है, background data को एक बार बंद करके फिर चालू कीजिए। रास्ता है, Settings, फिर Apps, फिर WhatsApp, फिर Mobile data and Wi-Fi।
+@ phone settings toggle switch
+वहाँ Background data बंद कीजिए, और फिर चालू कर दीजिए। Samsung में इसका नाम, Allow background data usage होता है।
+@ phone quick settings panel
+अगर आपने data बचाने के लिए Data Saver चालू किया है, तो WhatsApp को उससे छूट दीजिए। इसी जगह Unrestricted data का switch चालू कर दीजिए। वरना mobile data पर messages देर से आएँगे।
+
+# तरीका पाँच: WhatsApp की notification settings reset
+@ phone messages chat screen
+कई बार settings में कुछ उलझ जाता है, और पता ही नहीं चलता कहाँ। तब एक झटके में सब पहले जैसा कीजिए।
+@ phone settings menu scroll
+WhatsApp में Settings, फिर Notifications। ऊपर दाईं तरफ़ तीन बिंदु दबाइए, और Reset notification settings चुनिए, फिर Reset।
+@ man smiling phone relief
+इससे आपके chats या messages नहीं मिटते, सिर्फ़ notification की settings शुरू वाली हो जाती हैं। Reset के बाद, एक दोस्त से message भेजने को कहिए, और देखिए कि आवाज़ आती है या नहीं। ऐसे हर तरीके के बाद एक बार जाँच लीजिए, ताकि पता चले कि असल में कौन सा तरीका काम आया।
+
+# तरीका छह और सात: Update और Restart
+@ phone app store update
+अब Play Store खोलिए, WhatsApp ढूँढिए, और Update का button दिखे, तो दबाइए। पुराने version में, कभी कभी notification की गड़बड़ी होती है।
+@ phone restart power button
+फिर phone को एक बार restart कीजिए। और Settings में, System update भी देख लीजिए। WhatsApp Help Center भी, ये दोनों काम करने को कहता है।
+@ phone storage settings screen
+इसके बाद भी दिक्कत रहे, तो App info में Storage पर जाइए, और Clear cache दबाइए। ध्यान रहे, Clear cache, Clear data नहीं। Clear data दबाने से, backup न हो तो chats जा सकती हैं।
+
+# तरीका आठ: Computer पर WhatsApp
+@ laptop chat web screen
+अगर आप WhatsApp Web, या computer वाला WhatsApp चलाते हैं, तो ये भी देखिए। जब आप computer पर WhatsApp में सक्रिय होते हैं, तब phone पर notification अक्सर नहीं आता।
+@ phone linked devices screen
+WhatsApp में Settings के अंदर, Linked devices खोलिए। कोई ऐसा computer दिखे, जो आपका नहीं है, या जिसे आप अब इस्तेमाल नहीं करते, तो उस पर दबाकर Log out कीजिए। ये आपकी सुरक्षा के लिए भी ज़रूरी है।
+
+# क्या नहीं करना है, और कब मदद लें
+@ warning sign phone screen
+पहली बात। Notification ठीक करने, या WhatsApp को तेज़ करने का दावा करने वाले, अनजान apps install मत कीजिए। कई apps उल्टा ads दिखाते हैं, और आपकी जानकारी लेते हैं।
+@ phone message warning
+दूसरी। WhatsApp को Play Store के बाहर से, किसी APK file से install मत कीजिए, चाहे नया version बताकर भेजा गया हो। नक़ली WhatsApp वाले apps से, account बंद भी हो सकता है।
+@ phone delete app icon
+तीसरी। Backup देखे बिना, WhatsApp uninstall मत कीजिए, और Clear data मत दबाइए। पहले Settings, Chats, Chat backup में देखिए, कि आख़िरी backup कब हुआ।
+
+@ mobile repair shop counter
+आठों तरीकों के बाद भी, दूसरे apps के notification भी न आ रहे हों, तो दिक्कत phone में हो सकती है। WhatsApp Help Center भी कहता है, तब phone बनाने वाली company से संपर्क कीजिए।
+@ police cyber crime office
+और अगर आपके WhatsApp से, आपकी जानकारी के बिना, लोगों को messages जा रहे हैं, या पैसे माँगे जा रहे हैं, तो ये notification की नहीं, hacking की बात है। तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए।
+
+# Recap
+@ notebook checklist pen
+जल्दी से दोहरा लेते हैं। Internet और Do Not Disturb जाँचिए। Phone में WhatsApp की permission। WhatsApp के अंदर की tone और mute। Battery में Unrestricted। Background data और Data Saver की छूट। Reset notification settings। Update और restart। और Linked devices।
+@ man smiling phone relief
+ज़्यादातर phones में, तीसरा तरीका, यानी battery वाली छूट, ही असली इलाज निकलता है। जैसे मान लीजिए, पापा के नए phone में, बेटे का message सुबह की जगह दोपहर को दिखता था। Battery में WhatsApp को Unrestricted करते ही, message उसी पल आने लगे।
+@ people watching phone comment
+Comment में बताइए, आपके phone में कौन सा तरीका काम आया, और आपका phone किस company का है। इससे दूसरे लोगों को भी मदद मिलेगी।
+@ young man smiling subscribe
+AI Hindi subscribe कीजिए, क्योंकि यहाँ हर शाम phone की एक असली problem का, सीधा हल मिलता है। अगली video में, phone की screen अपने आप बंद हो जाती है, या touch ठीक से काम नहीं करता, तो क्या करें।

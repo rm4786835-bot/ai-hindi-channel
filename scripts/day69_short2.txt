@@ -1,0 +1,12 @@
+# Chat गायब हो सकती है
+@ phone storage settings screen
+WhatsApp ठीक करने के लिए Clear data दबाने वाले हैं? रुकिए। बिना backup के, आपकी सारी chats जा सकती हैं।
+# पहले ये देखिए
+@ phone messages chat screen
+WhatsApp में Settings, फिर Chats, फिर Chat backup। वहाँ लिखा होता है, आख़िरी backup कब हुआ।
+# सही बटन
+@ phone settings menu scroll
+ज़्यादातर दिक्कतों के लिए, App info में Storage पर जाकर, Clear cache काफ़ी है। Cache सिर्फ़ अस्थायी files है, chats नहीं।
+# याद रखिए
+@ man holding phone thinking
+Clear cache से कुछ नहीं जाता। Clear data से, backup न हो, तो सब कुछ। दबाने से पहले, एक बार backup।

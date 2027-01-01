@@ -1,0 +1,12 @@
+# Message आया, आवाज़ नहीं
+@ phone notification bar icons
+WhatsApp खोलते ही दस messages एक साथ? गड़बड़ WhatsApp की नहीं, phone की battery setting की है।
+# ये setting देखिए
+@ phone battery saver icon
+WhatsApp के icon को दबाकर रखिए, फिर App info, फिर Battery, या App battery usage।
+# बस एक बदलाव
+@ phone settings toggle switch
+वहाँ Unrestricted चुनिए। कुछ phones में, Allow background usage का switch चालू कीजिए।
+# नतीजा
+@ man smiling phone relief
+अब phone, WhatsApp को पीछे सुलाएगा नहीं, और message उसी पल आएगा। बाकी सात तरीके आज शाम छह बजे की video में।

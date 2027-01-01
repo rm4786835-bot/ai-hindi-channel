@@ -1,0 +1,39 @@
+{
+ "day": "day69",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "phone notification bar icons",
+ "thumb_query": "confused young indian man looking at phone close up",
+ "publish_long": "2027-01-01T18:00:00+05:30",
+ "publish_short": "2027-01-01T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "WhatsApp ठीक करने को Clear Data? पहले ये देखिए #shorts",
+   "description": "WhatsApp में दिक्कत हो तो ज़्यादातर बार Clear cache काफ़ी है: App info → Storage → Clear cache (इससे chats नहीं मिटतीं)। Clear data दबाने से, backup न हो तो chats जा सकती हैं। पहले देखें: WhatsApp → ⋮ → Settings → Chats → Chat backup → आख़िरी backup कब हुआ।\n(Menu के नाम phone की company और Android version के हिसाब से अलग हो सकते हैं।)\n\nSource: WhatsApp Help Center (Chat backup, notification troubleshooting).\n\n#shorts #WhatsAppTips #WhatsAppBackup #AndroidTips #AIHindi",
+   "publish": "2027-01-01T22:30:00+05:30"
+  }
+ ],
+ "title": "WhatsApp Notification नहीं आ रहे? Message देर से आने के 8 हल (2026)",
+ "short_title": "WhatsApp Message खोलने पर ही आते हैं? ये Setting #shorts",
+ "thumb": [
+  "Notification बंद?",
+  "8 हल"
+ ],
+ "description": "WhatsApp के notification नहीं आ रहे या message देर से आते हैं, तो सबसे पहले WhatsApp को battery की रोक से छूट दें: WhatsApp icon दबाकर रखें → App info → Battery / App battery usage → Unrestricted (कुछ phones में Allow background usage चालू करें; Samsung: Settings → Battery → Background usage limits → WhatsApp को Sleeping apps से हटाएँ)।\nफिर देखें: Settings → Notifications → App notifications → WhatsApp चालू, Do Not Disturb बंद, और WhatsApp → ⋮ → Settings → Notifications → ⋮ → Reset notification settings।\n\nइस video में: notification रुकने की 4 वजहें, internet और Do Not Disturb / Focus की जाँच, phone में WhatsApp की permission, WhatsApp की tone और mute, battery saver से छूट, Background data और Data Saver की छूट, Reset notification settings, update और restart, Clear cache (Clear data नहीं), Linked devices, और क्या नहीं करना (अनजान apps, APK वाला WhatsApp, बिना backup Clear data)। Hacking का शक हो तो 1930 / cybercrime.gov.in।\n(Menu के नाम phone की company और Android version के हिसाब से अलग हो सकते हैं।)\n\nChapters:\n{chapters}\n\nSources: WhatsApp Help Center, \"Can't see or hear notifications\" (Android); Guiding Tech, \"Fix delayed WhatsApp notifications on Android\".\n\nComment में बताइए: आपके phone में कौन सा तरीका काम आया, और phone किस company का है?\n\n#WhatsApp #WhatsAppNotification #AndroidTips #iPhoneTips #AIHindi",
+ "short_description": "WhatsApp खोलने पर ही messages आते हैं? Phone battery बचाने के लिए WhatsApp को पीछे सुला देता है। ठीक करें: WhatsApp icon दबाकर रखें → App info → Battery / App battery usage → Unrestricted (कुछ phones में Allow background usage)। बाकी 7 तरीके आज शाम 6 बजे की video में।\n\nSource: WhatsApp Help Center; Android battery settings.\n\n#shorts #WhatsAppTips #WhatsAppNotification #AndroidTips #AIHindi",
+ "tags": [
+  "whatsapp notification nahi aa raha",
+  "whatsapp message late aata hai",
+  "whatsapp notification problem",
+  "whatsapp notification not working",
+  "whatsapp notification sound nahi aa raha",
+  "whatsapp message open karne par aata hai",
+  "whatsapp call notification nahi aa raha",
+  "battery optimization whatsapp",
+  "reset notification settings whatsapp",
+  "samsung never sleeping apps",
+  "do not disturb band kaise kare",
+  "whatsapp tips hindi",
+  "AI Hindi"
+ ]
+}
