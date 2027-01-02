@@ -1,0 +1,12 @@
+# आपका Aadhaar कहाँ कहाँ लगा?
+@ man holding phone thinking
+पिछले छह महीने में, आपका Aadhaar कहाँ कहाँ इस्तेमाल हुआ? आप इसे अभी, एक मिनट में देख सकते हैं।
+# ये खोलिए
+@ laptop website login screen
+myaadhaar dot uidai dot gov dot in खोलिए, और अपने जुड़े हुए mobile पर आए OTP से login कीजिए।
+# ये service
+@ phone settings menu scroll
+वहाँ Authentication History चुनिए। इसमें दिखता है, किस तारीख़ को, biometric से, या OTP से, आपकी पहचान हुई।
+# क्या देखना है
+@ warning sign phone screen
+कोई ऐसी तारीख़ दिखे, जब आपने कहीं अँगूठा लगाया ही नहीं, तो तुरंत biometric lock लगाइए, और एक नौ तीन शून्य पर शिकायत कीजिए।

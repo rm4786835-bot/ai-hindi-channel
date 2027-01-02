@@ -1,0 +1,12 @@
+# OTP नहीं बताया, फिर भी पैसे गए?
+@ fingerprint scanner device close
+आपने OTP नहीं बताया, फिर भी खाते से पैसे निकल गए? कई मामलों में, ठगों ने नक़ली अँगूठे से Aadhaar वाली निकासी की होती है।
+# बचाव का ताला
+@ padlock phone screen
+इसका बचाव है, Aadhaar biometric lock। Lock के बाद, आपके अँगूठे से Aadhaar की पहचान ही नहीं होती।
+# कैसे लगाएँ
+@ laptop website login screen
+myaadhaar dot uidai dot gov dot in पर, OTP से login कीजिए, और Lock slash Unlock Biometrics चुनिए। नए Aadhaar app में भी ये सुविधा है।
+# ज़रूरत पड़े तो
+@ ration shop fingerprint queue
+राशन या bank में अँगूठा लगाना हो, तो बस थोड़ी देर का unlock। पूरा तरीका आज शाम छह बजे की video में।

@@ -1,0 +1,39 @@
+{
+ "day": "day70",
+ "channel": "tech",
+ "brand": "AI Hindi",
+ "stock_default": "fingerprint scanner device close",
+ "thumb_query": "worried indian man fingerprint phone close up",
+ "publish_long": "2027-01-02T18:00:00+05:30",
+ "publish_short": "2027-01-02T09:00:00+05:30",
+ "extra_shorts": [
+  {
+   "title": "आपका Aadhaar कहाँ कहाँ Use हुआ? 1 मिनट में देखिए #shorts",
+   "description": "अपने Aadhaar की Authentication History देखें: myaadhaar.uidai.gov.in → Login (Aadhaar number + registered mobile पर OTP) → Authentication History। इसमें दिखता है कि किस तारीख़ को biometric या OTP से आपकी पहचान हुई। कोई अनजान entry दिखे तो biometric lock लगाएँ और 1930 / cybercrime.gov.in पर शिकायत करें।\n(Website और app के menu नाम बदल सकते हैं।)\n\nSource: UIDAI myAadhaar portal; PIB press release, New Aadhaar App (28 Jan 2026)।\n\n#shorts #Aadhaar #AadhaarSecurity #CyberSafety #AIHindi",
+   "publish": "2027-01-02T22:30:00+05:30"
+  }
+ ],
+ "title": "Aadhaar Biometric Lock कैसे करें? AePS ठगी से पैसे बचाएँ (2026)",
+ "short_title": "OTP नहीं बताया, फिर भी पैसे गए? ये Lock लगाइए #shorts",
+ "thumb": [
+  "Aadhaar Lock",
+  "AePS ठगी से बचें"
+ ],
+ "description": "Aadhaar biometric lock करने के लिए: myaadhaar.uidai.gov.in पर Aadhaar number और OTP से login करें → Lock/Unlock Biometrics → Next → lock चालू करें; या UIDAI के नए Aadhaar app (28 Jan 2026 को लॉन्च) में biometric lock चालू करें। Aadhaar से mobile number जुड़ा होना ज़रूरी है।\nLock के बाद अँगूठे, उँगलियों और आँखों के scan से पहचान नहीं होती, इसलिए नक़ली अँगूठे वाली AePS निकासी रुकती है; OTP वाली पहचान चलती रहती है। राशन, SIM या bank में अँगूठा लगाना हो तो थोड़ी देर (reports के मुताबिक़ करीब 10 मिनट) का unlock करें।\n\nइस video में: AePS ठगी कैसे होती है, biometric lock क्या करता है, नए Aadhaar app से lock, myAadhaar website से lock, अस्थायी unlock और disable, किसे सबसे पहले lock लगाना चाहिए, Authentication History, क्या नहीं करना (OTP, photocopy, APK), और पैसे निकल जाएँ तो bank + 1930 / cybercrime.gov.in।\n(Menu के नाम app और website के update के साथ बदल सकते हैं।)\n\nChapters:\n{chapters}\n\nSources: PIB (MeitY) press release, \"New Aadhaar App dedicated to the nation\" (28 Jan 2026); UIDAI FAQ, \"How to unlock (locked) biometrics\"; Deccan Herald, \"Lock Aadhaar biometrics to prevent fraud: experts\" (6 Dec 2023); Paisabazaar, Aadhaar biometric lock/unlock guide.\n\nComment में बताइए: आपने lock लगाया या नहीं, और किस तरीके से?\n\n#Aadhaar #AadhaarBiometricLock #AePSFraud #CyberSafety #AIHindi",
+ "short_description": "OTP नहीं बताया फिर भी खाते से पैसे गए? कई मामलों में ठग नक़ली अँगूठे से AePS (Aadhaar Enabled Payment System) निकासी करते हैं। बचाव: myaadhaar.uidai.gov.in पर OTP से login → Lock/Unlock Biometrics, या नए Aadhaar app में biometric lock। ज़रूरत पर थोड़ी देर का unlock। पूरा तरीका आज शाम 6 बजे की video में।\n\nSource: UIDAI; Deccan Herald (Dec 2023); PIB (Jan 2026)।\n\n#shorts #Aadhaar #AePSFraud #CyberSafety #AIHindi",
+ "tags": [
+  "aadhaar biometric lock kaise kare",
+  "aadhaar biometric lock",
+  "aadhaar biometric unlock kaise kare",
+  "aeps fraud se kaise bache",
+  "aadhaar se paise kaise nikal gaye",
+  "aadhaar lock unlock",
+  "myaadhaar biometric lock",
+  "new aadhaar app biometric lock",
+  "aadhaar authentication history",
+  "aadhaar fingerprint fraud",
+  "aeps fraud",
+  "aadhaar security tips hindi",
+  "AI Hindi"
+ ]
+}

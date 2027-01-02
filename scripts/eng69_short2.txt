@@ -1,0 +1,16 @@
+# दुकान पर मोलभाव, English में
+@ clothes shop counter india
+Mall की दुकान पर, आपको थोड़ी छूट चाहिए। Give discount मत बोलिए, ये रूखा लगता है। ये एक line बोलिए।
+# Ready line
+@ young woman shopping talking
+EN: Could you give me a small discount?
+# और अगर ज़्यादा लग रहा हो
+@ young man checking price tag
+क़ीमत ज़्यादा लगे, तो ये बोलिए।
+EN2: That's a bit expensive for me. Is this your best price?
+# जवाब न मिले तो
+@ young woman smiling shop
+दुकानदार मना कर दे, तो भी मुस्कुराकर बोलिए।
+EN: No problem, thank you.
+@ shopping bags street
+Could और please के साथ, मोलभाव भी इज़्ज़त से होता है।

@@ -1,0 +1,103 @@
+# Aadhaar Biometric Lock कैसे करें?
+@ fingerprint scanner device close
+आपने कोई OTP नहीं बताया, कोई link नहीं खोला, फिर भी bank से पैसे निकल गए। ऐसे कई मामलों में, ठगों ने आपके Aadhaar और आपके अँगूठे के निशान का इस्तेमाल किया होता है।
+@ man worried looking phone
+इसका सबसे सीधा बचाव है, Aadhaar biometric lock। आज आप सीखेंगे, ये lock क्या है, नए Aadhaar app से और website से इसे कैसे लगाते हैं, ज़रूरत पड़ने पर कैसे खोलते हैं, और ये कैसे देखें कि आपका Aadhaar कहाँ कहाँ इस्तेमाल हुआ।
+@ phone settings menu scroll
+एक बात पहले ही। Apps और websites के menu के नाम, समय के साथ बदलते रहते हैं। सारी जानकारी, UIDAI की website, सरकार की press release, और भरोसेमंद reports से ली गई है।
+
+# ये ठगी होती कैसे है?
+@ small shop cash counter
+गाँवों और क़स्बों में, bank के agent, एक छोटी fingerprint machine से, Aadhaar और अँगूठा लगवाकर पैसे निकालते हैं। इसे AePS कहते हैं, यानी Aadhaar Enabled Payment System।
+@ property documents stamp paper
+Deccan Herald की दिसंबर दो हज़ार तेईस की report के मुताबिक़, ठग ज़मीन और मकान की registry जैसे काग़ज़ों से, अँगूठे के निशान उठाते हैं। फिर silicone या rubber से नक़ली अँगूठा बना लेते हैं।
+@ bank passbook cash hand
+इस तरह के लेन देन में, अक्सर कोई OTP नहीं आता। इसलिए लोगों को तब पता चलता है, जब खाते से पैसे निकल चुके होते हैं। Karnataka CID और Bengaluru police ने, लोगों को यही सलाह दी थी, अपना Aadhaar biometric lock कीजिए।
+
+# Biometric lock क्या करता है?
+@ padlock phone screen
+Lock लगाने के बाद, आपके अँगूठे, उँगलियों और आँखों के scan से, Aadhaar की पहचान नहीं हो पाती। यानी नक़ली अँगूठे से भी, कोई आपके नाम पर AePS से पैसे नहीं निकाल पाएगा।
+@ phone otp message screen
+पर आपका Aadhaar बंद नहीं होता। OTP वाली पहचान, और Aadhaar card का काम, चलता रहता है। Lock सिर्फ़ biometric पहचान पर लगता है।
+@ warning sign phone screen
+Reports के मुताबिक़, lock के समय कोई अँगूठा लगाए, तो machine पर error आता है, जिसका मतलब है, biometric को Aadhaar धारक ने lock किया है।
+@ phone mobile number screen
+एक ज़रूरी शर्त। आपके Aadhaar से mobile number जुड़ा होना चाहिए, क्योंकि हर क़दम पर OTP उसी number पर आता है। Number नहीं जुड़ा, तो पहले Aadhaar Seva Kendra जाकर number जुड़वाइए।
+
+# तरीका एक: नया Aadhaar app
+@ phone app store download
+सरकार की press release के मुताबिक़, अट्ठाईस जनवरी दो हज़ार छब्बीस को, नया Aadhaar app देश को समर्पित किया गया। इसमें biometric lock और unlock, एक click में होने की सुविधा बताई गई है।
+@ phone app store update
+Play Store या App Store में, UIDAI का आधिकारिक Aadhaar app ढूँढिए। Developer का नाम ज़रूर देखिए, क्योंकि मिलते जुलते नाम वाले नक़ली apps भी होते हैं।
+@ phone login screen
+App खोलिए, भाषा चुनिए, और अपना बारह अंकों का Aadhaar number डालिए। आपके जुड़े हुए mobile पर OTP आएगा, उसे डालिए।
+@ face unlock phone selfie
+फिर app, आपके चेहरे से पहचान करता है। उसके बाद छह अंकों का एक PIN बनाइए। ये PIN, app का ताला है। इसे किसी को मत बताइए।
+@ phone settings toggle switch
+अब app में, biometric lock वाला option ढूँढिए, और उसे चालू कीजिए। App के update के साथ, इसकी जगह और नाम थोड़े बदल सकते हैं, पर ये Aadhaar की security वाले हिस्से में मिलता है।
+
+# तरीका दो: myAadhaar website
+@ laptop website login screen
+Computer हो, या phone का browser, myaadhaar dot uidai dot gov dot in खोलिए। ध्यान रहे, ये gov dot in पर ख़त्म होता है। किसी और website पर अपना Aadhaar number मत डालिए।
+@ phone otp message screen
+Login पर दबाइए, Aadhaar number और captcha डालिए, और जुड़े हुए mobile पर आया OTP डालिए।
+@ laptop settings menu screen
+अंदर services की list में, Lock slash Unlock Biometrics चुनिए। वहाँ की जानकारी पढ़िए, Next दबाइए, और biometric lock को चालू करके, पक्का कीजिए।
+@ man smiling phone relief
+बस। अब आपके biometric lock हैं। ये lock, तब तक लगा रहता है, जब तक आप ख़ुद इसे हटाते नहीं।
+
+# ज़रूरत पड़े, तो कैसे खोलें?
+@ ration shop fingerprint queue
+अब सवाल, राशन लेना है, नया SIM लेना है, या bank में अँगूठा लगाना है, तब क्या?
+@ phone settings toggle switch
+तब उसी app या website पर जाकर, थोड़ी देर के लिए unlock कीजिए। कई reports के मुताबिक़, ये अस्थायी unlock करीब दस मिनट का होता है, फिर lock अपने आप वापस लग जाता है।
+@ fingerprint scanner device close
+इसलिए unlock तभी कीजिए, जब आप machine के सामने खड़े हों। काम हो जाए, तो ये ज़रूर देख लीजिए, कि lock वापस लग गया है।
+@ phone calendar schedule screen
+अगर आपको रोज़ अँगूठा लगाना पड़ता है, जैसे office की हाज़िरी में, तो website पर lock को पूरी तरह हटाने का, यानी disable करने का option भी है। पर याद रखिए, तब सुरक्षा भी हट जाती है।
+
+# किसे सबसे पहले lock लगाना चाहिए?
+@ old couple sitting home
+सबसे पहले, घर के बुज़ुर्ग। ख़ासकर वो, जिनकी pension या सरकारी मदद, सीधे bank खाते में आती है, और जो SMS कम पढ़ते हैं।
+@ property documents stamp paper
+दूसरे, वो लोग, जिन्होंने कभी ज़मीन, मकान या किसी दस्तावेज़ पर, अँगूठा लगाया है। ऐसे काग़ज़ कई लोगों के हाथ से गुज़रते हैं।
+@ small shop cash counter
+और तीसरे, वो, जो AePS से पैसे निकालते ही नहीं। अगर आपको अँगूठे से पैसे निकालने की ज़रूरत ही नहीं पड़ती, तो lock लगाने में कोई नुकसान नहीं, बस सुरक्षा है।
+@ family phone together sofa
+नए Aadhaar app में, press release के मुताबिक़, एक phone में पाँच Aadhaar profile तक रखे जा सकते हैं। Reports के मुताबिक़, इसके लिए सबका Aadhaar एक ही mobile number से जुड़ा होना चाहिए। यानी घर का एक समझदार सदस्य, पूरे परिवार का ध्यान रख सकता है।
+
+# ये भी देखिए: आपका Aadhaar कहाँ इस्तेमाल हुआ?
+@ laptop website login screen
+myAadhaar पर एक और service है, Authentication History। इसमें दिखता है, कि आपके Aadhaar से कब, और किस तरह पहचान हुई, जैसे biometric से, या OTP से।
+@ man holding phone thinking
+इसे महीने में एक बार ज़रूर देखिए। कोई ऐसी तारीख़ दिखे, जब आपने कहीं अँगूठा लगाया ही नहीं था, तो समझिए, कुछ गड़बड़ है। नए Aadhaar app में भी, authentication history देखने की सुविधा बताई गई है।
+
+# क्या नहीं करना है
+@ warning sign phone screen
+पहली बात। Aadhaar lock या unlock करने के नाम पर, कोई call करे, और OTP माँगे, तो मत बताइए। UIDAI भी यही कहता है, कि Aadhaar का OTP किसी से share न करें। UIDAI का असली helpline number है, एक नौ चार सात।
+@ photocopy shop documents
+दूसरी। Aadhaar की photocopy, हर जगह मत छोड़िए। जहाँ पूरा number ज़रूरी नहीं, वहाँ masked Aadhaar दीजिए, जिसमें सिर्फ़ आख़िरी चार अंक दिखते हैं।
+@ phone delete app icon
+तीसरी। WhatsApp पर आई किसी APK file से, Aadhaar app install मत कीजिए। सिर्फ़ Play Store या App Store से।
+@ fingerprint scanner device close
+चौथी। SIM लेते समय, या कहीं भी fingerprint machine पर अँगूठा लगाने के बाद, machine पर कोई आपका निशान कॉपी तो नहीं कर रहा, इस पर नज़र रखिए। जानकार सलाह देते हैं, कि scanner को बाद में पोंछ देना भी ठीक रहता है।
+@ bank passbook cash hand
+और पाँचवीं। Lock को पूरा इलाज मत मानिए। Bank के SMS alert चालू रखिए, और passbook या app में, लेन देन देखते रहिए।
+
+# पैसे निकल गए, तो क्या करें?
+@ phone call bank customer
+अगर खाते से अनजान निकासी दिखे, तो सबसे पहले अपने bank को call कीजिए, और लिखित शिकायत दीजिए।
+@ police cyber crime office
+फिर तुरंत एक नौ तीन शून्य पर call कीजिए, या cybercrime dot gov dot in पर शिकायत कीजिए। जितनी जल्दी शिकायत, पैसे रुकवाने की उतनी ज़्यादा उम्मीद।
+@ padlock phone screen
+और उसी दिन अपना biometric lock लगाइए, ताकि आगे वही तरीका दोबारा न चल सके।
+
+# Recap
+@ notebook checklist pen
+जल्दी से दोहरा लेते हैं। Biometric lock से, नक़ली अँगूठे वाली AePS ठगी रुकती है। Lock लगाने के दो आसान रास्ते हैं, नया Aadhaar app, या myaadhaar dot uidai dot gov dot in। ज़रूरत हो, तो थोड़ी देर का unlock। Authentication History, महीने में एक बार। और OTP किसी को नहीं।
+@ old man using phone
+जैसे मान लीजिए, गाँव में दादाजी की pension इसी खाते में आती है। बेटे ने दस मिनट में उनका biometric lock लगा दिया। अब राशन के दिन, बस थोड़ी देर का unlock, और बाकी समय ताला।
+@ people watching phone comment
+Comment में बताइए, आपने lock लगाया या नहीं, और किस तरीके से। कोई दिक्कत आई, तो वो भी लिखिए।
+@ young man smiling subscribe
+AI Hindi subscribe कीजिए, क्योंकि यहाँ हर शाम phone और पैसे की सुरक्षा का, एक असली हल मिलता है। अगली video में, phone का touch ठीक से काम नहीं करता, या screen अपने आप दबने लगती है, तो क्या करें।
